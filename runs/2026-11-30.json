@@ -4,12 +4,12 @@
   "date": "2026-11-30",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "incremental_review",
+  "stage": "generation",
   "started_at": "2026-11-30T02:12:10.000Z",
-  "heartbeat_at": "2026-11-30T02:12:10.000Z",
-  "lease_until": "2026-11-30T02:22:10.000Z",
-  "source_cutoff": "2026-11-30 08:40 CST",
-  "main_base_sha": "04ee5497d824ce524d624999680ad57dd3ab08ec",
+  "heartbeat_at": "2026-11-30T02:17:30.000Z",
+  "lease_until": "2026-11-30T02:29:30.000Z",
+  "source_cutoff": "2026-11-30 10:16 CST",
+  "main_base_sha": "4b23f71afd883529f341f281ad45882a3f1276f8",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "exchange_session": {
@@ -312,9 +312,51 @@
       "history_render_simulation": true,
       "history_empty_state": false,
       "verified_at": "2026-11-30T00:47:26.000Z"
+    },
+    "incremental_review": {
+      "status": "material_increment",
+      "checked_from": "2026-11-30 08:40 CST",
+      "checked_to": "2026-11-30 10:16 CST",
+      "nbs_pmi": {
+        "source": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html",
+        "published_at": "2026-11-30 09:30 CST",
+        "manufacturing_pmi": 49.4,
+        "production_index": 50.5,
+        "new_orders_index": 49.4,
+        "non_manufacturing_pmi": 49.7,
+        "comprehensive_pmi": 50,
+        "high_tech_manufacturing_pmi": 50.9,
+        "equipment_manufacturing_pmi": 50.3
+      },
+      "opening_feedback": {
+        "quote_time": "2026-11-30 10:15 CST",
+        "sources": [
+          "https://qt.gtimg.cn/q=hkHSTECH,sh000001,sz399001,sz002281,sz002869",
+          "Eastmoney public quote API"
+        ],
+        "shanghai_pct": 0.04,
+        "shenzhen_pct": 0.15,
+        "hang_seng_tech_pct": -0.16,
+        "hang_seng_tech_open_pct": 1.14,
+        "accelink_pct": 10.01,
+        "genvict_pct": 1.44
+      },
+      "decision": "publish_increment",
+      "reason": "Official PMI release and post-open divergence materially change the 08:40 risk and candidate confirmation assessment"
     }
   },
-  "pending_increment": [],
+  "pending_increment": [
+    {
+      "type": "macro",
+      "title": "November official PMI",
+      "status": "verified_material"
+    },
+    {
+      "type": "opening_feedback",
+      "title": "A/H opening divergence and candidate price confirmation",
+      "status": "verified_material"
+    }
+  ],
   "published_commit": "4b23f71afd883529f341f281ad45882a3f1276f8",
   "candidate_commit": "4b23f71afd883529f341f281ad45882a3f1276f8",
   "stage_timings": {
@@ -336,7 +378,9 @@
     "terminal_at": "2026-11-30T00:47:26.000Z",
     "review_rules_read_at": "2026-11-30T02:12:10.000Z",
     "review_lease_acquired_at": "2026-11-30T02:12:10.000Z",
-    "review_research_started_at": "2026-11-30T02:12:10.000Z"
+    "review_research_started_at": "2026-11-30T02:12:10.000Z",
+    "review_research_completed_at": "2026-11-30T02:17:30.000Z",
+    "review_generation_started_at": "2026-11-30T02:17:30.000Z"
   },
   "error": null,
   "metrics": {
