@@ -1,1 +1,360 @@
-{"schema_version":1,"run_id":"ah-20261130-20261130083559","date":"2026-11-30","owner":"发布 MarketAhead A/H 早报","status":"published","stage":"published","started_at":"2026-11-30T00:35:59.000Z","heartbeat_at":"2026-11-30T00:47:26.000Z","lease_until":"2026-11-30T00:47:26.000Z","source_cutoff":"2026-11-30 08:40 CST","main_base_sha":"04ee5497d824ce524d624999680ad57dd3ab08ec","rules_blob_sha":"136f8358cfe4c8ee20b43605a05a3646f68880fd","evidence":{"exchange_session":{"status":"verified_calendar","last_us_cash_session":"2026-11-27","reason":"Monday 2026-11-30 before US open; last completed NYSE/Nasdaq cash session was Friday 2026-11-27"},"rankings":{"status":"ready","snapshot_sha":"c9df7fb83104683bf023f40176e813c2f4f09a0b","expected_session_date":"2026-11-27","publication_gate_ready":true,"industry_status":"ok","concept_status":"ok","industry_rows":10,"concept_rows":5},"akshare":{"status":"stale_degraded","snapshot_sha":"78a92748c423e852724a3f44531b5a4d181a4722","fetched_at":"2026-11-27T16:35:44+08:00","A":{"marketDate":"2026-11-27","marketPhase":"latest_close","calendarVerified":true,"breadth":{"advancers":5382,"decliners":181,"unchanged":15,"medianChangePct":6.91}},"HK":{"marketPhase":"latest_close","breadth":{"advancers":1759,"decliners":647,"unchanged":756,"medianChangePct":0.7}},"note":"Not refreshed on 2026-11-30; disclosed as 2026-11-27 latest-close baseline only"},"research":{"status":"in_progress","discovery_sources":[{"name":"财联社/金十聚合盘前流","checked_at":"2026-11-30 08:36 CST"},{"name":"东方财富财经早餐","url":"https://emwap.eastmoney.com/a/202611293942527859.html","checked_at":"2026-11-30 08:40 CST"},{"name":"科创板日报早报","url":"https://www.cls.cn/subject/2012","checked_at":"2026-11-30 08:40 CST"}],"policies":[{"title":"国常会研究资本市场投融资综合改革","url":"https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml","published":"2026-11-27"},{"title":"沪深交易所融资保证金比例下限调至80%","url":"https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml","effective":"2026-11-30"},{"title":"服务贸易发展十五五规划","url":"https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_6ed41ce4da7e40a4ba7c393a7135c784.html","published":"2026-11-26"}],"runtime_us_check":{"status":"partial","checked_at":"2026-11-30 08:38 CST","futures":{"NQ":"+0.37%","ES":"+0.27%","YM":"+0.16%","quote_time":"2026-11-30 07:25 CST","source":"Yahoo Finance delayed futures board"},"representatives":"new-session extended-hours quotes unavailable; Friday cash close retained only as panel context, not runtime quote"}},"coverage":{"cutoff":"2026-11-30 08:40 CST","discovery_sources":[{"name":"财联社/金十盘前流","checked_at":"2026-11-30 08:36 CST"},{"name":"科创板日报早报","url":"https://www.cls.cn/subject/2012","checked_at":"2026-11-30 08:40 CST"},{"name":"东方财富财经早餐","url":"https://emwap.eastmoney.com/a/202611293942527859.html","checked_at":"2026-11-30 08:40 CST"}],"primary_sources":["https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml","https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml","https://www.szse.cn/disclosure/notice/t20261122_623985.html","https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_6ed41ce4da7e40a4ba7c393a7135c784.html","https://static.cninfo.com.cn/finalpage/2026-11-28/1225692982.PDF","https://static.cninfo.com.cn/finalpage/2026-11-28/1225693775.PDF","https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/603228_20261128_AJMS.pdf","https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/","https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"],"reconciliation":[{"theme":"Silver/Precious metals","rows":["白银 +11.20%","其他贵金属和采矿 +6.81%","黄金 +6.58%","白银概念 +7.51%"],"decision":"no_candidate","reason":"No fresh verified A/H issuer-level catalyst in the coverage window; commodity volatility remains high"},{"theme":"Computer hardware / storage / Apple-optical","rows":["计算机硬件 +7.56%","存储概念 +7.96%","苹果概念 +5.02%"],"decision":"conditional_watch","candidates":["002281.SZ","002869.SZ"],"reason":"Fresh verified cooperation/contracts, but Friday prices preceded weekend filings and do not confirm them"},{"theme":"Lidar","rows":["激光雷达概念 +7.77%"],"decision":"no_candidate","reason":"No fresh verified direct A/H issuer catalyst"},{"theme":"Crypto mining","rows":["加密矿企 +5.34%"],"decision":"no_candidate","reason":"No compliant verified A/H candidate"},{"theme":"Application software","rows":["应用软件 +4.85%"],"decision":"no_candidate","reason":"No fresh verified direct A/H issuer catalyst"},{"theme":"Industry bottom cohort","rows":["服装零售 -0.25%","人力资源与就业服务 -0.66%","杂货店 -0.72%","基础设施运营 -0.93%","抵押贷款金融 -1.26%"],"decision":"no_candidate","reason":"No material A/H mapping requiring a stock card"}],"company_events":4,"domestic_policy_events":3,"domestic_tech_industry_events":4,"major_news":11},"candidates":[{"ticker":"002281.SZ","name":"光迅科技","decision":"conditional_watch","source":"https://static.cninfo.com.cn/finalpage/2026-11-28/1225692982.PDF","price_feedback":{"market_date":"2026-11-27","close":87.05,"change_pct":9.99,"phase":"pre-announcement Friday close"},"confirmation":"Hold prior close and outperform optics/communications after open","invalidation":"Gap fade below prior close or persistent sector underperformance"},{"ticker":"002869.SZ","name":"金溢科技","decision":"conditional_watch","source":"https://static.cninfo.com.cn/finalpage/2026-11-28/1225693775.PDF","price_feedback":{"market_date":"2026-11-27","close":13.88,"change_pct":7.85,"phase":"pre-announcement Friday close"},"confirmation":"Verified delivery/collection plus hold prior close and outperform computing hardware","invalidation":"Break prior close or contract execution slippage"}],"validation":{"status":"passed","checks":{"markerOutsideExact":true,"usBriefExact":true,"usTimeExact":true,"usUpdatedExact":true,"rootCN":true,"rootEN":true,"invalidCN":true,"invalidEN":true,"orderCN":true,"orderEN":true,"oneOvernightCN":true,"oneOvernightEN":true,"overnight3CN":true,"overnight3EN":true,"major11CN":true,"major11EN":true,"policy2CN":true,"techDomestic2":true,"company3CN":true,"assetRows":true,"keywords":true,"cards":true,"sectorTiles":true,"classSequence":true,"tickerSequence":true,"historyExactlyAH":true,"historyProtocol":true,"manifestToday":true,"manifestPrior":true,"noHistoryRecord":true,"allModules":true,"rankingGate":true,"rankingRows":true,"akParsed":true,"panelRows":true,"panelNames":true,"titleClean":true,"sourceLine":true},"major_news_each_language":11,"overnight_items_each_language":3,"stock_cards_each_language":2,"bilingual_dom_balanced":true,"negative_signal_not_long":true,"marker_outside_exact":true,"us_markers_exact":true,"rankings_gate_ready":true,"rankings_snapshot_sha":"c9df7fb83104683bf023f40176e813c2f4f09a0b"},"candidate_commit":"4b23f71afd883529f341f281ad45882a3f1276f8","github_update":{"status":"success","main_head_sha":"4b23f71afd883529f341f281ad45882a3f1276f8","force":false},"github_readback":{"status":"verified","main_head_sha":"4b23f71afd883529f341f281ad45882a3f1276f8","index_exact":true,"history_json_exact":true,"manifest_exact":true,"verified_at":"2026-11-30T00:46:20.000Z"},"production":{"status":"verified","project":"market-ahead","deployment_id":"dpl_FRWYkVjJG5a6EEz78B17B3SCPt4n","deployment_url":"market-ahead-bnb580nqt-zcluster-projects.vercel.app","deployment_state":"READY","production_alias":"premarketor.com","alias_deployment_match":true,"homepage_http_status":200,"homepage_exact":true,"history_page_http_status":200,"daily_json_http_status":200,"daily_json_exact":true,"manifest_http_status":200,"manifest_exact":true,"history_render_simulation":true,"history_empty_state":false,"verified_at":"2026-11-30T00:47:26.000Z"}},"pending_increment":[],"published_commit":"4b23f71afd883529f341f281ad45882a3f1276f8","candidate_commit":"4b23f71afd883529f341f281ad45882a3f1276f8","stage_timings":{"rules_read_at":"2026-11-30T00:35:59.000Z","lease_acquired_at":"2026-11-30T00:35:59.000Z","research_started_at":"2026-11-30T00:36:20.000Z","research_completed_at":"2026-11-30T00:40:00.000Z","generation_started_at":"2026-11-30T00:40:00.000Z","generation_completed_at":"2026-11-30T00:42:30.000Z","validation_started_at":"2026-11-30T00:42:30.000Z","validation_completed_at":"2026-11-30T00:43:16.000Z","candidate_commit_started_at":"2026-11-30T00:44:00.000Z","candidate_commit_completed_at":"2026-11-30T00:45:20.000Z","main_update_ref_started_at":"2026-11-30T00:45:20.000Z","main_update_ref_completed_at":"2026-11-30T00:46:00.000Z","deployment_verification_started_at":"2026-11-30T00:46:00.000Z","deployment_build_succeeded_at":"2026-11-30T00:46:40.000Z","production_verified_at":"2026-11-30T00:47:26.000Z","terminal_at":"2026-11-30T00:47:26.000Z"},"error":null,"metrics":{"main_commits_created":1,"rankings_refresh_requests":0,"production_check_retries":0,"cache_reused":["unchanged US_BRIEF/US_TIME/US_UPDATED","current US ranking panels matching snapshot"],"published_files":["index.html","history/data/2026-11-30.json","history/manifest.json"],"wall_clock_seconds":687},"completed_at":"2026-11-30T00:47:26.000Z"}
+{
+  "schema_version": 1,
+  "run_id": "ah-review-20261130-20261130021210",
+  "date": "2026-11-30",
+  "owner": "MarketAhead A/H 09:15 增量复核",
+  "status": "running",
+  "stage": "incremental_review",
+  "started_at": "2026-11-30T02:12:10.000Z",
+  "heartbeat_at": "2026-11-30T02:12:10.000Z",
+  "lease_until": "2026-11-30T02:22:10.000Z",
+  "source_cutoff": "2026-11-30 08:40 CST",
+  "main_base_sha": "04ee5497d824ce524d624999680ad57dd3ab08ec",
+  "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+  "evidence": {
+    "exchange_session": {
+      "status": "verified_calendar",
+      "last_us_cash_session": "2026-11-27",
+      "reason": "Monday 2026-11-30 before US open; last completed NYSE/Nasdaq cash session was Friday 2026-11-27"
+    },
+    "rankings": {
+      "status": "ready",
+      "snapshot_sha": "c9df7fb83104683bf023f40176e813c2f4f09a0b",
+      "expected_session_date": "2026-11-27",
+      "publication_gate_ready": true,
+      "industry_status": "ok",
+      "concept_status": "ok",
+      "industry_rows": 10,
+      "concept_rows": 5
+    },
+    "akshare": {
+      "status": "stale_degraded",
+      "snapshot_sha": "78a92748c423e852724a3f44531b5a4d181a4722",
+      "fetched_at": "2026-11-27T16:35:44+08:00",
+      "A": {
+        "marketDate": "2026-11-27",
+        "marketPhase": "latest_close",
+        "calendarVerified": true,
+        "breadth": {
+          "advancers": 5382,
+          "decliners": 181,
+          "unchanged": 15,
+          "medianChangePct": 6.91
+        }
+      },
+      "HK": {
+        "marketPhase": "latest_close",
+        "breadth": {
+          "advancers": 1759,
+          "decliners": 647,
+          "unchanged": 756,
+          "medianChangePct": 0.7
+        }
+      },
+      "note": "Not refreshed on 2026-11-30; disclosed as 2026-11-27 latest-close baseline only"
+    },
+    "research": {
+      "status": "in_progress",
+      "discovery_sources": [
+        {
+          "name": "财联社/金十聚合盘前流",
+          "checked_at": "2026-11-30 08:36 CST"
+        },
+        {
+          "name": "东方财富财经早餐",
+          "url": "https://emwap.eastmoney.com/a/202611293942527859.html",
+          "checked_at": "2026-11-30 08:40 CST"
+        },
+        {
+          "name": "科创板日报早报",
+          "url": "https://www.cls.cn/subject/2012",
+          "checked_at": "2026-11-30 08:40 CST"
+        }
+      ],
+      "policies": [
+        {
+          "title": "国常会研究资本市场投融资综合改革",
+          "url": "https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml",
+          "published": "2026-11-27"
+        },
+        {
+          "title": "沪深交易所融资保证金比例下限调至80%",
+          "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+          "effective": "2026-11-30"
+        },
+        {
+          "title": "服务贸易发展十五五规划",
+          "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_6ed41ce4da7e40a4ba7c393a7135c784.html",
+          "published": "2026-11-26"
+        }
+      ],
+      "runtime_us_check": {
+        "status": "partial",
+        "checked_at": "2026-11-30 08:38 CST",
+        "futures": {
+          "NQ": "+0.37%",
+          "ES": "+0.27%",
+          "YM": "+0.16%",
+          "quote_time": "2026-11-30 07:25 CST",
+          "source": "Yahoo Finance delayed futures board"
+        },
+        "representatives": "new-session extended-hours quotes unavailable; Friday cash close retained only as panel context, not runtime quote"
+      }
+    },
+    "coverage": {
+      "cutoff": "2026-11-30 08:40 CST",
+      "discovery_sources": [
+        {
+          "name": "财联社/金十盘前流",
+          "checked_at": "2026-11-30 08:36 CST"
+        },
+        {
+          "name": "科创板日报早报",
+          "url": "https://www.cls.cn/subject/2012",
+          "checked_at": "2026-11-30 08:40 CST"
+        },
+        {
+          "name": "东方财富财经早餐",
+          "url": "https://emwap.eastmoney.com/a/202611293942527859.html",
+          "checked_at": "2026-11-30 08:40 CST"
+        }
+      ],
+      "primary_sources": [
+        "https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml",
+        "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+        "https://www.szse.cn/disclosure/notice/t20261122_623985.html",
+        "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_6ed41ce4da7e40a4ba7c393a7135c784.html",
+        "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692982.PDF",
+        "https://static.cninfo.com.cn/finalpage/2026-11-28/1225693775.PDF",
+        "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/603228_20261128_AJMS.pdf",
+        "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+        "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+      ],
+      "reconciliation": [
+        {
+          "theme": "Silver/Precious metals",
+          "rows": [
+            "白银 +11.20%",
+            "其他贵金属和采矿 +6.81%",
+            "黄金 +6.58%",
+            "白银概念 +7.51%"
+          ],
+          "decision": "no_candidate",
+          "reason": "No fresh verified A/H issuer-level catalyst in the coverage window; commodity volatility remains high"
+        },
+        {
+          "theme": "Computer hardware / storage / Apple-optical",
+          "rows": [
+            "计算机硬件 +7.56%",
+            "存储概念 +7.96%",
+            "苹果概念 +5.02%"
+          ],
+          "decision": "conditional_watch",
+          "candidates": [
+            "002281.SZ",
+            "002869.SZ"
+          ],
+          "reason": "Fresh verified cooperation/contracts, but Friday prices preceded weekend filings and do not confirm them"
+        },
+        {
+          "theme": "Lidar",
+          "rows": [
+            "激光雷达概念 +7.77%"
+          ],
+          "decision": "no_candidate",
+          "reason": "No fresh verified direct A/H issuer catalyst"
+        },
+        {
+          "theme": "Crypto mining",
+          "rows": [
+            "加密矿企 +5.34%"
+          ],
+          "decision": "no_candidate",
+          "reason": "No compliant verified A/H candidate"
+        },
+        {
+          "theme": "Application software",
+          "rows": [
+            "应用软件 +4.85%"
+          ],
+          "decision": "no_candidate",
+          "reason": "No fresh verified direct A/H issuer catalyst"
+        },
+        {
+          "theme": "Industry bottom cohort",
+          "rows": [
+            "服装零售 -0.25%",
+            "人力资源与就业服务 -0.66%",
+            "杂货店 -0.72%",
+            "基础设施运营 -0.93%",
+            "抵押贷款金融 -1.26%"
+          ],
+          "decision": "no_candidate",
+          "reason": "No material A/H mapping requiring a stock card"
+        }
+      ],
+      "company_events": 4,
+      "domestic_policy_events": 3,
+      "domestic_tech_industry_events": 4,
+      "major_news": 11
+    },
+    "candidates": [
+      {
+        "ticker": "002281.SZ",
+        "name": "光迅科技",
+        "decision": "conditional_watch",
+        "source": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692982.PDF",
+        "price_feedback": {
+          "market_date": "2026-11-27",
+          "close": 87.05,
+          "change_pct": 9.99,
+          "phase": "pre-announcement Friday close"
+        },
+        "confirmation": "Hold prior close and outperform optics/communications after open",
+        "invalidation": "Gap fade below prior close or persistent sector underperformance"
+      },
+      {
+        "ticker": "002869.SZ",
+        "name": "金溢科技",
+        "decision": "conditional_watch",
+        "source": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225693775.PDF",
+        "price_feedback": {
+          "market_date": "2026-11-27",
+          "close": 13.88,
+          "change_pct": 7.85,
+          "phase": "pre-announcement Friday close"
+        },
+        "confirmation": "Verified delivery/collection plus hold prior close and outperform computing hardware",
+        "invalidation": "Break prior close or contract execution slippage"
+      }
+    ],
+    "validation": {
+      "status": "passed",
+      "checks": {
+        "markerOutsideExact": true,
+        "usBriefExact": true,
+        "usTimeExact": true,
+        "usUpdatedExact": true,
+        "rootCN": true,
+        "rootEN": true,
+        "invalidCN": true,
+        "invalidEN": true,
+        "orderCN": true,
+        "orderEN": true,
+        "oneOvernightCN": true,
+        "oneOvernightEN": true,
+        "overnight3CN": true,
+        "overnight3EN": true,
+        "major11CN": true,
+        "major11EN": true,
+        "policy2CN": true,
+        "techDomestic2": true,
+        "company3CN": true,
+        "assetRows": true,
+        "keywords": true,
+        "cards": true,
+        "sectorTiles": true,
+        "classSequence": true,
+        "tickerSequence": true,
+        "historyExactlyAH": true,
+        "historyProtocol": true,
+        "manifestToday": true,
+        "manifestPrior": true,
+        "noHistoryRecord": true,
+        "allModules": true,
+        "rankingGate": true,
+        "rankingRows": true,
+        "akParsed": true,
+        "panelRows": true,
+        "panelNames": true,
+        "titleClean": true,
+        "sourceLine": true
+      },
+      "major_news_each_language": 11,
+      "overnight_items_each_language": 3,
+      "stock_cards_each_language": 2,
+      "bilingual_dom_balanced": true,
+      "negative_signal_not_long": true,
+      "marker_outside_exact": true,
+      "us_markers_exact": true,
+      "rankings_gate_ready": true,
+      "rankings_snapshot_sha": "c9df7fb83104683bf023f40176e813c2f4f09a0b"
+    },
+    "candidate_commit": "4b23f71afd883529f341f281ad45882a3f1276f8",
+    "github_update": {
+      "status": "success",
+      "main_head_sha": "4b23f71afd883529f341f281ad45882a3f1276f8",
+      "force": false
+    },
+    "github_readback": {
+      "status": "verified",
+      "main_head_sha": "4b23f71afd883529f341f281ad45882a3f1276f8",
+      "index_exact": true,
+      "history_json_exact": true,
+      "manifest_exact": true,
+      "verified_at": "2026-11-30T00:46:20.000Z"
+    },
+    "production": {
+      "status": "verified",
+      "project": "market-ahead",
+      "deployment_id": "dpl_FRWYkVjJG5a6EEz78B17B3SCPt4n",
+      "deployment_url": "market-ahead-bnb580nqt-zcluster-projects.vercel.app",
+      "deployment_state": "READY",
+      "production_alias": "premarketor.com",
+      "alias_deployment_match": true,
+      "homepage_http_status": 200,
+      "homepage_exact": true,
+      "history_page_http_status": 200,
+      "daily_json_http_status": 200,
+      "daily_json_exact": true,
+      "manifest_http_status": 200,
+      "manifest_exact": true,
+      "history_render_simulation": true,
+      "history_empty_state": false,
+      "verified_at": "2026-11-30T00:47:26.000Z"
+    }
+  },
+  "pending_increment": [],
+  "published_commit": "4b23f71afd883529f341f281ad45882a3f1276f8",
+  "candidate_commit": "4b23f71afd883529f341f281ad45882a3f1276f8",
+  "stage_timings": {
+    "rules_read_at": "2026-11-30T00:35:59.000Z",
+    "lease_acquired_at": "2026-11-30T00:35:59.000Z",
+    "research_started_at": "2026-11-30T00:36:20.000Z",
+    "research_completed_at": "2026-11-30T00:40:00.000Z",
+    "generation_started_at": "2026-11-30T00:40:00.000Z",
+    "generation_completed_at": "2026-11-30T00:42:30.000Z",
+    "validation_started_at": "2026-11-30T00:42:30.000Z",
+    "validation_completed_at": "2026-11-30T00:43:16.000Z",
+    "candidate_commit_started_at": "2026-11-30T00:44:00.000Z",
+    "candidate_commit_completed_at": "2026-11-30T00:45:20.000Z",
+    "main_update_ref_started_at": "2026-11-30T00:45:20.000Z",
+    "main_update_ref_completed_at": "2026-11-30T00:46:00.000Z",
+    "deployment_verification_started_at": "2026-11-30T00:46:00.000Z",
+    "deployment_build_succeeded_at": "2026-11-30T00:46:40.000Z",
+    "production_verified_at": "2026-11-30T00:47:26.000Z",
+    "terminal_at": "2026-11-30T00:47:26.000Z",
+    "review_rules_read_at": "2026-11-30T02:12:10.000Z",
+    "review_lease_acquired_at": "2026-11-30T02:12:10.000Z",
+    "review_research_started_at": "2026-11-30T02:12:10.000Z"
+  },
+  "error": null,
+  "metrics": {
+    "main_commits_created": 1,
+    "rankings_refresh_requests": 0,
+    "production_check_retries": 0,
+    "cache_reused": [
+      "unchanged US_BRIEF/US_TIME/US_UPDATED",
+      "current US ranking panels matching snapshot"
+    ],
+    "published_files": [
+      "index.html",
+      "history/data/2026-11-30.json",
+      "history/manifest.json"
+    ],
+    "wall_clock_seconds": 687,
+    "review_main_commits_created": 0,
+    "review_wall_clock_seconds": 0
+  },
+  "completed_at": null
+}
