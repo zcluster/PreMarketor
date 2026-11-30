@@ -4,10 +4,10 @@
   "date": "2026-11-30",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "candidate_commit",
+  "stage": "main_update_ref",
   "started_at": "2026-11-30T02:12:10.000Z",
-  "heartbeat_at": "2026-11-30T02:24:20.000Z",
-  "lease_until": "2026-11-30T02:36:20.000Z",
+  "heartbeat_at": "2026-11-30T02:27:00.000Z",
+  "lease_until": "2026-11-30T02:39:00.000Z",
   "source_cutoff": "2026-11-30 10:16 CST",
   "main_base_sha": "4b23f71afd883529f341f281ad45882a3f1276f8",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -278,7 +278,7 @@
       "scope_exact_three_files": true,
       "note": "Machine contract validation of candidate content and marker preservation; not an end-to-end production test"
     },
-    "candidate_commit": "4b23f71afd883529f341f281ad45882a3f1276f8",
+    "candidate_commit": "c66c1556a4e8ae618944bfe146cfd0f98c821548",
     "github_update": {
       "status": "success",
       "main_head_sha": "4b23f71afd883529f341f281ad45882a3f1276f8",
@@ -356,7 +356,7 @@
     }
   ],
   "published_commit": "4b23f71afd883529f341f281ad45882a3f1276f8",
-  "candidate_commit": "4b23f71afd883529f341f281ad45882a3f1276f8",
+  "candidate_commit": "c66c1556a4e8ae618944bfe146cfd0f98c821548",
   "stage_timings": {
     "rules_read_at": "2026-11-30T00:35:59.000Z",
     "lease_acquired_at": "2026-11-30T00:35:59.000Z",
@@ -382,7 +382,9 @@
     "review_generation_completed_at": "2026-11-30T02:23:30.000Z",
     "review_validation_started_at": "2026-11-30T02:23:30.000Z",
     "review_validation_completed_at": "2026-11-30T02:24:20.000Z",
-    "review_candidate_commit_started_at": "2026-11-30T02:24:20.000Z"
+    "review_candidate_commit_started_at": "2026-11-30T02:24:20.000Z",
+    "review_candidate_commit_completed_at": "2026-11-30T02:26:50.000Z",
+    "review_main_update_ref_started_at": "2026-11-30T02:27:00.000Z"
   },
   "error": null,
   "metrics": {
@@ -399,7 +401,7 @@
       "history/manifest.json"
     ],
     "wall_clock_seconds": 687,
-    "review_main_commits_created": 0,
+    "review_main_commits_created": 1,
     "review_wall_clock_seconds": 732
   },
   "completed_at": null
