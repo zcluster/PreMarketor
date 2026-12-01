@@ -4,10 +4,10 @@
   "date": "2026-12-01",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "validation",
+  "stage": "candidate_commit",
   "started_at": "2026-12-01T01:18:30.000Z",
-  "heartbeat_at": "2026-12-01T01:24:20.000Z",
-  "lease_until": "2026-12-01T01:36:20.000Z",
+  "heartbeat_at": "2026-12-01T01:26:45.000Z",
+  "lease_until": "2026-12-01T01:38:45.000Z",
   "source_cutoff": "2026-12-01T09:19:00+08:00",
   "main_base_sha": "1385974f3ec793a866e16bf5982aaf4abe942964",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -214,6 +214,31 @@
       "enter_body_count": 1,
       "decision": "publish_increment",
       "reason": "The post-cutoff margin-financing surge materially changes both liquidity assessment and leverage-risk warning"
+    },
+    "validation": {
+      "status": "passed",
+      "checked_at": "2026-12-01T01:26:45.000Z",
+      "changed_files": [
+        "index.html",
+        "history/data/2026-12-01.json",
+        "history/manifest.json"
+      ],
+      "checks": {
+        "exact_three_file_whitelist": true,
+        "index_only_ah_markers_changed": true,
+        "us_markers_exact": true,
+        "day_non_ah_entries_exact": true,
+        "manifest_prior_records_exact": true,
+        "cn_en_structure_isomorphic": true,
+        "news_items_each_language": 15,
+        "overnight_items_each_language": 3,
+        "stock_cards_each_language": 3,
+        "asset_rows_each_language": 6,
+        "risk_items_each_language": 5,
+        "material_increment_present": true,
+        "official_exchange_links_present": true,
+        "negative_recommendation_guard_preserved": true
+      }
     }
   },
   "pending_increment": [
@@ -240,7 +265,9 @@
     "review_research_completed_at": "2026-12-01T01:20:00.000Z",
     "review_generation_started_at": "2026-12-01T01:20:00.000Z",
     "review_generation_completed_at": "2026-12-01T01:24:20.000Z",
-    "review_validation_started_at": "2026-12-01T01:24:20.000Z"
+    "review_validation_started_at": "2026-12-01T01:24:20.000Z",
+    "review_validation_completed_at": "2026-12-01T01:26:45.000Z",
+    "review_candidate_commit_started_at": "2026-12-01T01:26:45.000Z"
   },
   "error": null,
   "metrics": {
@@ -255,7 +282,7 @@
     ],
     "duration_seconds": 781,
     "review_main_commits_created": 0,
-    "review_wall_clock_seconds": 350
+    "review_wall_clock_seconds": 495
   },
   "completed_at": null
 }
