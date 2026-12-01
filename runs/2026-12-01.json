@@ -4,10 +4,10 @@
   "date": "2026-12-01",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "candidate_commit",
+  "stage": "atomic_publish",
   "started_at": "2026-12-01T01:18:30.000Z",
-  "heartbeat_at": "2026-12-01T01:26:45.000Z",
-  "lease_until": "2026-12-01T01:38:45.000Z",
+  "heartbeat_at": "2026-12-01T01:28:45.000Z",
+  "lease_until": "2026-12-01T01:40:45.000Z",
   "source_cutoff": "2026-12-01T09:19:00+08:00",
   "main_base_sha": "1385974f3ec793a866e16bf5982aaf4abe942964",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -239,6 +239,16 @@
         "official_exchange_links_present": true,
         "negative_recommendation_guard_preserved": true
       }
+    },
+    "candidate": {
+      "commit": "e78831771b164d0fef810cc5af3417ef5c46955c",
+      "tree": "dfdfe607a6cd3fea3b87e1a007ac135da289a4bf",
+      "base": "1385974f3ec793a866e16bf5982aaf4abe942964",
+      "changed_files": [
+        "index.html",
+        "history/data/2026-12-01.json",
+        "history/manifest.json"
+      ]
     }
   },
   "pending_increment": [
@@ -249,7 +259,7 @@
     }
   ],
   "published_commit": "1385974f3ec793a866e16bf5982aaf4abe942964",
-  "candidate_commit": "1385974f3ec793a866e16bf5982aaf4abe942964",
+  "candidate_commit": "e78831771b164d0fef810cc5af3417ef5c46955c",
   "stage_timings": {
     "rules_read_at": "2026-12-01T00:33:58.000Z",
     "lease_acquired_at": "2026-12-01T00:33:58.000Z",
@@ -267,7 +277,9 @@
     "review_generation_completed_at": "2026-12-01T01:24:20.000Z",
     "review_validation_started_at": "2026-12-01T01:24:20.000Z",
     "review_validation_completed_at": "2026-12-01T01:26:45.000Z",
-    "review_candidate_commit_started_at": "2026-12-01T01:26:45.000Z"
+    "review_candidate_commit_started_at": "2026-12-01T01:26:45.000Z",
+    "review_candidate_commit_completed_at": "2026-12-01T01:28:45.000Z",
+    "review_atomic_publish_started_at": "2026-12-01T01:28:45.000Z"
   },
   "error": null,
   "metrics": {
@@ -282,7 +294,7 @@
     ],
     "duration_seconds": 781,
     "review_main_commits_created": 0,
-    "review_wall_clock_seconds": 495
+    "review_wall_clock_seconds": 615
   },
   "completed_at": null
 }
