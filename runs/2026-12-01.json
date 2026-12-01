@@ -4,11 +4,11 @@
   "date": "2026-12-01",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "incremental_review",
+  "stage": "generation",
   "started_at": "2026-12-01T01:18:30.000Z",
-  "heartbeat_at": "2026-12-01T01:18:30.000Z",
-  "lease_until": "2026-12-01T01:28:30.000Z",
-  "source_cutoff": "2026-12-01T08:40:00+08:00",
+  "heartbeat_at": "2026-12-01T01:20:00.000Z",
+  "lease_until": "2026-12-01T01:32:00.000Z",
+  "source_cutoff": "2026-12-01T09:19:00+08:00",
   "main_base_sha": "1385974f3ec793a866e16bf5982aaf4abe942964",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -176,9 +176,53 @@
         "us_exact": true,
         "css_script_exact": true
       }
+    },
+    "incremental_review": {
+      "status": "material_increment",
+      "checked_from": "2026-12-01T08:40:00+08:00",
+      "checked_to": "2026-12-01T09:19:00+08:00",
+      "discovery_sources": [
+        {
+          "name": "财联社电报",
+          "url": "https://m.cls.cn/telegraph?id=1244975",
+          "checked_at": "2026-12-01 09:18 CST"
+        },
+        {
+          "name": "金十全球财经早餐",
+          "url": "https://xnews.jin10.com/details/236399",
+          "checked_at": "2026-12-01 09:18 CST"
+        }
+      ],
+      "items": [
+        {
+          "title": "两市融资余额增加569.83亿元",
+          "first_available_at": "2026-12-01 08:47 CST",
+          "source": "财联社/Wind汇总的沪深交易所数据",
+          "detail": "11月30日上交所融资余额11357.98亿元、深交所10282.96亿元，合计21640.94亿元，较前一交易日增加569.83亿元",
+          "materiality": "material",
+          "impact": "显著增强流动性与风险偏好，同时放大高波动科技与事件股的杠杆回撤风险",
+          "decision": "enter_body"
+        },
+        {
+          "title": "机器人研报/VIP摘要",
+          "first_available_at": "2026-12-01 08:42 CST",
+          "source": "财联社VIP摘要",
+          "materiality": "not_material",
+          "reason": "非新原始政策或公司披露，不单独进入正文"
+        }
+      ],
+      "enter_body_count": 1,
+      "decision": "publish_increment",
+      "reason": "The post-cutoff margin-financing surge materially changes both liquidity assessment and leverage-risk warning"
     }
   },
-  "pending_increment": [],
+  "pending_increment": [
+    {
+      "type": "liquidity",
+      "title": "两市融资余额单日增加569.83亿元",
+      "status": "verified_material"
+    }
+  ],
   "published_commit": "1385974f3ec793a866e16bf5982aaf4abe942964",
   "candidate_commit": "1385974f3ec793a866e16bf5982aaf4abe942964",
   "stage_timings": {
@@ -192,7 +236,9 @@
     "production_verified_at": "2026-12-01T00:46:58.773Z",
     "review_rules_read_at": "2026-12-01T01:18:30.000Z",
     "review_lease_acquired_at": "2026-12-01T01:18:30.000Z",
-    "review_research_started_at": "2026-12-01T01:18:30.000Z"
+    "review_research_started_at": "2026-12-01T01:18:30.000Z",
+    "review_research_completed_at": "2026-12-01T01:20:00.000Z",
+    "review_generation_started_at": "2026-12-01T01:20:00.000Z"
   },
   "error": null,
   "metrics": {
@@ -207,7 +253,7 @@
     ],
     "duration_seconds": 781,
     "review_main_commits_created": 0,
-    "review_wall_clock_seconds": 0
+    "review_wall_clock_seconds": 90
   },
   "completed_at": null
 }
