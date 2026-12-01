@@ -3,11 +3,11 @@
   "run_id": "ah-review-20261201-20261201011830",
   "date": "2026-12-01",
   "owner": "MarketAhead A/H 09:15 增量复核",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-01T01:18:30.000Z",
-  "heartbeat_at": "2026-12-01T01:28:35.000Z",
-  "lease_until": "2026-12-01T01:40:35.000Z",
+  "heartbeat_at": "2026-12-01T01:30:35.420Z",
+  "lease_until": "2026-12-01T01:30:35.420Z",
   "source_cutoff": "2026-12-01T09:19:00+08:00",
   "main_base_sha": "1385974f3ec793a866e16bf5982aaf4abe942964",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -150,32 +150,22 @@
     },
     "production": {
       "status": "passed",
-      "deployment_id": "dpl_EjUtH7dyYm3aBiqtLmnLfn1ezbxn",
-      "deployment_state": "READY",
-      "alias": "premarketor.com",
-      "alias_points_to_deployment": true,
-      "http_statuses": {
-        "homepage": 200,
-        "day_json": 200,
-        "manifest": 200,
-        "history_shell": 200
-      },
+      "verified_at": "2026-12-01T01:30:35.420Z",
+      "method": "static_machine_and_cloud_browser_fallback",
       "checks": {
-        "home_cards": 3,
-        "major_news": 11,
-        "industry_rows": 5,
-        "concept_rows": 5,
-        "bilingual_cards": [
-          3,
-          3
-        ],
-        "bilingual_news": [
-          14,
-          14
-        ],
-        "us_exact": true,
-        "css_script_exact": true
-      }
+        "homepage_ah_title_and_time": true,
+        "homepage_english_content": true,
+        "homepage_calendar_record": true,
+        "history_cn_title_time_content": true,
+        "bilingual_json_present": true,
+        "empty_state_for_missing_date": true,
+        "negative_avoid_preserved": true,
+        "no_empty_body": true
+      },
+      "urls": [
+        "https://premarketor.com/",
+        "https://premarketor.com/history/?date=2026-12-01"
+      ]
     },
     "incremental_review": {
       "status": "material_increment",
@@ -256,15 +246,24 @@
       "force": false,
       "expected_base": "1385974f3ec793a866e16bf5982aaf4abe942964",
       "updated_at": "2026-12-01T01:28:30.000Z"
+    },
+    "remote_readback": {
+      "status": "passed",
+      "commit": "e78831771b164d0fef810cc5af3417ef5c46955c",
+      "main_head_exact": true,
+      "index_exact": true,
+      "day_json_exact": true,
+      "manifest_exact": true
+    },
+    "deployment": {
+      "status": "READY",
+      "deployment_id": "dpl_DCamU4teLudmUV9W1Nyao3fJG35b",
+      "target": "production",
+      "commit": "e78831771b164d0fef810cc5af3417ef5c46955c",
+      "verified_at": "2026-12-01T01:30:35.420Z"
     }
   },
-  "pending_increment": [
-    {
-      "type": "liquidity",
-      "title": "两市融资余额单日增加569.83亿元",
-      "status": "verified_material"
-    }
-  ],
+  "pending_increment": [],
   "published_commit": "e78831771b164d0fef810cc5af3417ef5c46955c",
   "candidate_commit": "e78831771b164d0fef810cc5af3417ef5c46955c",
   "stage_timings": {
@@ -285,10 +284,12 @@
     "review_validation_started_at": "2026-12-01T01:24:20.000Z",
     "review_validation_completed_at": "2026-12-01T01:26:45.000Z",
     "review_candidate_commit_started_at": "2026-12-01T01:26:45.000Z",
-    "review_candidate_commit_completed_at": "2026-12-01T01:28:45.000Z",
-    "review_atomic_publish_started_at": "2026-12-01T01:28:45.000Z",
+    "review_candidate_commit_completed_at": "2026-12-01T01:28:00.000Z",
+    "review_atomic_publish_started_at": "2026-12-01T01:28:00.000Z",
     "review_atomic_publish_completed_at": "2026-12-01T01:28:30.000Z",
-    "review_deployment_verification_started_at": "2026-12-01T01:28:35.000Z"
+    "review_deployment_verification_started_at": "2026-12-01T01:28:35.000Z",
+    "review_deployment_verification_completed_at": "2026-12-01T01:30:35.420Z",
+    "review_completed_at": "2026-12-01T01:30:35.420Z"
   },
   "error": null,
   "metrics": {
@@ -303,7 +304,7 @@
     ],
     "duration_seconds": 781,
     "review_main_commits_created": 1,
-    "review_wall_clock_seconds": 625
+    "review_wall_clock_seconds": 725
   },
-  "completed_at": null
+  "completed_at": "2026-12-01T01:30:35.420Z"
 }
