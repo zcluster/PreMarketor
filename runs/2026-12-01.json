@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "run_id": "ah-20261201-20261201083358",
+  "run_id": "ah-review-20261201-20261201011830",
   "date": "2026-12-01",
-  "owner": "发布 MarketAhead A/H 早报",
-  "status": "published",
-  "stage": "published",
-  "started_at": "2026-12-01T00:33:58.000Z",
-  "heartbeat_at": "2026-12-01T00:46:58.773Z",
-  "lease_until": "2026-12-01T00:46:58.773Z",
+  "owner": "MarketAhead A/H 09:15 增量复核",
+  "status": "running",
+  "stage": "incremental_review",
+  "started_at": "2026-12-01T01:18:30.000Z",
+  "heartbeat_at": "2026-12-01T01:18:30.000Z",
+  "lease_until": "2026-12-01T01:28:30.000Z",
   "source_cutoff": "2026-12-01T08:40:00+08:00",
-  "main_base_sha": "b774954d77849f78a373ad773156b871aecfbd56",
+  "main_base_sha": "1385974f3ec793a866e16bf5982aaf4abe942964",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "exchange_session": {
@@ -189,7 +189,10 @@
     "validation_completed_at": "2026-12-01T00:43:34.069Z",
     "candidate_created_at": "2026-12-01T00:44:33.917Z",
     "main_updated_at": "2026-12-01T00:45:12.790Z",
-    "production_verified_at": "2026-12-01T00:46:58.773Z"
+    "production_verified_at": "2026-12-01T00:46:58.773Z",
+    "review_rules_read_at": "2026-12-01T01:18:30.000Z",
+    "review_lease_acquired_at": "2026-12-01T01:18:30.000Z",
+    "review_research_started_at": "2026-12-01T01:18:30.000Z"
   },
   "error": null,
   "metrics": {
@@ -202,7 +205,9 @@
       "history/data/2026-12-01.json",
       "history/manifest.json"
     ],
-    "duration_seconds": 781
+    "duration_seconds": 781,
+    "review_main_commits_created": 0,
+    "review_wall_clock_seconds": 0
   },
-  "completed_at": "2026-12-01T00:46:58.773Z"
+  "completed_at": null
 }
