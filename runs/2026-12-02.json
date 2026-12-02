@@ -4,10 +4,10 @@
   "date": "2026-12-02",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "validation",
+  "stage": "candidate_commit",
   "started_at": "2026-12-02T01:41:21.120Z",
-  "heartbeat_at": "2026-12-02T01:51:25.108Z",
-  "lease_until": "2026-12-02T02:03:25.108Z",
+  "heartbeat_at": "2026-12-02T01:53:17.707Z",
+  "lease_until": "2026-12-02T02:05:17.707Z",
   "source_cutoff": "2026-12-02T09:42:00+08:00",
   "main_base_sha": "1d14c432a23ba06044901c22384e627a038f1f94",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -342,6 +342,44 @@
           "history/data/2026-12-02.json",
           "history/manifest.json"
         ]
+      },
+      "validation": {
+        "ok": true,
+        "checks": {
+          "files_exact": [
+            "index.html",
+            "history/data/2026-12-02.json",
+            "history/manifest.json"
+          ],
+          "index_outside_ah_unchanged": true,
+          "us_brief_unchanged": true,
+          "us_time_unchanged": true,
+          "us_updated_unchanged": true,
+          "homepage_archive_cn_exact": true,
+          "ah_time_consistent": true,
+          "title_summary_consistent": true,
+          "entry_types_preserved": true,
+          "non_ah_preserved": true,
+          "prior_manifest_preserved": true,
+          "manifest_contract": true,
+          "bilingual_news": true,
+          "bilingual_stock_cards": true,
+          "bilingual_assets": true,
+          "bilingual_sector_board": true,
+          "bilingual_logic_chain": true,
+          "bilingual_risk": true,
+          "overnight_module_once": true,
+          "module_order": true,
+          "hstech_open_value": true,
+          "new_facts_bilingual": true,
+          "no_false_gpt": true,
+          "cards_preserved": true,
+          "negative_not_bullish": true,
+          "source_cutoff_and_degradation": true,
+          "rankings_unchanged": true,
+          "rankings_ready": true,
+          "clean_title": true
+        }
       }
     }
   },
@@ -387,7 +425,9 @@
     "review_research_completed_at": "2026-12-02T01:43:36.871Z",
     "review_generation_started_at": "2026-12-02T01:43:36.871Z",
     "review_generation_completed_at": "2026-12-02T01:51:25.108Z",
-    "review_validation_started_at": "2026-12-02T01:51:25.108Z"
+    "review_validation_started_at": "2026-12-02T01:51:25.108Z",
+    "review_validation_completed_at": "2026-12-02T01:53:17.707Z",
+    "review_candidate_commit_started_at": "2026-12-02T01:53:17.707Z"
   },
   "error": null,
   "metrics": {
@@ -402,7 +442,7 @@
     ],
     "wall_clock_seconds": 903,
     "review_main_commits_created": 0,
-    "review_wall_clock_seconds": 136
+    "review_wall_clock_seconds": 717
   },
   "completed_at": null
 }
