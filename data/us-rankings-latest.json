@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-02T08:31:39+08:00",
+  "attemptedAt": "2026-12-03T00:49:49+08:00",
   "status": "ok",
   "groups": {
     "industry": {
@@ -9,7 +9,7 @@
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-02T08:31:39+08:00",
+      "fetchedAt": "2026-12-03T00:49:49+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -17,144 +17,144 @@
       },
       "top": [
         {
-          "name": "电气设备及零件",
-          "nameEn": "Electrical Equipment & Parts",
-          "code": "BK2493",
-          "changePct": "+9.17%",
-          "leaderName": "Elong Power",
-          "leaderTicker": "ELPW",
-          "leaderChangePct": "+47.86%",
+          "name": "抵押贷款金融",
+          "nameEn": "Mortgage Finance",
+          "code": "BK2479",
+          "changePct": "+3.72%",
+          "leaderName": "Beeline Holdings",
+          "leaderTicker": "BLNE",
+          "leaderChangePct": "+8.82%",
           "breadth": {
-            "advancers": 43,
-            "decliners": 10,
-            "unchanged": 3
+            "advancers": 7,
+            "decliners": 5,
+            "unchanged": 1
           }
         },
         {
-          "name": "电子元件",
-          "nameEn": "Electronic Components",
-          "code": "BK2072",
-          "changePct": "+6.08%",
-          "leaderName": "Research Frontiers",
-          "leaderTicker": "REFR",
-          "leaderChangePct": "+22.80%",
+          "name": "可再生能源公用事业",
+          "nameEn": "Utilities - Renewable",
+          "code": "BK2461",
+          "changePct": "+3.60%",
+          "leaderName": "Verde Clean Fuels",
+          "leaderTicker": "VGAS",
+          "leaderChangePct": "+211.37%",
           "breadth": {
-            "advancers": 38,
-            "decliners": 4,
+            "advancers": 16,
+            "decliners": 2,
             "unchanged": 2
           }
         },
         {
-          "name": "计算机硬件",
-          "nameEn": "Computer Hardware",
-          "code": "BK2492",
-          "changePct": "+6.01%",
-          "leaderName": "AMC Robotics",
-          "leaderTicker": "AMCI",
-          "leaderChangePct": "+15.00%",
+          "name": "生物技术",
+          "nameEn": "Biotechnology",
+          "code": "BK2069",
+          "changePct": "+3.12%",
+          "leaderName": "GeoVax Labs",
+          "leaderTicker": "GOVX",
+          "leaderChangePct": "+20.00%",
           "breadth": {
-            "advancers": 33,
-            "decliners": 10,
-            "unchanged": 3
+            "advancers": 417,
+            "decliners": 173,
+            "unchanged": 17
           }
         },
         {
-          "name": "太阳能",
-          "nameEn": "Solar",
-          "code": "BK2047",
-          "changePct": "+5.99%",
-          "leaderName": "SunScout Holding",
-          "leaderTicker": "SNSC",
-          "leaderChangePct": "+15.64%",
+          "name": "酿酒厂",
+          "nameEn": "Beverages - Wineries & Distilleries",
+          "code": "BK2464",
+          "changePct": "+3.02%",
+          "leaderName": "LQR House",
+          "leaderTicker": "YHC",
+          "leaderChangePct": "+10.49%",
           "breadth": {
-            "advancers": 18,
-            "decliners": 4,
+            "advancers": 7,
+            "decliners": 6,
             "unchanged": 0
           }
         },
         {
-          "name": "建筑工程",
-          "nameEn": "Engineering & Construction",
-          "code": "BK2033",
-          "changePct": "+5.47%",
-          "leaderName": "MasTec",
-          "leaderTicker": "MTZ",
-          "leaderChangePct": "+13.97%",
+          "name": "诊断与研究",
+          "nameEn": "Diagnostics & Research",
+          "code": "BK2011",
+          "changePct": "+2.72%",
+          "leaderName": "Quantum Cyber",
+          "leaderTicker": "QUCY",
+          "leaderChangePct": "+15.98%",
           "breadth": {
-            "advancers": 43,
+            "advancers": 37,
             "decliners": 6,
-            "unchanged": 3
+            "unchanged": 4
           }
         }
       ],
       "bottom": [
         {
-          "name": "住宅施工",
-          "nameEn": "Residential Construction",
-          "code": "BK2005",
-          "changePct": "-1.98%",
-          "leaderName": "HOVNANIAN ENTERPRISES INC PRF STK SERIES 'A' USD25.00",
-          "leaderTicker": "HOVNP",
-          "leaderChangePct": "+3.81%",
+          "name": "太阳能",
+          "nameEn": "Solar",
+          "code": "BK2047",
+          "changePct": "-1.96%",
+          "leaderName": "Zeo Energy",
+          "leaderTicker": "ZEO",
+          "leaderChangePct": "+30.26%",
           "breadth": {
-            "advancers": 5,
-            "decliners": 15,
+            "advancers": 12,
+            "decliners": 9,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "半导体",
+          "nameEn": "Semiconductors",
+          "code": "BK2015",
+          "changePct": "-1.97%",
+          "leaderName": "SEALSQ Corp",
+          "leaderTicker": "LAES",
+          "leaderChangePct": "+3.16%",
+          "breadth": {
+            "advancers": 7,
+            "decliners": 59,
+            "unchanged": 2
+          }
+        },
+        {
+          "name": "半导体设备与材料",
+          "nameEn": "Semiconductor Equipment & Materials",
+          "code": "BK2016",
+          "changePct": "-2.44%",
+          "leaderName": "科休半导体",
+          "leaderTicker": "COHU",
+          "leaderChangePct": "+2.38%",
+          "breadth": {
+            "advancers": 3,
+            "decliners": 28,
             "unchanged": 0
           }
         },
         {
-          "name": "人力资源与就业服务",
-          "nameEn": "Staffing & Employment Services",
-          "code": "BK2496",
-          "changePct": "-2.52%",
-          "leaderName": "迦里仕人才",
-          "leaderTicker": "GLXG",
-          "leaderChangePct": "+4.76%",
-          "breadth": {
-            "advancers": 2,
-            "decliners": 17,
-            "unchanged": 1
-          }
-        },
-        {
-          "name": "医疗分销",
-          "nameEn": "Medical Distribution",
-          "code": "BK2220",
-          "changePct": "-3.07%",
-          "leaderName": "DataMEDS AI",
-          "leaderTicker": "MEDS",
-          "leaderChangePct": "+14.53%",
+          "name": "钢",
+          "nameEn": "Steel",
+          "code": "BK2101",
+          "changePct": "-2.89%",
+          "leaderName": "正康国际",
+          "leaderTicker": "ZKIN",
+          "leaderChangePct": "+3.34%",
           "breadth": {
             "advancers": 4,
-            "decliners": 6,
-            "unchanged": 1
+            "decliners": 15,
+            "unchanged": 2
           }
         },
         {
-          "name": "医疗保健设施",
-          "nameEn": "Medical Care Facilities",
-          "code": "BK2486",
-          "changePct": "-3.34%",
-          "leaderName": "Strata Critical Medical",
-          "leaderTicker": "SRTA",
-          "leaderChangePct": "+8.52%",
+          "name": "百货公司",
+          "nameEn": "Department Stores",
+          "code": "BK2080",
+          "changePct": "-5.96%",
+          "leaderName": "DILLARDS CAP TR I 7.5% PRF CAP SECS USD25",
+          "leaderTicker": "DDT",
+          "leaderChangePct": "+0.63%",
           "breadth": {
-            "advancers": 12,
-            "decliners": 35,
-            "unchanged": 5
-          }
-        },
-        {
-          "name": "动力煤",
-          "nameEn": "Thermal Coal",
-          "code": "BK2487",
-          "changePct": "-4.52%",
-          "leaderName": "NACCO Industries",
-          "leaderTicker": "NC",
-          "leaderChangePct": "+1.01%",
-          "breadth": {
-            "advancers": 1,
-            "decliners": 4,
+            "advancers": 3,
+            "decliners": 2,
             "unchanged": 0
           }
         }
@@ -167,25 +167,25 @@
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-02T08:31:39+08:00",
+      "fetchedAt": "2026-12-03T00:49:49+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
         "pageCount": 5,
-        "total": 118
+        "total": 106
       },
       "top": [
         {
-          "name": "SOL储备概念",
-          "nameEn": "SOL reserve concept",
-          "code": "BK23797",
-          "changePct": "+14.82%",
-          "leaderName": "Defi Technologies",
-          "leaderTicker": "DEFT",
-          "leaderChangePct": "+36.16%",
+          "name": "医药外包概念",
+          "nameEn": "CRO",
+          "code": "BK2528",
+          "changePct": "+3.17%",
+          "leaderName": "查尔斯河实验室",
+          "leaderTicker": "CRL",
+          "leaderChangePct": "+5.20%",
           "breadth": {
-            "advancers": 7,
-            "decliners": 2,
+            "advancers": 5,
+            "decliners": 0,
             "unchanged": 0
           }
         },
@@ -193,10 +193,10 @@
           "name": "加密矿企",
           "nameEn": "Crypto Mining",
           "code": "BK23921",
-          "changePct": "+7.88%",
-          "leaderName": "Hut 8",
-          "leaderTicker": "HUT",
-          "leaderChangePct": "+15.21%",
+          "changePct": "+2.76%",
+          "leaderName": "CleanSpark",
+          "leaderTicker": "CLSK",
+          "leaderChangePct": "+4.73%",
           "breadth": {
             "advancers": 14,
             "decliners": 0,
@@ -204,13 +204,13 @@
           }
         },
         {
-          "name": "激光雷达概念",
-          "nameEn": "Lidar Technology",
-          "code": "BK2539",
-          "changePct": "+7.01%",
-          "leaderName": "维视图像",
-          "leaderTicker": "MVIS",
-          "leaderChangePct": "+14.86%",
+          "name": "基因编辑",
+          "nameEn": "Gene Editing",
+          "code": "BK2569",
+          "changePct": "+2.68%",
+          "leaderName": "Editas Medicine",
+          "leaderTicker": "EDIT",
+          "leaderChangePct": "+3.72%",
           "breadth": {
             "advancers": 6,
             "decliners": 1,
@@ -218,30 +218,30 @@
           }
         },
         {
-          "name": "加密储备概念",
-          "nameEn": "Crypto Treasury",
-          "code": "BK23920",
-          "changePct": "+6.91%",
-          "leaderName": "Defi Technologies",
-          "leaderTicker": "DEFT",
-          "leaderChangePct": "+36.16%",
+          "name": "减肥药概念",
+          "nameEn": "Weight Loss Drugs",
+          "code": "BK2152",
+          "changePct": "+2.56%",
+          "leaderName": "Altimmune",
+          "leaderTicker": "ALT",
+          "leaderChangePct": "+4.55%",
           "breadth": {
-            "advancers": 25,
-            "decliners": 6,
-            "unchanged": 1
+            "advancers": 10,
+            "decliners": 1,
+            "unchanged": 0
           }
         },
         {
-          "name": "WSB热门概念",
-          "nameEn": "WallStreetBets",
-          "code": "BK2555",
-          "changePct": "+6.17%",
-          "leaderName": "Beyond Meat",
-          "leaderTicker": "BYND",
-          "leaderChangePct": "+18.06%",
+          "name": "抗癌医药",
+          "nameEn": "Cancer Research",
+          "code": "BK2573",
+          "changePct": "+2.15%",
+          "leaderName": "诺华制药",
+          "leaderTicker": "NVS",
+          "leaderChangePct": "+3.13%",
           "breadth": {
-            "advancers": 16,
-            "decliners": 6,
+            "advancers": 6,
+            "decliners": 1,
             "unchanged": 0
           }
         }
@@ -254,9 +254,9 @@
   "publicationGate": {
     "ready": true,
     "expected_session_date": "2026-12-01",
-    "checked_at": "2026-12-02T08:31:44+08:00",
-    "request_id": "ah-20261202-20261202083021",
-    "groups_sha256": "ef06d0010d56db655d42d59b63dc6c467cf565867af0d400f7bfbf1b791aab41",
+    "checked_at": "2026-12-03T00:50:05+08:00",
+    "request_id": null,
+    "groups_sha256": "0171010a4bc523cb236797488171044c9b8e5b7a6bc730f66b7c0707ec33d9c9",
     "errors": []
   }
 }
