@@ -4,10 +4,10 @@
   "date": "2026-12-02",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "candidate_commit",
+  "stage": "atomic_publish",
   "started_at": "2026-12-02T01:41:21.120Z",
-  "heartbeat_at": "2026-12-02T01:53:17.707Z",
-  "lease_until": "2026-12-02T02:05:17.707Z",
+  "heartbeat_at": "2026-12-02T01:54:17.772Z",
+  "lease_until": "2026-12-02T02:06:17.772Z",
   "source_cutoff": "2026-12-02T09:42:00+08:00",
   "main_base_sha": "1d14c432a23ba06044901c22384e627a038f1f94",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -341,7 +341,13 @@
           "index.html",
           "history/data/2026-12-02.json",
           "history/manifest.json"
-        ]
+        ],
+        "blobs": {
+          "i": "e6fe4296ba97f47cce49cb9d8690b8aa023c9438",
+          "d": "3ac78fa74dc9a0f2b0414b2cc5a9f2fb23a6297e",
+          "m": "7fdf6932edafdce250de406e8b0692f70f34cd9b"
+        },
+        "commit": "34d606f6835d3040e6c70dec516234d465ce3e56"
       },
       "validation": {
         "ok": true,
@@ -401,7 +407,7 @@
     }
   ],
   "published_commit": "1d14c432a23ba06044901c22384e627a038f1f94",
-  "candidate_commit": "1d14c432a23ba06044901c22384e627a038f1f94",
+  "candidate_commit": "34d606f6835d3040e6c70dec516234d465ce3e56",
   "stage_timings": {
     "rules_read_at": "2026-12-02T00:30:21.000Z",
     "lease_acquired_at": "2026-12-02T00:30:21.000Z",
@@ -427,7 +433,9 @@
     "review_generation_completed_at": "2026-12-02T01:51:25.108Z",
     "review_validation_started_at": "2026-12-02T01:51:25.108Z",
     "review_validation_completed_at": "2026-12-02T01:53:17.707Z",
-    "review_candidate_commit_started_at": "2026-12-02T01:53:17.707Z"
+    "review_candidate_commit_started_at": "2026-12-02T01:53:17.707Z",
+    "review_candidate_commit_created_at": "2026-12-02T01:54:17.772Z",
+    "review_main_update_started_at": "2026-12-02T01:54:17.772Z"
   },
   "error": null,
   "metrics": {
