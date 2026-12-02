@@ -3,11 +3,11 @@
   "run_id": "ah-review-20261202-20261202014121",
   "date": "2026-12-02",
   "owner": "MarketAhead A/H 09:15 增量复核",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-02T01:41:21.120Z",
-  "heartbeat_at": "2026-12-02T01:54:59.632Z",
-  "lease_until": "2026-12-02T02:06:59.632Z",
+  "heartbeat_at": "2026-12-02T01:57:33.834Z",
+  "lease_until": "2026-12-02T01:57:33.834Z",
   "source_cutoff": "2026-12-02T09:42:00+08:00",
   "main_base_sha": "1d14c432a23ba06044901c22384e627a038f1f94",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -386,26 +386,71 @@
           "rankings_ready": true,
           "clean_title": true
         }
+      },
+      "remote_readback": {
+        "head": "34d606f6835d3040e6c70dec516234d465ce3e56",
+        "headExact": true,
+        "exact": {
+          "index": true,
+          "day": true,
+          "manifest": true
+        },
+        "blobs": {
+          "index": "e6fe4296ba97f47cce49cb9d8690b8aa023c9438",
+          "day": "3ac78fa74dc9a0f2b0414b2cc5a9f2fb23a6297e",
+          "manifest": "7fdf6932edafdce250de406e8b0692f70f34cd9b"
+        },
+        "rankingsUnchanged": true
+      },
+      "deployment": {
+        "status": "READY",
+        "target": "production",
+        "deployment_id": "dpl_6RNygbNCm3n7cPFJtRcgjn5enng7",
+        "commit": "34d606f6835d3040e6c70dec516234d465ce3e56"
+      },
+      "production": {
+        "checked_at": "2026-12-02 09:55 CST",
+        "homepage": {
+          "url": "https://premarketor.com/",
+          "time": "2026-12-02 09:43 CST",
+          "cn": true,
+          "en": true,
+          "major_news_each": 12,
+          "overnight_each": 3,
+          "stock_cards_each": 3,
+          "nonempty": true
+        },
+        "archive_page": {
+          "url": "https://premarketor.com/history/?date=2026-12-02",
+          "title": true,
+          "time": true,
+          "cn": true,
+          "nonempty": true
+        },
+        "archive_json": {
+          "url": "https://premarketor.com/history/data/2026-12-02.json",
+          "parsed": true,
+          "cn_len": 11607,
+          "en_len": 19154,
+          "exact_bilingual_facts": true
+        },
+        "manifest": {
+          "url": "https://premarketor.com/history/manifest.json",
+          "record_exact": true,
+          "types": [
+            "AH"
+          ],
+          "file": "history/data/2026-12-02.json"
+        }
+      },
+      "state_validation": {
+        "script_sha": "1b2622292fcaa1a9ed6c775d1a9890b8d93c5b42",
+        "ok": true,
+        "errors": []
       }
     }
   },
-  "pending_increment": [
-    {
-      "type": "market_open",
-      "title": "港股开盘分化与AI/半导体相对强势",
-      "status": "verified_material"
-    },
-    {
-      "type": "liquidity",
-      "title": "央行7060亿元隔夜逆回购",
-      "status": "verified_material"
-    },
-    {
-      "type": "clarification",
-      "title": "小鹏IRON出口管制澄清",
-      "status": "verified_material"
-    }
-  ],
+  "pending_increment": [],
   "published_commit": "34d606f6835d3040e6c70dec516234d465ce3e56",
   "candidate_commit": "34d606f6835d3040e6c70dec516234d465ce3e56",
   "stage_timings": {
@@ -437,7 +482,9 @@
     "review_candidate_commit_created_at": "2026-12-02T01:54:17.772Z",
     "review_main_update_started_at": "2026-12-02T01:54:17.772Z",
     "review_main_updated_at": "2026-12-02T01:54:59.632Z",
-    "review_deployment_verification_started_at": "2026-12-02T01:54:59.632Z"
+    "review_deployment_verification_started_at": "2026-12-02T01:54:59.632Z",
+    "review_deployment_verified_at": "2026-12-02T01:57:33.834Z",
+    "review_completed_at": "2026-12-02T01:57:33.834Z"
   },
   "error": null,
   "metrics": {
@@ -451,8 +498,8 @@
       "history/manifest.json"
     ],
     "wall_clock_seconds": 903,
-    "review_main_commits_created": 0,
-    "review_wall_clock_seconds": 717
+    "review_main_commits_created": 1,
+    "review_wall_clock_seconds": 973
   },
-  "completed_at": null
+  "completed_at": "2026-12-02T01:57:33.834Z"
 }
