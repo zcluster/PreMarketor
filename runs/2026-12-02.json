@@ -4,10 +4,10 @@
   "date": "2026-12-02",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "generation",
+  "stage": "validation",
   "started_at": "2026-12-02T01:41:21.120Z",
-  "heartbeat_at": "2026-12-02T01:43:36.871Z",
-  "lease_until": "2026-12-02T01:55:36.871Z",
+  "heartbeat_at": "2026-12-02T01:51:25.108Z",
+  "lease_until": "2026-12-02T02:03:25.108Z",
   "source_cutoff": "2026-12-02T09:42:00+08:00",
   "main_base_sha": "1d14c432a23ba06044901c22384e627a038f1f94",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -333,7 +333,16 @@
         }
       ],
       "enter_body_count": 3,
-      "decision": "publish_increment"
+      "decision": "publish_increment",
+      "candidate": {
+        "title": "港股低开但AI半导体逆势，7060亿元逆回购与机器人澄清强化结构分化",
+        "updated": "2026-12-02 09:43 CST",
+        "files": [
+          "index.html",
+          "history/data/2026-12-02.json",
+          "history/manifest.json"
+        ]
+      }
     }
   },
   "pending_increment": [
@@ -376,7 +385,9 @@
     "review_lease_acquired_at": "2026-12-02T01:41:21.120Z",
     "review_research_started_at": "2026-12-02T01:41:21.120Z",
     "review_research_completed_at": "2026-12-02T01:43:36.871Z",
-    "review_generation_started_at": "2026-12-02T01:43:36.871Z"
+    "review_generation_started_at": "2026-12-02T01:43:36.871Z",
+    "review_generation_completed_at": "2026-12-02T01:51:25.108Z",
+    "review_validation_started_at": "2026-12-02T01:51:25.108Z"
   },
   "error": null,
   "metrics": {
