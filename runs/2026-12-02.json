@@ -4,11 +4,11 @@
   "date": "2026-12-02",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "incremental_review",
+  "stage": "generation",
   "started_at": "2026-12-02T01:41:21.120Z",
-  "heartbeat_at": "2026-12-02T01:41:21.120Z",
-  "lease_until": "2026-12-02T01:51:21.120Z",
-  "source_cutoff": "2026-12-02T08:36:25+08:00",
+  "heartbeat_at": "2026-12-02T01:43:36.871Z",
+  "lease_until": "2026-12-02T01:55:36.871Z",
+  "source_cutoff": "2026-12-02T09:42:00+08:00",
   "main_base_sha": "1d14c432a23ba06044901c22384e627a038f1f94",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -274,9 +274,85 @@
         "us_markers_preserved": true,
         "history_nonempty": true
       }
+    },
+    "incremental_review": {
+      "status": "material_increment",
+      "checked_from": "2026-12-02T08:36:25+08:00",
+      "checked_to": "2026-12-02T09:42:00+08:00",
+      "discovery_sources": [
+        {
+          "name": "财联社电报",
+          "url": "https://m.cls.cn/telegraph?id=1244975",
+          "checked_at": "2026-12-02 09:42 CST"
+        },
+        {
+          "name": "OpenAI product news",
+          "url": "https://openai.com/news/product-releases/",
+          "checked_at": "2026-12-02 09:42 CST"
+        }
+      ],
+      "items": [
+        {
+          "title": "香港市场09:21开盘分化",
+          "first_available_at": "2026-12-02 09:21 CST",
+          "detail": "恒指跌0.73%、恒生科技跌0.56%；蔚来跌超7%，美团/阿里/小米跌超1%，智谱涨超3%，MiniMax和中芯国际涨超2%",
+          "materiality": "material",
+          "decision": "enter_body",
+          "impact": "确认指数压力但强化AI/半导体内部相对强弱"
+        },
+        {
+          "title": "央行开展7060亿元隔夜逆回购",
+          "first_available_at": "2026-12-02 09:21 CST",
+          "detail": "固定利率1.25%",
+          "materiality": "material",
+          "decision": "enter_body",
+          "impact": "提供短端流动性支撑但不能抵消指数和ETF资金分化"
+        },
+        {
+          "title": "小鹏澄清IRON机器人符合出口管制新规",
+          "first_available_at": "2026-12-02 09:20 CST",
+          "detail": "公司副总裁称现有产品及关键监管指标符合新规，不影响整机出口",
+          "materiality": "material",
+          "decision": "enter_body",
+          "impact": "降低小鹏机器人出口合规不确定性，仍需正式披露和价格确认"
+        },
+        {
+          "title": "ETF资金整体净赎回93.22亿元",
+          "first_available_at": "2026-12-02 09:12 CST",
+          "detail": "股票型净赎回68.33亿元，科创50ETF净申购31.30亿元",
+          "materiality": "supporting",
+          "decision": "risk_context_only",
+          "impact": "印证科技内部资金分化"
+        },
+        {
+          "title": "所谓GPT-6.2 Cyber今日新发布",
+          "first_available_at": "2026-12-02 09:05 CST",
+          "materiality": "not_material",
+          "decision": "exclude",
+          "reason": "OpenAI官方产品页显示GPT-6 Cyber发布于11月5日，GPT-6.2 Astra/Sol发布于11月17日，非今日新原始事件"
+        }
+      ],
+      "enter_body_count": 3,
+      "decision": "publish_increment"
     }
   },
-  "pending_increment": [],
+  "pending_increment": [
+    {
+      "type": "market_open",
+      "title": "港股开盘分化与AI/半导体相对强势",
+      "status": "verified_material"
+    },
+    {
+      "type": "liquidity",
+      "title": "央行7060亿元隔夜逆回购",
+      "status": "verified_material"
+    },
+    {
+      "type": "clarification",
+      "title": "小鹏IRON出口管制澄清",
+      "status": "verified_material"
+    }
+  ],
   "published_commit": "1d14c432a23ba06044901c22384e627a038f1f94",
   "candidate_commit": "1d14c432a23ba06044901c22384e627a038f1f94",
   "stage_timings": {
@@ -298,7 +374,9 @@
     "deployment_verified_at": "2026-12-02T00:45:24.000Z",
     "review_rules_read_at": "2026-12-02T01:41:21.120Z",
     "review_lease_acquired_at": "2026-12-02T01:41:21.120Z",
-    "review_research_started_at": "2026-12-02T01:41:21.120Z"
+    "review_research_started_at": "2026-12-02T01:41:21.120Z",
+    "review_research_completed_at": "2026-12-02T01:43:36.871Z",
+    "review_generation_started_at": "2026-12-02T01:43:36.871Z"
   },
   "error": null,
   "metrics": {
@@ -313,7 +391,7 @@
     ],
     "wall_clock_seconds": 903,
     "review_main_commits_created": 0,
-    "review_wall_clock_seconds": 0
+    "review_wall_clock_seconds": 136
   },
   "completed_at": null
 }
