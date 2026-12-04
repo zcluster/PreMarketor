@@ -3,11 +3,11 @@
   "run_id": "ah-review-20261204-20261204015600",
   "date": "2026-12-04",
   "owner": "MarketAhead A/H 09:15 增量复核",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-04T01:56:00.510Z",
-  "heartbeat_at": "2026-12-04T02:09:02.509Z",
-  "lease_until": "2026-12-04T02:21:02.509Z",
+  "heartbeat_at": "2026-12-04T02:10:46.389Z",
+  "lease_until": "2026-12-04T02:10:46.389Z",
   "source_cutoff": "2026-12-04T08:37:30+08:00",
   "main_base_sha": "80c99d86b70deb321b06659e5aa8f0c1bef635e9",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -305,51 +305,64 @@
     },
     "main_update": {
       "success": true,
-      "commit": "860c9b35a476874e148371d235aa38d12f10ef57",
-      "updated_at": "2026-12-04T08:46:30+08:00",
+      "initial_content_commit": "35380fb3ead3e26eef447e7b2cb0be757872d76f",
+      "metadata_correction_commit": "9e2362a982ed36ba80ddd56c951bbbf5b009d92b",
+      "final_commit": "9e2362a982ed36ba80ddd56c951bbbf5b009d92b",
       "force": false,
-      "expected_sha": "21ee43ecdcae9a5156661b4a639d92829f230ac1"
+      "updated_at": "2026-12-04T02:10:46.389Z"
     },
     "remote_readback": {
-      "checked_at": "2026-12-04T08:47:00+08:00",
-      "head": "860c9b35a476874e148371d235aa38d12f10ef57",
+      "checked_at": "2026-12-04T02:10:46.389Z",
+      "head": "9e2362a982ed36ba80ddd56c951bbbf5b009d92b",
       "exact": {
         "head": true,
         "index": true,
         "day": true,
-        "manifest": true
+        "manifest": true,
+        "rules_unchanged": true
       },
       "blobs": {
-        "index": "63cc11f2060bf4a5eeb033ee2e27d51752179d22",
-        "day": "93870572a889fab4691881ec0ca280d8673f5b40",
-        "manifest": "1e1118a62020b411e49bf8051ff8c489eacca36e"
+        "index": "92a780d87b6c43ad72241b74a7fff5a7501bca20",
+        "day": "9034f5cf2ab8b3df87ca50adab353f1840e3d10d",
+        "manifest": "925a9d39d1e28de037115d7fc419f23f1f7af64e"
       }
     },
     "production": {
-      "checked_at": "2026-12-04T08:53:00+08:00",
+      "checked_at": "2026-12-04T02:10:46.389Z",
+      "deployment": {
+        "id": "dpl_4r7g83BvrNrXqYcm2Nv2hvAGgog2",
+        "state": "READY",
+        "commit": "9e2362a982ed36ba80ddd56c951bbbf5b009d92b",
+        "target": "production"
+      },
       "homepage": {
         "url": "https://premarketor.com/",
         "status": 200,
         "exact": true,
-        "time": "2026-12-04 08:42 CST",
+        "time": "2026-12-04 09:58 CST",
         "cn": true,
         "en": true,
-        "major_news": 12,
-        "overnight_items": 3,
-        "stock_cards": 5,
-        "panel_rows_each": 10
+        "major_news_each": 12,
+        "opening_items": 3,
+        "stock_cards_each": 5,
+        "no_empty": true
       },
       "archive_page": {
         "url": "https://premarketor.com/history/?date=2026-12-04",
         "status": 200,
-        "shell_ok": true
+        "shell_ok": true,
+        "title_exact": true,
+        "summary_exact": true,
+        "time_exact": true,
+        "body_exact": true
       },
       "archive_json": {
         "url": "https://premarketor.com/history/data/2026-12-04.json",
         "status": 200,
         "exact": true,
         "parsed": true,
-        "bilingual": true
+        "bilingual": true,
+        "top_level_metadata_exact": true
       },
       "manifest": {
         "url": "https://premarketor.com/history/manifest.json",
@@ -448,46 +461,9 @@
       "other_content_unchanged": true
     }
   },
-  "pending_increment": [
-    {
-      "event": "A股科技方向高开，沪指/深成指/创业板开盘分别+0.59%/+0.50%/+0.79%",
-      "source": "财联社盘中电报",
-      "time": "09:25 CST",
-      "decision": "include"
-    },
-    {
-      "event": "量子科技与网络安全显著高开，主线获A股开盘确认",
-      "source": "财联社盘中电报",
-      "time": "09:26 CST",
-      "decision": "include"
-    },
-    {
-      "event": "存储芯片与CPO盘中反弹，美股映射获得A股价格确认",
-      "source": "财联社盘中电报",
-      "time": "09:31-09:36 CST",
-      "decision": "include"
-    },
-    {
-      "event": "MiniMax发布M4并一度涨约40%，港股AI内部显著分化",
-      "source": "财联社盘中电报",
-      "time": "09:08-09:31 CST",
-      "decision": "include_with_no_chase_risk"
-    },
-    {
-      "event": "电子特气板块走弱，华特气体跌超10%，前一日强势线出现反转",
-      "source": "财联社盘中电报",
-      "time": "09:35 CST",
-      "decision": "include_as_risk"
-    },
-    {
-      "event": "央行开展2230亿元隔夜逆回购，利率1.25%",
-      "source": "财联社盘中电报",
-      "time": "09:21 CST",
-      "decision": "merge_into_liquidity_item"
-    }
-  ],
-  "published_commit": "860c9b35a476874e148371d235aa38d12f10ef57",
-  "candidate_commit": "35380fb3ead3e26eef447e7b2cb0be757872d76f",
+  "pending_increment": [],
+  "published_commit": "9e2362a982ed36ba80ddd56c951bbbf5b009d92b",
+  "candidate_commit": "9e2362a982ed36ba80ddd56c951bbbf5b009d92b",
   "stage_timings": {
     "initialization_started_at": "2026-12-04T08:32:54+08:00",
     "lease_acquired_at": "2026-12-04T08:33:30+08:00",
@@ -514,11 +490,13 @@
     "review_hard_validation_completed_at": "2026-12-04T02:04:53.308Z",
     "review_candidate_commit_created_at": "2026-12-04T02:06:05.373Z",
     "review_main_update_started_at": "2026-12-04T02:06:48.109Z",
-    "review_deployment_verification_started_at": "2026-12-04T02:09:02.509Z"
+    "review_deployment_verification_started_at": "2026-12-04T02:09:02.509Z",
+    "review_deployment_verified_at": "2026-12-04T02:10:46.389Z",
+    "review_completed_at": "2026-12-04T02:10:46.389Z"
   },
   "error": null,
   "metrics": {
-    "requests": 79,
+    "requests": 120,
     "retries": 1,
     "cache_hits": 14,
     "files_changed": [
@@ -528,8 +506,8 @@
     ],
     "wall_clock_seconds": 1206,
     "main_commits_created": 1,
-    "review_main_commits_created": 0,
-    "review_wall_clock_seconds": 176
+    "review_main_commits_created": 2,
+    "review_wall_clock_seconds": 886
   },
-  "completed_at": null
+  "completed_at": "2026-12-04T02:10:46.389Z"
 }
