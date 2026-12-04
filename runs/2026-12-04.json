@@ -4,10 +4,10 @@
   "date": "2026-12-04",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "generation",
+  "stage": "hard_validation",
   "started_at": "2026-12-04T08:32:54+08:00",
-  "heartbeat_at": "2026-12-04T08:38:00+08:00",
-  "lease_until": "2026-12-04T08:48:00+08:00",
+  "heartbeat_at": "2026-12-04T08:42:43+08:00",
+  "lease_until": "2026-12-04T08:52:43+08:00",
   "source_cutoff": "2026-12-04T08:37:30+08:00",
   "main_base_sha": "21ee43ecdcae9a5156661b4a639d92829f230ac1",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -244,6 +244,31 @@
       "event": "Gulf shipping attacks and oil supply risk",
       "source": "Reuters",
       "brent": "$94.36, -1.0% at 2026-12-03 09:04 GMT"
+    },
+    "prepublish_validation": {
+      "ok": true,
+      "checked_at": "2026-12-04T08:42:43+08:00",
+      "major_news": 12,
+      "overnight_items": 3,
+      "stock_cards": 5,
+      "panel_rows_each": 10,
+      "bilingual_isomorphic": true,
+      "marker_only": true,
+      "us_markers_unchanged": true,
+      "history_contract": true,
+      "manifest_preserved": true,
+      "rankings_ready": true
+    },
+    "candidate": {
+      "title": "网络安全与存储领涨美股，8000亿元流动性对冲；A/H科技映射分化需反证验证",
+      "time": "2026-12-04 08:42 CST",
+      "files": [
+        "index.html",
+        "history/data/2026-12-04.json",
+        "history/manifest.json"
+      ],
+      "html_length": 11014,
+      "html_en_length": 18426
     }
   },
   "pending_increment": [],
@@ -254,14 +279,20 @@
     "lease_acquired_at": "2026-12-04T08:33:30+08:00",
     "evidence_collection_started_at": "2026-12-04T08:36:30+08:00",
     "evidence_collection_completed_at": "2026-12-04T08:38:00+08:00",
-    "generation_started_at": "2026-12-04T08:38:00+08:00"
+    "generation_started_at": "2026-12-04T08:38:00+08:00",
+    "generation_completed_at": "2026-12-04T08:42:43+08:00",
+    "hard_validation_started_at": "2026-12-04T08:42:43+08:00"
   },
   "error": null,
   "metrics": {
     "requests": 52,
     "retries": 0,
     "cache_hits": 8,
-    "files_changed": []
+    "files_changed": [
+      "index.html",
+      "history/data/2026-12-04.json",
+      "history/manifest.json"
+    ]
   },
   "completed_at": null
 }
