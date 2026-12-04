@@ -4,10 +4,10 @@
   "date": "2026-12-04",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "hard_validation",
+  "stage": "candidate_commit",
   "started_at": "2026-12-04T08:32:54+08:00",
-  "heartbeat_at": "2026-12-04T08:42:43+08:00",
-  "lease_until": "2026-12-04T08:52:43+08:00",
+  "heartbeat_at": "2026-12-04T08:44:00+08:00",
+  "lease_until": "2026-12-04T08:54:00+08:00",
   "source_cutoff": "2026-12-04T08:37:30+08:00",
   "main_base_sha": "21ee43ecdcae9a5156661b4a639d92829f230ac1",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -269,6 +269,15 @@
       ],
       "html_length": 11014,
       "html_en_length": 18426
+    },
+    "fresh_cas_check": {
+      "checked_at": "2026-12-04T08:44:00+08:00",
+      "main_head": "21ee43ecdcae9a5156661b4a639d92829f230ac1",
+      "rules_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "index_sha": "667bf857f20066a2a36de26dfcb2549ef17e1bd9",
+      "manifest_sha": "bca45b3afc93131407c4f2b9b1a1de8661875a8a",
+      "rankings_sha": "294c124ad5e5ed0b50214bbec3c4fa2f5e7000de",
+      "lease_valid": true
     }
   },
   "pending_increment": [],
@@ -281,7 +290,9 @@
     "evidence_collection_completed_at": "2026-12-04T08:38:00+08:00",
     "generation_started_at": "2026-12-04T08:38:00+08:00",
     "generation_completed_at": "2026-12-04T08:42:43+08:00",
-    "hard_validation_started_at": "2026-12-04T08:42:43+08:00"
+    "hard_validation_started_at": "2026-12-04T08:42:43+08:00",
+    "hard_validation_completed_at": "2026-12-04T08:44:00+08:00",
+    "candidate_commit_started_at": "2026-12-04T08:44:00+08:00"
   },
   "error": null,
   "metrics": {
