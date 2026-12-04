@@ -4,10 +4,10 @@
   "date": "2026-12-04",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "atomic_publish",
+  "stage": "deployment_verification",
   "started_at": "2026-12-04T01:56:00.510Z",
-  "heartbeat_at": "2026-12-04T02:06:48.109Z",
-  "lease_until": "2026-12-04T02:18:48.109Z",
+  "heartbeat_at": "2026-12-04T02:09:02.509Z",
+  "lease_until": "2026-12-04T02:21:02.509Z",
   "source_cutoff": "2026-12-04T08:37:30+08:00",
   "main_base_sha": "80c99d86b70deb321b06659e5aa8f0c1bef635e9",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -427,6 +427,25 @@
         "manifest": "925a9d39d1e28de037115d7fc419f23f1f7af64e"
       },
       "created_at": "2026-12-04T02:06:05.373Z"
+    },
+    "production_initial_check": {
+      "checked_at": "2026-12-04T02:09:02.509Z",
+      "deployment_state": "READY",
+      "deployment_id": "dpl_CrT5sTPKLeV6fLnrhyA5LYhnDuTV",
+      "homepage_body": true,
+      "homepage_time": "2026-12-04 09:58 CST",
+      "bilingual": true,
+      "archive_body": true,
+      "archive_header_exact": false,
+      "issue": "archive top-level title/summary/updated remained from 08:42"
+    },
+    "archive_metadata_correction": {
+      "candidate_commit": "9e2362a982ed36ba80ddd56c951bbbf5b009d92b",
+      "parent": "35380fb3ead3e26eef447e7b2cb0be757872d76f",
+      "file": "history/data/2026-12-04.json",
+      "blob": "9034f5cf2ab8b3df87ca50adab353f1840e3d10d",
+      "scope": "top-level title/summary/updated only",
+      "other_content_unchanged": true
     }
   },
   "pending_increment": [
@@ -494,7 +513,8 @@
     "review_hard_validation_started_at": "2026-12-04T02:04:53.308Z",
     "review_hard_validation_completed_at": "2026-12-04T02:04:53.308Z",
     "review_candidate_commit_created_at": "2026-12-04T02:06:05.373Z",
-    "review_main_update_started_at": "2026-12-04T02:06:48.109Z"
+    "review_main_update_started_at": "2026-12-04T02:06:48.109Z",
+    "review_deployment_verification_started_at": "2026-12-04T02:09:02.509Z"
   },
   "error": null,
   "metrics": {
