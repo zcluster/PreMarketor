@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "run_id": "ah-20261204-20261204083254",
+  "run_id": "ah-review-20261204-20261204015600",
   "date": "2026-12-04",
-  "owner": "发布 MarketAhead A/H 早报",
-  "status": "published",
-  "stage": "published",
-  "started_at": "2026-12-04T08:32:54+08:00",
-  "heartbeat_at": "2026-12-04T08:53:00+08:00",
-  "lease_until": "2026-12-04T08:53:00+08:00",
+  "owner": "MarketAhead A/H 09:15 增量复核",
+  "status": "running",
+  "stage": "incremental_review",
+  "started_at": "2026-12-04T01:56:00.510Z",
+  "heartbeat_at": "2026-12-04T01:56:00.510Z",
+  "lease_until": "2026-12-04T02:06:00.510Z",
   "source_cutoff": "2026-12-04T08:37:30+08:00",
-  "main_base_sha": "21ee43ecdcae9a5156661b4a639d92829f230ac1",
+  "main_base_sha": "80c99d86b70deb321b06659e5aa8f0c1bef635e9",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "initialization": {
@@ -351,6 +351,13 @@
     "state_validation": {
       "ok": true,
       "errors": []
+    },
+    "incremental_review": {
+      "status": "running",
+      "checked_from": "2026-12-04T08:37:30+08:00",
+      "checked_to": null,
+      "items": [],
+      "decision": null
     }
   },
   "pending_increment": [],
@@ -371,7 +378,10 @@
     "main_updated_at": "2026-12-04T08:46:30+08:00",
     "deployment_verification_started_at": "2026-12-04T08:46:30+08:00",
     "deployment_verified_at": "2026-12-04T08:53:00+08:00",
-    "completed_at": "2026-12-04T08:53:00+08:00"
+    "completed_at": "2026-12-04T08:53:00+08:00",
+    "review_rules_read_at": "2026-12-04T01:56:00.510Z",
+    "review_lease_acquired_at": "2026-12-04T01:56:00.510Z",
+    "review_research_started_at": "2026-12-04T01:56:00.510Z"
   },
   "error": null,
   "metrics": {
@@ -384,7 +394,9 @@
       "history/manifest.json"
     ],
     "wall_clock_seconds": 1206,
-    "main_commits_created": 1
+    "main_commits_created": 1,
+    "review_main_commits_created": 0,
+    "review_wall_clock_seconds": 0
   },
-  "completed_at": "2026-12-04T08:53:00+08:00"
+  "completed_at": null
 }
