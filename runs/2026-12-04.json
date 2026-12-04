@@ -4,11 +4,11 @@
   "date": "2026-12-04",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "evidence_collection",
+  "stage": "generation",
   "started_at": "2026-12-04T08:32:54+08:00",
-  "heartbeat_at": "2026-12-04T08:36:30+08:00",
-  "lease_until": "2026-12-04T08:46:30+08:00",
-  "source_cutoff": null,
+  "heartbeat_at": "2026-12-04T08:38:00+08:00",
+  "lease_until": "2026-12-04T08:48:00+08:00",
+  "source_cutoff": "2026-12-04T08:37:30+08:00",
   "main_base_sha": "21ee43ecdcae9a5156661b4a639d92829f230ac1",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -44,6 +44,206 @@
       "status": "ok",
       "analysisReady": true,
       "usage": "stale_single_source_degrade"
+    },
+    "domestic_coverage": {
+      "checked_at": "2026-12-04T08:37:30+08:00",
+      "discovery_sources": [
+        {
+          "name": "财联社早报/公告速递",
+          "url": "https://www.cls.cn/subject/1151",
+          "status": "checked"
+        },
+        {
+          "name": "金十A股盘前要闻",
+          "url": "https://xnews.jin10.com/tag/reveal/1271",
+          "status": "checked_latest_was_2026-12-03_at_cutoff"
+        },
+        {
+          "name": "证券时报信息披露",
+          "url": "https://www.stcn.com/xinpi/list.html?type=szse",
+          "status": "checked"
+        }
+      ],
+      "primary_policy": [
+        {
+          "event": "央行12月4日开展8000亿元3个月期买断式逆回购",
+          "url": "https://wzdig.pbc.gov.cn/search/pcRender?pageId=c177a85bd02b4114bebebd210809f691",
+          "included": true
+        },
+        {
+          "event": "央行将完善人工智能企业融资支持体系",
+          "url": "https://www1.xinhuanet.com/20261203/6241be0b662948cfb9999b274ad1a0ac/c.html",
+          "included": true,
+          "note": "14:47发布，作为临近收盘延续线索"
+        }
+      ],
+      "company_events": [
+        {
+          "event": "山石网科风险提示：抗量子能力未单独销售、未形成直接收入",
+          "code": "688030",
+          "published_at": "2026-12-03 19:58 CST",
+          "included": true,
+          "decision": "avoid"
+        },
+        {
+          "event": "京源环保联合体签订9200万美元合同，份额和收益未明确",
+          "code": "688096",
+          "published_at": "2026-12-03 20:02 CST",
+          "included": true,
+          "decision": "conditional_watch"
+        },
+        {
+          "event": "兆易创新累计回购408.92万股、13.60亿元",
+          "code": "603986",
+          "published_at": "2026-12-03",
+          "included": true,
+          "decision": "conditional_watch"
+        }
+      ]
+    },
+    "us_cash": {
+      "session_date": "2026-12-03",
+      "source": "AP and GitHub rankings snapshot",
+      "indices": {
+        "sp500": "+0.1%",
+        "nasdaq": "+0.3%",
+        "dow": "-0.2%"
+      },
+      "themes": {
+        "cybersecurity": "+10.48%",
+        "storage": "+6.03%",
+        "semi_equipment": "+4.73%"
+      }
+    },
+    "runtime_us": {
+      "fetched_at": "2026-12-04T08:37:30+08:00",
+      "source": "Investing.com real-time derived futures via web search",
+      "indices": {
+        "nasdaq100": "+0.28%",
+        "sp500": "-0.37%",
+        "dow": "-0.31%"
+      },
+      "delay": "source page timestamp timezone not specified; fetched during run",
+      "representatives": [
+        {
+          "ticker": "RSI",
+          "status": "no_reliable_distinct_after_hours_quote",
+          "conclusion": "unavailable"
+        },
+        {
+          "ticker": "SILC",
+          "status": "no_reliable_distinct_after_hours_quote",
+          "conclusion": "unavailable"
+        },
+        {
+          "ticker": "ENTG",
+          "status": "no_reliable_distinct_after_hours_quote",
+          "conclusion": "unavailable"
+        },
+        {
+          "ticker": "QXL",
+          "status": "no_reliable_distinct_after_hours_quote",
+          "conclusion": "unavailable"
+        },
+        {
+          "ticker": "QCLS",
+          "status": "no_reliable_distinct_after_hours_quote",
+          "conclusion": "unavailable"
+        },
+        {
+          "ticker": "FFIV",
+          "status": "no_reliable_distinct_after_hours_quote",
+          "conclusion": "unavailable"
+        },
+        {
+          "ticker": "SNDK",
+          "status": "no_reliable_distinct_after_hours_quote",
+          "conclusion": "unavailable"
+        },
+        {
+          "ticker": "KLAC",
+          "status": "no_reliable_distinct_after_hours_quote",
+          "conclusion": "unavailable"
+        },
+        {
+          "ticker": "LPL",
+          "status": "no_reliable_distinct_after_hours_quote",
+          "conclusion": "unavailable"
+        },
+        {
+          "ticker": "SGHC",
+          "status": "no_reliable_distinct_after_hours_quote",
+          "conclusion": "unavailable"
+        }
+      ]
+    },
+    "major_theme_decisions": [
+      {
+        "theme": "网络安全",
+        "rows": [
+          "概念#1 +10.48% FFIV +18.14%"
+        ],
+        "candidate": "深信服 300454",
+        "price_feedback": "2026-12-03 close 138.02, +2.18%",
+        "decision": "conditional_watch",
+        "reason": "direct cybersecurity business and positive cash-session feedback; no reliable new overnight quote"
+      },
+      {
+        "theme": "存储",
+        "rows": [
+          "概念#2 +6.03% SNDK +12.27%"
+        ],
+        "candidate": "兆易创新 603986",
+        "price_feedback": "2026-12-03 close 240.92, -2.05%",
+        "decision": "conditional_watch",
+        "reason": "direct memory exposure and buyback, but negative price feedback"
+      },
+      {
+        "theme": "半导体设备",
+        "rows": [
+          "行业#3 +4.73% ENTG +11.14%"
+        ],
+        "candidate": "北方华创 002371",
+        "price_feedback": "2026-12-03 close 549.00, -3.07%",
+        "decision": "avoid",
+        "reason": "US strength contradicted by clear A-share weakness"
+      },
+      {
+        "theme": "网络安全炒作反证",
+        "rows": [
+          "概念#1 +10.48%"
+        ],
+        "candidate": "山石网科 688030",
+        "price_feedback": "2026-12-03 close 20.40, +20.00%, second limit-up",
+        "decision": "avoid",
+        "reason": "company states no standalone sale or direct revenue; overheating risk"
+      },
+      {
+        "theme": "博彩/体育博彩",
+        "rows": [
+          "行业#1 +4.99% RSI +17.90%",
+          "概念#5 +3.83% SGHC +9.21%"
+        ],
+        "candidate": null,
+        "price_feedback": "not applicable",
+        "decision": "no_candidate",
+        "reason": "no verified direct A/H business exposure found within bounded scope"
+      },
+      {
+        "theme": "通讯设备",
+        "rows": [
+          "行业#2 +4.95% SILC +15.15%"
+        ],
+        "candidate": null,
+        "price_feedback": "not applicable",
+        "decision": "no_candidate",
+        "reason": "broad mapping only; no company-specific catalyst sufficient for card"
+      }
+    ],
+    "geopolitics": {
+      "event": "Gulf shipping attacks and oil supply risk",
+      "source": "Reuters",
+      "brent": "$94.36, -1.0% at 2026-12-03 09:04 GMT"
     }
   },
   "pending_increment": [],
@@ -52,13 +252,15 @@
   "stage_timings": {
     "initialization_started_at": "2026-12-04T08:32:54+08:00",
     "lease_acquired_at": "2026-12-04T08:33:30+08:00",
-    "evidence_collection_started_at": "2026-12-04T08:36:30+08:00"
+    "evidence_collection_started_at": "2026-12-04T08:36:30+08:00",
+    "evidence_collection_completed_at": "2026-12-04T08:38:00+08:00",
+    "generation_started_at": "2026-12-04T08:38:00+08:00"
   },
   "error": null,
   "metrics": {
-    "requests": 31,
+    "requests": 52,
     "retries": 0,
-    "cache_hits": 4,
+    "cache_hits": 8,
     "files_changed": []
   },
   "completed_at": null
