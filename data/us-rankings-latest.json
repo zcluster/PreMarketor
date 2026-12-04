@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-04T05:00:31+08:00",
+  "attemptedAt": "2026-12-04T18:40:33+08:00",
   "status": "partial",
   "groups": {
     "industry": {
@@ -9,7 +9,7 @@
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-04T05:00:31+08:00",
+      "fetchedAt": "2026-12-04T18:40:33+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -20,13 +20,13 @@
           "name": "博彩",
           "nameEn": "Gambling",
           "code": "BK2094",
-          "changePct": "+4.99%",
+          "changePct": "+5.00%",
           "leaderName": "Rush Street Interactive",
           "leaderTicker": "RSI",
           "leaderChangePct": "+17.90%",
           "breadth": {
-            "advancers": 11,
-            "decliners": 3,
+            "advancers": 10,
+            "decliners": 4,
             "unchanged": 0
           }
         },
@@ -34,13 +34,13 @@
           "name": "通讯设备",
           "nameEn": "Communication Equipment",
           "code": "BK2098",
-          "changePct": "+4.95%",
+          "changePct": "+4.93%",
           "leaderName": "Silicom电信",
           "leaderTicker": "SILC",
           "leaderChangePct": "+15.15%",
           "breadth": {
-            "advancers": 33,
-            "decliners": 10,
+            "advancers": 32,
+            "decliners": 11,
             "unchanged": 2
           }
         },
@@ -48,10 +48,10 @@
           "name": "半导体设备与材料",
           "nameEn": "Semiconductor Equipment & Materials",
           "code": "BK2016",
-          "changePct": "+4.73%",
+          "changePct": "+4.76%",
           "leaderName": "英特格",
           "leaderTicker": "ENTG",
-          "leaderChangePct": "+11.14%",
+          "leaderChangePct": "+11.13%",
           "breadth": {
             "advancers": 28,
             "decliners": 3,
@@ -62,28 +62,28 @@
           "name": "信息技术服务",
           "nameEn": "Information Technology Services",
           "code": "BK2252",
-          "changePct": "+4.30%",
+          "changePct": "+4.32%",
           "leaderName": "Quantum X Labs",
           "leaderTicker": "QXL",
           "leaderChangePct": "+108.50%",
           "breadth": {
-            "advancers": 44,
+            "advancers": 43,
             "decliners": 34,
-            "unchanged": 2
+            "unchanged": 3
           }
         },
         {
           "name": "计算机硬件",
           "nameEn": "Computer Hardware",
           "code": "BK2492",
-          "changePct": "+3.87%",
+          "changePct": "+3.89%",
           "leaderName": "Q/C Technologies",
           "leaderTicker": "QCLS",
-          "leaderChangePct": "+57.03%",
+          "leaderChangePct": "+58.71%",
           "breadth": {
-            "advancers": 29,
+            "advancers": 28,
             "decliners": 16,
-            "unchanged": 1
+            "unchanged": 2
           }
         }
       ],
@@ -98,7 +98,7 @@
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-04T05:00:31+08:00",
+      "fetchedAt": "2026-12-04T18:40:33+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -155,7 +155,7 @@
           "changePct": "+3.85%",
           "leaderName": "LG Display",
           "leaderTicker": "LPL",
-          "leaderChangePct": "+4.88%",
+          "leaderChangePct": "+5.08%",
           "breadth": {
             "advancers": 4,
             "decliners": 0,
@@ -185,9 +185,9 @@
   "publicationGate": {
     "ready": true,
     "expected_session_date": "2026-12-03",
-    "checked_at": "2026-12-04T05:00:59+08:00",
+    "checked_at": "2026-12-04T18:40:59+08:00",
     "request_id": null,
-    "groups_sha256": "439ba415726a0051d1e5e28c25dc093bc99b7772aa2229f55d07c29dfc0f975a",
+    "groups_sha256": "d447a3c979b205080641976a38d495ea1ffa542647e6d8108ce4177bcf9d9e73",
     "errors": []
   }
 }
