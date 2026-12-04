@@ -4,10 +4,10 @@
   "date": "2026-12-04",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "validation",
+  "stage": "candidate_commit",
   "started_at": "2026-12-04T01:56:00.510Z",
-  "heartbeat_at": "2026-12-04T02:04:53.308Z",
-  "lease_until": "2026-12-04T02:16:53.308Z",
+  "heartbeat_at": "2026-12-04T02:06:05.373Z",
+  "lease_until": "2026-12-04T02:18:05.373Z",
   "source_cutoff": "2026-12-04T08:37:30+08:00",
   "main_base_sha": "80c99d86b70deb321b06659e5aa8f0c1bef635e9",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -416,6 +416,17 @@
       "status": "partial",
       "analysisReady": false,
       "usage": "single_source_degrade; A-share zero/pre-open fields not used; HK index snapshot used only as secondary context"
+    },
+    "review_candidate_commit": {
+      "sha": "35380fb3ead3e26eef447e7b2cb0be757872d76f",
+      "parent": "80c99d86b70deb321b06659e5aa8f0c1bef635e9",
+      "tree": "826ec9760d2ef8169e2014298986f115ae7ee932",
+      "blobs": {
+        "index": "92a780d87b6c43ad72241b74a7fff5a7501bca20",
+        "day": "672ae7c220d3df7582c5f20133ca2f7388055021",
+        "manifest": "925a9d39d1e28de037115d7fc419f23f1f7af64e"
+      },
+      "created_at": "2026-12-04T02:06:05.373Z"
     }
   },
   "pending_increment": [
@@ -457,7 +468,7 @@
     }
   ],
   "published_commit": "860c9b35a476874e148371d235aa38d12f10ef57",
-  "candidate_commit": "860c9b35a476874e148371d235aa38d12f10ef57",
+  "candidate_commit": "35380fb3ead3e26eef447e7b2cb0be757872d76f",
   "stage_timings": {
     "initialization_started_at": "2026-12-04T08:32:54+08:00",
     "lease_acquired_at": "2026-12-04T08:33:30+08:00",
@@ -481,7 +492,8 @@
     "review_generation_started_at": "2026-12-04T01:58:56.325Z",
     "review_generation_completed_at": "2026-12-04T02:04:53.308Z",
     "review_hard_validation_started_at": "2026-12-04T02:04:53.308Z",
-    "review_hard_validation_completed_at": "2026-12-04T02:04:53.308Z"
+    "review_hard_validation_completed_at": "2026-12-04T02:04:53.308Z",
+    "review_candidate_commit_created_at": "2026-12-04T02:06:05.373Z"
   },
   "error": null,
   "metrics": {
