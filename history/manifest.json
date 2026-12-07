@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-04 20:35 CST",
+  "generatedAt": "2026-12-07 08:40 CST",
   "records": [
+    {
+      "date": "2026-12-07",
+      "title": "美股AI重挫压低风险偏好，国产算力交付、商业航天平台与ADC数据提供结构性线索",
+      "summary": "上周五标普500、纳指和道指分别下跌1.5%、2.4%和0.8%，英伟达跌7.8%，AI估值压力压低A/H盘前风险偏好；国内则有摩尔线程2万卡GPU集群点亮、商业航天首批公共试验平台及迈威生物ADC临床数据等结构性催化。今日盘前仅保留摩尔线程、迈威生物和中铝国际的条件关注，并将国芯科技、奇安信列为回避；AKShare旧快照降级披露，不替代今日开盘确认。",
+      "updated": "2026-12-07 08:40 CST",
+      "types": [
+        "AH"
+      ],
+      "file": "history/data/2026-12-07.json",
+      "title_en": "US AI selloff weighs on risk appetite; domestic GPU delivery, commercial-space test platforms and ADC data offer selective catalysts",
+      "summary_en": "The S&P 500, Nasdaq and Dow fell 1.5%, 2.4% and 0.8% Friday, with Nvidia down 7.8%, pressuring pre-open A/H risk appetite. Selective domestic catalysts include Moore Threads' 20,000-GPU cluster commissioning, China's first commercial-space public test platforms and Mabwell's ADC data. Moore Threads, Mabwell and Chalieco are conditional watches; C*Core and Qi An Xin are avoids. The stale AKShare snapshot is explicitly degraded and is not used as today's opening confirmation."
+    },
     {
       "date": "2026-12-04",
       "title": "美股盘前：纳指期货跌逾2%、OpenAI收入疑虑重压AI链；S与DOCU逆势走强",
