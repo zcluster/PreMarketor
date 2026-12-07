@@ -4,10 +4,10 @@
   "date": "2026-12-07",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "prepublish_validation",
+  "stage": "production_verification",
   "started_at": "2026-12-07T08:32:07+08:00",
-  "heartbeat_at": "2026-12-07T08:43:10+08:00",
-  "lease_until": "2026-12-07T08:53:10+08:00",
+  "heartbeat_at": "2026-12-07T08:45:00+08:00",
+  "lease_until": "2026-12-07T08:55:00+08:00",
   "source_cutoff": "2026-12-07T08:37:52+08:00",
   "main_base_sha": "2007c552705a4839c55fd6238f2aca29d87cb179",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -82,11 +82,18 @@
       "stock_cards": 5,
       "bilingual": true,
       "us_markers_unchanged": true
+    },
+    "remote_reread": {
+      "head": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972",
+      "index_sha": "7571a565ccbcb0593973c9ec5798cb156bb63cc2",
+      "archive_sha": "78f6b22c3ae890088ce89286f80b7d7614b1f4c2",
+      "manifest_sha": "8f93316fe20946e9247e109eb4b471c4d58471a5",
+      "exact": true
     }
   },
   "pending_increment": [],
   "published_commit": null,
-  "candidate_commit": null,
+  "candidate_commit": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972",
   "stage_timings": {
     "initialization_started_at": "2026-12-07T08:32:07+08:00",
     "lease_acquired_at": "2026-12-07T08:33:20+08:00",
@@ -94,15 +101,23 @@
     "evidence_collection_completed_at": "2026-12-07T08:38:05+08:00",
     "generation_started_at": "2026-12-07T08:38:05+08:00",
     "generation_completed_at": "2026-12-07T08:43:10+08:00",
-    "prepublish_validation_started_at": "2026-12-07T08:43:10+08:00"
+    "prepublish_validation_started_at": "2026-12-07T08:43:10+08:00",
+    "prepublish_validation_completed_at": "2026-12-07T08:44:10+08:00",
+    "main_commit_started_at": "2026-12-07T08:44:10+08:00",
+    "main_commit_completed_at": "2026-12-07T08:44:51+08:00",
+    "production_verification_started_at": "2026-12-07T08:45:00+08:00"
   },
   "error": null,
   "metrics": {
-    "requests": 58,
+    "requests": 70,
     "retries": 0,
     "cache_hits": 0,
-    "files_changed": [],
-    "wall_clock_seconds": 663,
-    "main_commits_created": 0
+    "files_changed": [
+      "index.html",
+      "history/data/2026-12-07.json",
+      "history/manifest.json"
+    ],
+    "wall_clock_seconds": 773,
+    "main_commits_created": 1
   }
 }
