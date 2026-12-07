@@ -4,10 +4,10 @@
   "date": "2026-12-07",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "incremental_review",
+  "stage": "generation",
   "started_at": "2026-12-07T01:43:36.485Z",
-  "heartbeat_at": "2026-12-07T01:43:36.485Z",
-  "lease_until": "2026-12-07T01:53:36.485Z",
+  "heartbeat_at": "2026-12-07T01:46:18.756Z",
+  "lease_until": "2026-12-07T02:01:18.756Z",
   "source_cutoff": "2026-12-07T08:37:52+08:00",
   "main_base_sha": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -132,14 +132,40 @@
       "deployed_commit": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972"
     },
     "incremental_review": {
-      "status": "running",
+      "status": "material_increment",
       "checked_from": "2026-12-07T08:37:52+08:00",
-      "checked_to": null,
-      "items": [],
-      "decision": null
+      "checked_to": "2026-12-07T09:44:51+08:00",
+      "items": [
+        {
+          "time": "09:21 CST",
+          "fact": "Hang Seng +0.29%; Hang Seng Tech +0.01% at open",
+          "source": "https://m.cls.cn/telegraph?id=1244975"
+        },
+        {
+          "time": "09:26 CST",
+          "fact": "SSE -0.35%, Shenzhen -0.90%, ChiNext -1.28%; compute hardware, chemicals and semiconductors lagged",
+          "source": "https://m.cls.cn/telegraph?id=1244975"
+        },
+        {
+          "time": "09:30 CST",
+          "fact": "Quantum technology remained active; C*Core among gainers, but company revenue-share caveat still applies",
+          "source": "https://m.cls.cn/telegraph?id=1244975"
+        },
+        {
+          "time": "09:35-09:36 CST",
+          "fact": "Huawei compute and liquid-cooling/server themes rebounded; oil futures reversed to +1%",
+          "source": "https://m.cls.cn/telegraph?id=1244975"
+        }
+      ],
+      "decision": "update",
+      "rationale": "Opening index divergence, early A-share theme rotation and oil-price reversal materially update the pre-open risk map; negative company facts remain unchanged."
     }
   },
-  "pending_increment": [],
+  "pending_increment": [
+    "opening_index_divergence",
+    "quantum_and_huawei_compute_rebound",
+    "oil_reversal"
+  ],
   "published_commit": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972",
   "candidate_commit": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972",
   "stage_timings": {
@@ -158,7 +184,9 @@
     "completed_at": "2026-12-07T08:46:50+08:00",
     "review_rules_read_at": "2026-12-07T01:43:36.485Z",
     "review_lease_acquired_at": "2026-12-07T01:43:36.485Z",
-    "review_research_started_at": "2026-12-07T01:43:36.485Z"
+    "review_research_started_at": "2026-12-07T01:43:36.485Z",
+    "review_research_completed_at": "2026-12-07T01:46:18.756Z",
+    "review_generation_started_at": "2026-12-07T01:46:18.756Z"
   },
   "error": null,
   "metrics": {
@@ -173,7 +201,7 @@
     "wall_clock_seconds": 883,
     "main_commits_created": 1,
     "review_main_commits_created": 0,
-    "review_wall_clock_seconds": 0
+    "review_wall_clock_seconds": 162
   },
   "finished_at": null,
   "completed_at": null
