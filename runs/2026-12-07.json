@@ -4,10 +4,10 @@
   "date": "2026-12-07",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "generation",
+  "stage": "prepublish_validation",
   "started_at": "2026-12-07T08:32:07+08:00",
-  "heartbeat_at": "2026-12-07T08:38:05+08:00",
-  "lease_until": "2026-12-07T08:48:05+08:00",
+  "heartbeat_at": "2026-12-07T08:43:10+08:00",
+  "lease_until": "2026-12-07T08:53:10+08:00",
   "source_cutoff": "2026-12-07T08:37:52+08:00",
   "main_base_sha": "2007c552705a4839c55fd6238f2aca29d87cb179",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -68,6 +68,20 @@
         "国芯科技:avoid",
         "奇安信:avoid"
       ]
+    },
+    "prepublish": {
+      "main_head_unchanged": true,
+      "rules_sha_unchanged": true,
+      "allowed_files": [
+        "index.html",
+        "history/data/2026-12-07.json",
+        "history/manifest.json"
+      ],
+      "major_news": 12,
+      "overnight_summary": 3,
+      "stock_cards": 5,
+      "bilingual": true,
+      "us_markers_unchanged": true
     }
   },
   "pending_increment": [],
@@ -78,15 +92,17 @@
     "lease_acquired_at": "2026-12-07T08:33:20+08:00",
     "evidence_collection_started_at": "2026-12-07T08:34:00+08:00",
     "evidence_collection_completed_at": "2026-12-07T08:38:05+08:00",
-    "generation_started_at": "2026-12-07T08:38:05+08:00"
+    "generation_started_at": "2026-12-07T08:38:05+08:00",
+    "generation_completed_at": "2026-12-07T08:43:10+08:00",
+    "prepublish_validation_started_at": "2026-12-07T08:43:10+08:00"
   },
   "error": null,
   "metrics": {
-    "requests": 52,
+    "requests": 58,
     "retries": 0,
     "cache_hits": 0,
     "files_changed": [],
-    "wall_clock_seconds": 358,
+    "wall_clock_seconds": 663,
     "main_commits_created": 0
   }
 }
