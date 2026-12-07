@@ -3,11 +3,11 @@
   "run_id": "ah-20261207-20261207083207",
   "date": "2026-12-07",
   "owner": "发布 MarketAhead A/H 早报",
-  "status": "running",
-  "stage": "production_verification",
+  "status": "published",
+  "stage": "completed",
   "started_at": "2026-12-07T08:32:07+08:00",
-  "heartbeat_at": "2026-12-07T08:45:00+08:00",
-  "lease_until": "2026-12-07T08:55:00+08:00",
+  "heartbeat_at": "2026-12-07T08:46:50+08:00",
+  "lease_until": null,
   "source_cutoff": "2026-12-07T08:37:52+08:00",
   "main_base_sha": "2007c552705a4839c55fd6238f2aca29d87cb179",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -89,10 +89,51 @@
       "archive_sha": "78f6b22c3ae890088ce89286f80b7d7614b1f4c2",
       "manifest_sha": "8f93316fe20946e9247e109eb4b471c4d58471a5",
       "exact": true
+    },
+    "production": {
+      "homepage": {
+        "url": "https://premarketor.com/",
+        "status": 200,
+        "rendered": true,
+        "ah_cards": 5,
+        "ah_news_items": 15,
+        "ranking_rows": 10,
+        "language_checked": "EN"
+      },
+      "archive": {
+        "url": "https://premarketor.com/history/?date=2026-12-07",
+        "status": 200,
+        "rendered": true,
+        "cards": 5,
+        "news_items": 15,
+        "language_checked": "ZH"
+      },
+      "archive_json": {
+        "url": "https://premarketor.com/history/data/2026-12-07.json",
+        "status": 200,
+        "date": "2026-12-07",
+        "types": [
+          "AH"
+        ],
+        "bilingual": true,
+        "cards_zh": 5,
+        "cards_en": 5,
+        "news_zh": 15,
+        "news_en": 15
+      },
+      "manifest": {
+        "url": "https://premarketor.com/history/manifest.json",
+        "status": 200,
+        "first_record_date": "2026-12-07",
+        "types": [
+          "AH"
+        ]
+      },
+      "deployed_commit": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972"
     }
   },
   "pending_increment": [],
-  "published_commit": null,
+  "published_commit": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972",
   "candidate_commit": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972",
   "stage_timings": {
     "initialization_started_at": "2026-12-07T08:32:07+08:00",
@@ -105,11 +146,13 @@
     "prepublish_validation_completed_at": "2026-12-07T08:44:10+08:00",
     "main_commit_started_at": "2026-12-07T08:44:10+08:00",
     "main_commit_completed_at": "2026-12-07T08:44:51+08:00",
-    "production_verification_started_at": "2026-12-07T08:45:00+08:00"
+    "production_verification_started_at": "2026-12-07T08:45:00+08:00",
+    "production_verification_completed_at": "2026-12-07T08:46:50+08:00",
+    "completed_at": "2026-12-07T08:46:50+08:00"
   },
   "error": null,
   "metrics": {
-    "requests": 70,
+    "requests": 76,
     "retries": 0,
     "cache_hits": 0,
     "files_changed": [
@@ -117,7 +160,8 @@
       "history/data/2026-12-07.json",
       "history/manifest.json"
     ],
-    "wall_clock_seconds": 773,
+    "wall_clock_seconds": 883,
     "main_commits_created": 1
-  }
+  },
+  "finished_at": "2026-12-07T08:46:50+08:00"
 }
