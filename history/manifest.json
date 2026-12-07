@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-07 09:44 CST",
+  "generatedAt": "2026-12-07 20:27 CST",
   "records": [
     {
       "date": "2026-12-07",
-      "title": "A/H开盘分化：A股低开、港股微升，量子与华为算力逆势回暖",
-      "summary": "截至09:44 CST，沪指、深成指和创业板分别低开0.35%、0.90%和1.28%，算力硬件、化工、半导体承压；恒指和恒生科技开盘涨0.29%和0.01%。量子科技、华为算力与液冷服务器随后活跃，显示结构性承接，但不抵消国芯科技低收入占比、奇安信采购限制和摩尔线程解禁压力；布油由上周五下跌转为盘中涨1%，能源成本判断需上调为双向波动。",
-      "updated": "2026-12-07 09:44 CST",
+      "title": "美股盘前：期指分化、NVDA延迟10‑Q拖累芯片；IONQ与网络安全股逆势走强",
+      "summary": "美股盘前大盘期指接近平盘但科技偏弱：标普500期货约跌0.1%、纳指100期货约跌0.4%至0.6%，道指期货小幅上涨。NVDA延迟10‑Q并披露内控缺陷，盘前跌约4%，AMD、AVGO、MU等芯片股同步承压；IONQ、PANW、FTNT与SAIL逆势走强。10年期美债收益率约5.03%，油价涨近2%，市场几乎完全计入周三加息25个基点。",
+      "updated": "2026-12-07 20:27 CST",
       "types": [
-        "AH"
+        "AH",
+        "US"
       ],
       "file": "history/data/2026-12-07.json",
-      "title_en": "A/H opens diverged: mainland shares fell while Hong Kong edged up; quantum and Huawei compute themes rebounded",
-      "summary_en": "As of 09:44 CST, the Shanghai Composite, Shenzhen Component and ChiNext opened down 0.35%, 0.90% and 1.28%, with compute hardware, chemicals and semiconductors weak; Hang Seng and Hang Seng TECH opened up 0.29% and 0.01%. Quantum, Huawei compute and liquid-cooling server themes then strengthened, showing selective support, but this does not override C*Core's low revenue contribution, Qi An Xin's procurement restriction or Moore Threads' unlock pressure. Brent reversed from Friday's decline to a 1% intraday gain, making the energy-cost signal two-sided."
+      "title_en": "US premarket: Futures diverge as Nvidia’s delayed 10-Q weighs on chips; IONQ and cybersecurity stocks outperform",
+      "summary_en": "Broad U.S. futures were near flat but technology lagged: S&P 500 futures were down about 0.1%, Nasdaq-100 futures about 0.4%–0.6%, and Dow futures slightly higher. Nvidia fell roughly 4% after delaying its 10-Q and disclosing internal-control weaknesses, with AMD, AVGO and MU also weaker; IONQ, PANW, FTNT and SAIL outperformed. The 10-year Treasury yield was near 5.03%, oil rose almost 2%, and markets nearly fully priced a 25-bp Fed hike Wednesday."
     },
     {
       "date": "2026-12-04",
@@ -847,5 +848,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-04 20:35 CST"
+  "updated": "2026-12-07 20:27 CST"
 }
