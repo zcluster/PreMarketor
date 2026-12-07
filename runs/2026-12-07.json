@@ -3,11 +3,11 @@
   "run_id": "ah-review-20261207-20261207014336",
   "date": "2026-12-07",
   "owner": "MarketAhead A/H 09:15 增量复核",
-  "status": "running",
-  "stage": "prepublish_validation",
+  "status": "published",
+  "stage": "completed",
   "started_at": "2026-12-07T01:43:36.485Z",
-  "heartbeat_at": "2026-12-07T01:56:19.386Z",
-  "lease_until": "2026-12-07T02:11:19.386Z",
+  "heartbeat_at": "2026-12-07T02:00:13.557Z",
+  "lease_until": null,
   "source_cutoff": "2026-12-07T08:37:52+08:00",
   "main_base_sha": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -132,9 +132,9 @@
       "deployed_commit": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972"
     },
     "incremental_review": {
-      "status": "material_increment",
+      "status": "published",
       "checked_from": "2026-12-07T08:37:52+08:00",
-      "checked_to": "2026-12-07T09:44:51+08:00",
+      "checked_to": "2026-12-07T09:44:00+08:00",
       "items": [
         {
           "time": "09:21 CST",
@@ -176,15 +176,64 @@
       "us_markers_unchanged": true,
       "negative_guard_preserved": true,
       "checked_at": "2026-12-07T01:56:19.386Z"
+    },
+    "review_remote_reread": {
+      "head": "edd311bbe65f71e172dfff164af1454766a0d042",
+      "index_sha": "acb76e1c7162d4b1e8229836408dfefa49149dc0",
+      "archive_sha": "69e55601b0f0c118827a5e7e64232f47f8a88235",
+      "manifest_sha": "f7c1061657ac3e8388967b343dfbd767b3e71007",
+      "exact": true
+    },
+    "review_production": {
+      "homepage": {
+        "url": "https://premarketor.com/",
+        "status": 200,
+        "rendered": true,
+        "bilingual": true,
+        "time": "2026-12-07 09:44 CST"
+      },
+      "archive": {
+        "url": "https://premarketor.com/history/?date=2026-12-07",
+        "status": 200,
+        "rendered": true,
+        "cards": 5,
+        "news_items": 15,
+        "time": "2026-12-07 09:44 CST"
+      },
+      "archive_json": {
+        "url": "https://premarketor.com/history/data/2026-12-07.json",
+        "status": 200,
+        "date": "2026-12-07",
+        "types": [
+          "AH"
+        ],
+        "bilingual": true,
+        "cards_zh": 5,
+        "cards_en": 5,
+        "news_zh": 15,
+        "news_en": 15,
+        "time": "2026-12-07 09:44 CST"
+      },
+      "manifest": {
+        "url": "https://premarketor.com/history/manifest.json",
+        "status": 200,
+        "first_record_date": "2026-12-07",
+        "types": [
+          "AH"
+        ],
+        "time": "2026-12-07 09:44 CST"
+      },
+      "deployment": {
+        "id": "dpl_GCjPtfFHiAJh6VHGVB9nVejfRHeG",
+        "state": "READY",
+        "target": "production",
+        "commit": "edd311bbe65f71e172dfff164af1454766a0d042"
+      }
     }
   },
-  "pending_increment": [
-    "opening_index_divergence",
-    "quantum_and_huawei_compute_rebound",
-    "oil_reversal"
-  ],
-  "published_commit": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972",
-  "candidate_commit": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972",
+  "pending_increment": [],
+  "published_commit": "edd311bbe65f71e172dfff164af1454766a0d042",
+  "candidate_commit": "edd311bbe65f71e172dfff164af1454766a0d042",
   "stage_timings": {
     "initialization_started_at": "2026-12-07T08:32:07+08:00",
     "lease_acquired_at": "2026-12-07T08:33:20+08:00",
@@ -205,7 +254,11 @@
     "review_research_completed_at": "2026-12-07T01:46:18.756Z",
     "review_generation_started_at": "2026-12-07T01:46:18.756Z",
     "review_generation_completed_at": "2026-12-07T01:56:19.386Z",
-    "review_prepublish_validation_started_at": "2026-12-07T01:56:19.386Z"
+    "review_prepublish_validation_started_at": "2026-12-07T01:56:19.386Z",
+    "review_prepublish_validation_completed_at": "2026-12-07T02:00:13.557Z",
+    "review_main_commit_completed_at": "2026-12-07T02:00:13.557Z",
+    "review_production_verification_completed_at": "2026-12-07T02:00:13.557Z",
+    "review_completed_at": "2026-12-07T02:00:13.557Z"
   },
   "error": null,
   "metrics": {
@@ -219,9 +272,9 @@
     ],
     "wall_clock_seconds": 883,
     "main_commits_created": 1,
-    "review_main_commits_created": 0,
-    "review_wall_clock_seconds": 162
+    "review_main_commits_created": 2,
+    "review_wall_clock_seconds": 997
   },
-  "finished_at": null,
-  "completed_at": null
+  "finished_at": "2026-12-07T02:00:13.557Z",
+  "completed_at": "2026-12-07T02:00:13.557Z"
 }
