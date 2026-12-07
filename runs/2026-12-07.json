@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "run_id": "ah-20261207-20261207083207",
+  "run_id": "ah-review-20261207-20261207014336",
   "date": "2026-12-07",
-  "owner": "发布 MarketAhead A/H 早报",
-  "status": "published",
-  "stage": "completed",
-  "started_at": "2026-12-07T08:32:07+08:00",
-  "heartbeat_at": "2026-12-07T08:46:50+08:00",
-  "lease_until": null,
+  "owner": "MarketAhead A/H 09:15 增量复核",
+  "status": "running",
+  "stage": "incremental_review",
+  "started_at": "2026-12-07T01:43:36.485Z",
+  "heartbeat_at": "2026-12-07T01:43:36.485Z",
+  "lease_until": "2026-12-07T01:53:36.485Z",
   "source_cutoff": "2026-12-07T08:37:52+08:00",
-  "main_base_sha": "2007c552705a4839c55fd6238f2aca29d87cb179",
+  "main_base_sha": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "initialization": {
@@ -130,6 +130,13 @@
         ]
       },
       "deployed_commit": "e6edccedd8f5d6c28c92bc02c80a86755fe5b972"
+    },
+    "incremental_review": {
+      "status": "running",
+      "checked_from": "2026-12-07T08:37:52+08:00",
+      "checked_to": null,
+      "items": [],
+      "decision": null
     }
   },
   "pending_increment": [],
@@ -148,7 +155,10 @@
     "main_commit_completed_at": "2026-12-07T08:44:51+08:00",
     "production_verification_started_at": "2026-12-07T08:45:00+08:00",
     "production_verification_completed_at": "2026-12-07T08:46:50+08:00",
-    "completed_at": "2026-12-07T08:46:50+08:00"
+    "completed_at": "2026-12-07T08:46:50+08:00",
+    "review_rules_read_at": "2026-12-07T01:43:36.485Z",
+    "review_lease_acquired_at": "2026-12-07T01:43:36.485Z",
+    "review_research_started_at": "2026-12-07T01:43:36.485Z"
   },
   "error": null,
   "metrics": {
@@ -161,7 +171,10 @@
       "history/manifest.json"
     ],
     "wall_clock_seconds": 883,
-    "main_commits_created": 1
+    "main_commits_created": 1,
+    "review_main_commits_created": 0,
+    "review_wall_clock_seconds": 0
   },
-  "finished_at": "2026-12-07T08:46:50+08:00"
+  "finished_at": null,
+  "completed_at": null
 }
