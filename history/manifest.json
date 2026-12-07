@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-07 08:40 CST",
+  "generatedAt": "2026-12-07 09:44 CST",
   "records": [
     {
       "date": "2026-12-07",
-      "title": "美股AI重挫压低风险偏好，国产算力交付、商业航天平台与ADC数据提供结构性线索",
-      "summary": "上周五标普500、纳指和道指分别下跌1.5%、2.4%和0.8%，英伟达跌7.8%，AI估值压力压低A/H盘前风险偏好；国内则有摩尔线程2万卡GPU集群点亮、商业航天首批公共试验平台及迈威生物ADC临床数据等结构性催化。今日盘前仅保留摩尔线程、迈威生物和中铝国际的条件关注，并将国芯科技、奇安信列为回避；AKShare旧快照降级披露，不替代今日开盘确认。",
-      "updated": "2026-12-07 08:40 CST",
+      "title": "A/H开盘分化：A股低开、港股微升，量子与华为算力逆势回暖",
+      "summary": "截至09:44 CST，沪指、深成指和创业板分别低开0.35%、0.90%和1.28%，算力硬件、化工、半导体承压；恒指和恒生科技开盘涨0.29%和0.01%。量子科技、华为算力与液冷服务器随后活跃，显示结构性承接，但不抵消国芯科技低收入占比、奇安信采购限制和摩尔线程解禁压力；布油由上周五下跌转为盘中涨1%，能源成本判断需上调为双向波动。",
+      "updated": "2026-12-07 09:44 CST",
       "types": [
         "AH"
       ],
       "file": "history/data/2026-12-07.json",
-      "title_en": "US AI selloff weighs on risk appetite; domestic GPU delivery, commercial-space test platforms and ADC data offer selective catalysts",
-      "summary_en": "The S&P 500, Nasdaq and Dow fell 1.5%, 2.4% and 0.8% Friday, with Nvidia down 7.8%, pressuring pre-open A/H risk appetite. Selective domestic catalysts include Moore Threads' 20,000-GPU cluster commissioning, China's first commercial-space public test platforms and Mabwell's ADC data. Moore Threads, Mabwell and Chalieco are conditional watches; C*Core and Qi An Xin are avoids. The stale AKShare snapshot is explicitly degraded and is not used as today's opening confirmation."
+      "title_en": "A/H opens diverged: mainland shares fell while Hong Kong edged up; quantum and Huawei compute themes rebounded",
+      "summary_en": "As of 09:44 CST, the Shanghai Composite, Shenzhen Component and ChiNext opened down 0.35%, 0.90% and 1.28%, with compute hardware, chemicals and semiconductors weak; Hang Seng and Hang Seng TECH opened up 0.29% and 0.01%. Quantum, Huawei compute and liquid-cooling server themes then strengthened, showing selective support, but this does not override C*Core's low revenue contribution, Qi An Xin's procurement restriction or Moore Threads' unlock pressure. Brent reversed from Friday's decline to a 1% intraday gain, making the energy-cost signal two-sided."
     },
     {
       "date": "2026-12-04",
