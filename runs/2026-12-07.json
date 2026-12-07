@@ -4,11 +4,11 @@
   "date": "2026-12-07",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "evidence_collection",
+  "stage": "generation",
   "started_at": "2026-12-07T08:32:07+08:00",
-  "heartbeat_at": "2026-12-07T08:34:00+08:00",
-  "lease_until": "2026-12-07T08:44:00+08:00",
-  "source_cutoff": null,
+  "heartbeat_at": "2026-12-07T08:38:05+08:00",
+  "lease_until": "2026-12-07T08:48:05+08:00",
+  "source_cutoff": "2026-12-07T08:37:52+08:00",
   "main_base_sha": "2007c552705a4839c55fd6238f2aca29d87cb179",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -43,6 +43,31 @@
       "status": "partial",
       "analysisReady": false,
       "usage": "stale_single_source_degrade"
+    },
+    "coverage": {
+      "source_cutoff": "2026-12-07T08:37:52+08:00",
+      "exchange_calendars": "SSE and HKEX open",
+      "international": "Friday US risk-off; oil lower; Monday 23h equity session begins after cutoff",
+      "domestic_policy": [
+        "CSRC insider-trading draft",
+        "commercial-space public-test platforms",
+        "offshore-wind capacity"
+      ],
+      "company_events": [
+        "摩尔线程",
+        "国芯科技",
+        "奇安信",
+        "迈威生物",
+        "中铝国际",
+        "海信家电"
+      ],
+      "candidate_cards": [
+        "摩尔线程:conditional",
+        "迈威生物:conditional",
+        "中铝国际:conditional",
+        "国芯科技:avoid",
+        "奇安信:avoid"
+      ]
     }
   },
   "pending_increment": [],
@@ -51,15 +76,17 @@
   "stage_timings": {
     "initialization_started_at": "2026-12-07T08:32:07+08:00",
     "lease_acquired_at": "2026-12-07T08:33:20+08:00",
-    "evidence_collection_started_at": "2026-12-07T08:34:00+08:00"
+    "evidence_collection_started_at": "2026-12-07T08:34:00+08:00",
+    "evidence_collection_completed_at": "2026-12-07T08:38:05+08:00",
+    "generation_started_at": "2026-12-07T08:38:05+08:00"
   },
   "error": null,
   "metrics": {
-    "requests": 13,
+    "requests": 52,
     "retries": 0,
     "cache_hits": 0,
     "files_changed": [],
-    "wall_clock_seconds": 0,
+    "wall_clock_seconds": 358,
     "main_commits_created": 0
   }
 }
