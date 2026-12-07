@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "run_id": "ah-20261207-20261207083207",
+  "date": "2026-12-07",
+  "owner": "发布 MarketAhead A/H 早报",
+  "status": "running",
+  "stage": "initialization",
+  "started_at": "2026-12-07T08:32:07+08:00",
+  "heartbeat_at": "2026-12-07T08:32:40+08:00",
+  "lease_until": "2026-12-07T08:42:40+08:00",
+  "source_cutoff": null,
+  "main_base_sha": "2007c552705a4839c55fd6238f2aca29d87cb179",
+  "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+  "evidence": {
+    "initialization": {
+      "rules_complete": true,
+      "rules_length": 31430,
+      "rules_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "main_head": "2007c552705a4839c55fd6238f2aca29d87cb179",
+      "checked_at": "2026-12-07T08:32:40+08:00"
+    },
+    "rankings": {
+      "blob": "6bbaa36810d409657ad60f6ea91b1045be695cfd",
+      "attemptedAt": "2026-12-05T10:55:25+08:00",
+      "expected_session_date": "2026-12-04",
+      "gate_ready": true,
+      "status": "partial",
+      "industry": {
+        "status": "partial",
+        "top": 5,
+        "bottom": 0,
+        "missing": "direct last page unavailable"
+      },
+      "concept": {
+        "status": "ok",
+        "top": 5
+      },
+      "refresh_requested": false
+    },
+    "akshare": {
+      "blob": "03d833039469858d479c911f23f6aac53646ec4c",
+      "fetchedAt": "2026-12-04T09:05:46+08:00",
+      "status": "partial",
+      "analysisReady": false,
+      "usage": "stale_single_source_degrade"
+    }
+  },
+  "pending_increment": [],
+  "published_commit": null,
+  "candidate_commit": null,
+  "stage_timings": {
+    "initialization_started_at": "2026-12-07T08:32:07+08:00",
+    "lease_acquired_at": null
+  },
+  "error": null,
+  "metrics": {
+    "requests": 9,
+    "retries": 0,
+    "cache_hits": 0,
+    "files_changed": [],
+    "wall_clock_seconds": 0,
+    "main_commits_created": 0
+  }
+}
