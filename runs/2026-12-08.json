@@ -4,10 +4,10 @@
   "date": "2026-12-08",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "prepublish_validation",
+  "stage": "deployment_verification",
   "started_at": "2026-12-08T01:25:06.145Z",
-  "heartbeat_at": "2026-12-08T01:33:31.049Z",
-  "lease_until": "2026-12-08T01:48:31.049Z",
+  "heartbeat_at": "2026-12-08T01:35:12.296Z",
+  "lease_until": "2026-12-08T01:50:12.296Z",
   "source_cutoff": "2026-12-08T08:34:00+08:00",
   "main_base_sha": "ef66cfbc17806f55447c687dd24a5189662d0736",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -211,16 +211,16 @@
     },
     "remote_reread": {
       "status": "exact",
-      "commit": "ef66cfbc17806f55447c687dd24a5189662d0736",
+      "commit": "f28426dd849caf6a5954652aba64075721f25fe6",
       "changed_files": [
         "index.html",
         "history/data/2026-12-08.json",
         "history/manifest.json"
       ],
       "blobs": {
-        "index.html": "b3a446f9fc878d91acf3508f8c7e53aa5b586072",
-        "history/data/2026-12-08.json": "929108128f34b8c642c0bbce0f893ae8b9b411b8",
-        "history/manifest.json": "2994cded51d97d8553c8d857e507ad8e56d05cfb"
+        "index": "20648847a7b160baadc82e7a14c3608ebb0a6d76",
+        "day": "3e9271548a6f5b09fa2985b29ce0918c9433bfb9",
+        "manifest": "827cb4d637be1f8f371cf412d8aad4f491a60800"
       },
       "exact": true
     },
@@ -304,11 +304,10 @@
     }
   },
   "pending_increment": [
-    "atomic_main_publish",
     "production_machine_acceptance"
   ],
-  "published_commit": "ef66cfbc17806f55447c687dd24a5189662d0736",
-  "candidate_commit": "ef66cfbc17806f55447c687dd24a5189662d0736",
+  "published_commit": "f28426dd849caf6a5954652aba64075721f25fe6",
+  "candidate_commit": "f28426dd849caf6a5954652aba64075721f25fe6",
   "stage_timings": {
     "initialization_started_at": "2026-12-08T08:30:14+08:00",
     "lease_acquired_at": "2026-12-08T08:30:14+08:00",
@@ -327,7 +326,8 @@
     "review_research_started_at": "2026-12-08T01:25:06.145Z",
     "review_opening_feedback_checked_at": "2026-12-08T01:26:51.371Z",
     "review_generation_completed_at": "2026-12-08T01:33:31.049Z",
-    "review_prepublish_validation_completed_at": "2026-12-08T01:33:31.049Z"
+    "review_prepublish_validation_completed_at": "2026-12-08T01:33:31.049Z",
+    "review_main_commit_completed_at": "2026-12-08T01:35:12.296Z"
   },
   "error": null,
   "finished_at": null,
