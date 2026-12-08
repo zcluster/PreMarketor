@@ -4,10 +4,10 @@
   "date": "2026-12-08",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "incremental_review",
+  "stage": "prepublish_validation",
   "started_at": "2026-12-08T01:25:06.145Z",
-  "heartbeat_at": "2026-12-08T01:26:51.371Z",
-  "lease_until": "2026-12-08T01:41:51.371Z",
+  "heartbeat_at": "2026-12-08T01:33:31.049Z",
+  "lease_until": "2026-12-08T01:48:31.049Z",
   "source_cutoff": "2026-12-08T08:34:00+08:00",
   "main_base_sha": "ef66cfbc17806f55447c687dd24a5189662d0736",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -263,30 +263,49 @@
       "deployment_status": "ready"
     },
     "incremental_review": {
-      "status": "running",
+      "status": "material_increment",
       "checked_from": "2026-12-08T08:34:00+08:00",
-      "checked_to": "2026-12-08T01:26:51.371Z",
+      "checked_to": "2026-12-08T01:33:31.049Z",
       "items": [
         {
           "observed_at": "2026-12-08T09:21:00+08:00",
           "event": "恒生指数开盘+0.29%，恒生科技指数+0.01%",
           "source": "公开市场快讯",
-          "assessment": "港股指数平开偏强，内容/游戏映射仍需个股核验"
+          "assessment": "港股指数平开偏强"
         },
         {
           "observed_at": "2026-12-08T09:30:00+08:00",
           "event": "上证-0.35%、深证-0.90%、创业板-1.28%、科创综指-1.28%",
           "source": "新华财经市场快讯",
-          "assessment": "A股风险偏好继续承压，创业板与科创方向弱势获开盘确认"
+          "assessment": "A股成长与硬科技压力获本地开盘确认"
+        },
+        {
+          "observed_at": "2026-12-08T09:30:00+08:00",
+          "event": "港股互联网平台、媒体影视相对偏强，游戏略弱",
+          "source": "港股通公开板块热力图",
+          "assessment": "首发内容/游戏正映射收窄为互联网与媒体相对抗跌、游戏分化"
+        },
+        {
+          "observed_at": "2026-12-08T09:31:00+08:00",
+          "event": "候选股同日可追溯报价仍不可得",
+          "source": "多源检索",
+          "assessment": "杰普特、深圳瑞捷不升级条件关注；ST中路继续回避"
         }
       ],
-      "decision": "material_opening_feedback_pending_candidate_checks"
+      "decision": "publish_material_opening_update",
+      "validation": {
+        "status": "passed",
+        "checks": 27,
+        "bilingual": true,
+        "whitelist": true,
+        "us_markers_unchanged": true,
+        "older_history_unchanged": true
+      }
     }
   },
   "pending_increment": [
-    "A/H开盘反馈",
-    "候选股开盘反馈",
-    "板块映射复核"
+    "atomic_main_publish",
+    "production_machine_acceptance"
   ],
   "published_commit": "ef66cfbc17806f55447c687dd24a5189662d0736",
   "candidate_commit": "ef66cfbc17806f55447c687dd24a5189662d0736",
@@ -306,7 +325,9 @@
     "review_rules_read_at": "2026-12-08T01:25:06.145Z",
     "review_lease_acquired_at": "2026-12-08T01:25:06.145Z",
     "review_research_started_at": "2026-12-08T01:25:06.145Z",
-    "review_opening_feedback_checked_at": "2026-12-08T01:26:51.371Z"
+    "review_opening_feedback_checked_at": "2026-12-08T01:26:51.371Z",
+    "review_generation_completed_at": "2026-12-08T01:33:31.049Z",
+    "review_prepublish_validation_completed_at": "2026-12-08T01:33:31.049Z"
   },
   "error": null,
   "finished_at": null,
