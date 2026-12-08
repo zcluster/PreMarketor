@@ -4,11 +4,11 @@
   "date": "2026-12-08",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "evidence_collection",
+  "stage": "prepublish_validation",
   "started_at": "2026-12-08T08:30:14+08:00",
-  "heartbeat_at": "2026-12-08T08:33:52+08:00",
-  "lease_until": "2026-12-08T08:43:52+08:00",
-  "source_cutoff": "2026-12-08T08:33:52+08:00",
+  "heartbeat_at": "2026-12-08T08:38:48+08:00",
+  "lease_until": "2026-12-08T08:48:48+08:00",
+  "source_cutoff": "2026-12-08T08:34:00+08:00",
   "main_base_sha": "9f443deee62ec6341939edf16d33f1f1a02f8878",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -46,11 +46,15 @@
     },
     "market": {
       "us_cash_session": "2026-12-07",
-      "us_close": {
-        "sp500": -1.02,
-        "nasdaq": -1.49,
-        "dow": -0.67,
-        "russell2000": -1.72
+      "runtime_quote_checked_at": "2026-12-08T08:35:00+08:00",
+      "runtime_quotes": {
+        "SPY": -0.95,
+        "QQQ": -1.58,
+        "DIA": -0.61,
+        "NVDA": -5.76,
+        "META": 4,
+        "COIN": 7.87,
+        "RBLX": 8.03
       },
       "a_close": {
         "shanghai": -0.499,
@@ -63,21 +67,150 @@
         "hstech": 0.95
       }
     },
-    "sources": {
-      "policy": [
-        "新华社政治局会议 2026-12-07",
-        "工信部2026年国家先进制造业集群名单"
-      ],
-      "companies": [
-        "杰普特战略框架协议",
-        "深圳瑞捷收购升达康70%股权",
-        "ST中路资金占用风险警示"
-      ],
-      "energy": [
-        "Reuters 2026-12-07 oil/tanker attacks"
-      ]
+    "domestic_coverage": [
+      {
+        "event": "政治局研究2027年经济工作",
+        "first_available": "2026-12-07 14:07 CST",
+        "discovery": "国家发改委首页",
+        "original": "新华社",
+        "impact": "high",
+        "included": true
+      },
+      {
+        "event": "2026年国家先进制造业集群名单",
+        "first_available": "2026-12-04 09:14 CST",
+        "discovery": "工信部政务公开",
+        "original": "工信部",
+        "impact": "high",
+        "included": true
+      },
+      {
+        "event": "杰普特北美AI光连接战略框架",
+        "first_available": "2026-12-07 16:00 CST",
+        "discovery": "巨潮资讯/东方财富公告汇总",
+        "original": "巨潮资讯法定公告",
+        "impact": "high",
+        "included": true
+      },
+      {
+        "event": "深圳瑞捷收购升达康70%股权",
+        "first_available": "2026-12-07 16:00 CST",
+        "discovery": "巨潮资讯/东方财富公告汇总",
+        "original": "巨潮资讯法定公告",
+        "impact": "high",
+        "included": true
+      },
+      {
+        "event": "长电科技定增申请获受理",
+        "first_available": "2026-12-08 00:00 CST前",
+        "discovery": "巨潮资讯",
+        "original": "上交所/巨潮资讯公告",
+        "impact": "medium",
+        "included": true
+      },
+      {
+        "event": "ST中路资金占用与风险警示",
+        "first_available": "2026-12-07 16:00 CST",
+        "discovery": "巨潮资讯/东方财富公告汇总",
+        "original": "法定公告",
+        "impact": "high",
+        "included": true
+      },
+      {
+        "event": "永贵电器中标1106.24万元",
+        "first_available": "2026-12-07 16:00 CST",
+        "discovery": "巨潮资讯/东方财富公告汇总",
+        "original": "巨潮资讯公告",
+        "impact": "low",
+        "included": false,
+        "reason": "金额与市场影响低于当日高影响条目"
+      },
+      {
+        "event": "中软国际燃气行业HarmonyOS+AI项目",
+        "first_available": "2026-12-07 07:33 CST",
+        "discovery": "港交所标题检索",
+        "original": "港交所公告",
+        "impact": "medium",
+        "included": false,
+        "reason": "检索仅取得标题，关键金额与条款不足，未据此生成候选"
+      },
+      {
+        "event": "远见控股董事与委员会变更",
+        "first_available": "2026-12-07 22:18 CST",
+        "discovery": "港交所标题检索",
+        "original": "港交所公告",
+        "impact": "low",
+        "included": false,
+        "reason": "不改变市场或板块判断"
+      }
+    ],
+    "theme_reconciliation": [
+      {
+        "theme": "广播与电子游戏/多媒体",
+        "source": "industry top2",
+        "decision": "no_candidate",
+        "reason": "A/H映射写入板块看板；无同日公司级催化，不强行生成股票卡"
+      },
+      {
+        "theme": "ETH储备与社交媒体",
+        "source": "concept top2",
+        "decision": "no_candidate",
+        "reason": "COIN/META正反馈已核验；A/H仅作内容与游戏观察，缺公司级催化"
+      },
+      {
+        "theme": "计算机硬件/基础设施/电气设备",
+        "source": "industry bottom abs>=5%",
+        "decision": "conditional_watch_and_risk",
+        "reason": "杰普特有真实框架事件但硬件外部反馈偏弱，列条件关注；其余不包装多头"
+      },
+      {
+        "theme": "汽车制造",
+        "source": "industry bottom -7.70%",
+        "decision": "no_candidate",
+        "reason": "列为负向板块映射，未找到足以覆盖反证的公司级催化"
+      },
+      {
+        "theme": "百货公司",
+        "source": "industry bottom -8.31%",
+        "decision": "no_candidate",
+        "reason": "无可靠A/H公司级映射，保留风险背景"
+      }
+    ],
+    "candidate_decisions": [
+      {
+        "ticker": "688025.SH",
+        "name": "杰普特",
+        "status": "conditional_watch",
+        "quote_status": "post-announcement quote unavailable"
+      },
+      {
+        "ticker": "300977.SZ",
+        "name": "深圳瑞捷",
+        "status": "conditional_watch",
+        "quote_status": "post-announcement quote unavailable"
+      },
+      {
+        "ticker": "600818.SH",
+        "name": "ST中路",
+        "status": "avoid",
+        "reason": "fund occupation and additional risk warning"
+      }
+    ],
+    "validation": {
+      "bilingual_homologous": true,
+      "major_news": 12,
+      "overnight_items": 3,
+      "asset_rows": 7,
+      "keywords": 12,
+      "stock_cards": 3,
+      "sector_tiles": 4,
+      "logic_steps": 5,
+      "risk_items": 5,
+      "us_markers_unchanged": true,
+      "outside_whitelist_unchanged": true
     }
   },
+  "pending_increment": [],
   "published_commit": null,
   "candidate_commit": null,
   "stage_timings": {
@@ -85,7 +218,10 @@
     "lease_acquired_at": "2026-12-08T08:30:14+08:00",
     "rankings_refresh_requested_at": "2026-12-08T08:30:50+08:00",
     "rankings_refresh_completed_at": "2026-12-08T08:31:53+08:00",
-    "evidence_collection_started_at": "2026-12-08T08:31:40+08:00"
+    "evidence_collection_started_at": "2026-12-08T08:31:40+08:00",
+    "generation_started_at": "2026-12-08T08:34:50+08:00",
+    "generation_completed_at": "2026-12-08T08:38:48+08:00",
+    "prepublish_validation_started_at": "2026-12-08T08:38:48+08:00"
   },
   "error": null,
   "finished_at": null,
