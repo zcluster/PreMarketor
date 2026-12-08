@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-12-01T01:21:00Z",
+  "generatedAt": "2026-12-07 20:27 CST",
   "records": [
+    {
+      "date": "2026-12-07",
+      "title": "美股盘前：期指分化、NVDA延迟10‑Q拖累芯片；IONQ与网络安全股逆势走强",
+      "summary": "美股盘前大盘期指接近平盘但科技偏弱：标普500期货约跌0.1%、纳指100期货约跌0.4%至0.6%，道指期货小幅上涨。NVDA延迟10‑Q并披露内控缺陷，盘前跌约4%，AMD、AVGO、MU等芯片股同步承压；IONQ、PANW、FTNT与SAIL逆势走强。10年期美债收益率约5.03%，油价涨近2%，市场几乎完全计入周三加息25个基点。",
+      "updated": "2026-12-07 20:27 CST",
+      "types": [
+        "AH",
+        "US"
+      ],
+      "file": "history/data/2026-12-07.json",
+      "title_en": "US premarket: Futures diverge as Nvidia’s delayed 10-Q weighs on chips; IONQ and cybersecurity stocks outperform",
+      "summary_en": "Broad U.S. futures were near flat but technology lagged: S&P 500 futures were down about 0.1%, Nasdaq-100 futures about 0.4%–0.6%, and Dow futures slightly higher. Nvidia fell roughly 4% after delaying its 10-Q and disclosing internal-control weaknesses, with AMD, AVGO and MU also weaker; IONQ, PANW, FTNT and SAIL outperformed. The 10-year Treasury yield was near 5.03%, oil rose almost 2%, and markets nearly fully priced a 25-bp Fed hike Wednesday."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "美股盘前：纳指期货跌逾2%、OpenAI收入疑虑重压AI链；S与DOCU逆势走强",
+      "summary": "美股盘前风险偏好明显转弱：纳指100期货跌约2.1%、标普500期货跌约1.0%、道指期货跌约0.3%。OpenAI收入低于内部目标的报道重新引发AI需求担忧，NVDA、AMD及neocloud普遍下挫；比特币跌至约5.1万美元。S、DOCU与SWBI在财报后逆势走强。11月非农将在08:30 ET公布，市场预期新增约9万人、失业率4.1%，结果将直接影响下周加息定价。",
+      "updated": "2026-12-04 20:35 CST",
+      "types": [
+        "AH",
+        "US"
+      ],
+      "file": "history/data/2026-12-04.json"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "美股盘前：三大期指跌约0.5%–0.6%、比特币急挫；PANW与CRWD逆势，CRM重挫",
+      "summary": "美股三大股指期货约跌0.5%–0.6%，网络与加密安全警报令比特币跌至约5.3万美元、MSTR和COIN承压；PANW、CRWD及NET逆势走强。隔夜软件财报分化明显：SNOW与NTSK获正反馈，CRM因下一季指引不及预期跌约11%，C3.ai弱指引后跌约17%。10年期美债收益率仍在5%以上，黄仁勋公开听证、ISM服务业和工厂订单是盘中关键变量。",
+      "updated": "2026-12-03 20:35 CST",
+      "types": [
+        "US"
+      ],
+      "file": "history/data/2026-12-03.json"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "美股盘前：纳指期货跌约1.1%、AI修复降温，5.08%美债收益率施压；GTLB与RKT逆势走强",
+      "summary": "美股盘前显著分化：纳指100期货跌约1.1%、标普500期货跌约0.3%，道指期货涨约0.3%。10年期美债收益率升至约5.08%，50个基点加息概率升至约10%–12%；NVDA、MU、AMD、AVGO普遍回落，MRVL与OKTA财报后分别跌约8%和9%。GTLB与RKT逆势上涨，晚间CRM、SNOW、NTSK和C3.ai财报将检验云软件基本面。",
+      "updated": "2026-12-02 20:28 CST",
+      "types": [
+        "AH",
+        "US"
+      ],
+      "file": "history/data/2026-12-02.json"
+    },
     {
       "date": "2026-12-01",
       "title": "美股盘前：AI修复延续、标普期指涨约0.3%，NVDA与存储链领涨；5%美债收益率压制估值",
@@ -803,5 +848,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-11-30 20:29 CST"
+  "updated": "2026-12-07 20:27 CST"
 }
