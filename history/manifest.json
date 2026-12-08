@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-07 20:27 CST",
+  "generatedAt": "2026-12-08 08:38 CST",
   "records": [
+    {
+      "date": "2026-12-08",
+      "title": "A/H早报：稳增长政策托底，港股内容与游戏获正映射；硬件和汽车压力待验证",
+      "summary": "政治局稳增长表述与先进制造业集群政策提供中期支撑，但12月7日A股1556家上涨、3886家下跌且中位数跌1.604%，隔夜美股科技与硬件、汽车板块继续承压；港股昨日上涨，媒体、游戏、社交与加密主题获得美股代表股确认。今天以港股内容游戏的相对强势和A股硬科技止跌为验证信号，杰普特、深圳瑞捷列为条件关注，ST中路明确回避。",
+      "updated": "2026-12-08 08:38 CST",
+      "types": [
+        "AH"
+      ],
+      "file": "history/data/2026-12-08.json",
+      "title_en": "A/H morning brief: Pro-growth policy offers support; HK content and gaming gain a positive read-through while hardware and autos await confirmation",
+      "summary_en": "The Politburo's pro-growth tone and advanced-manufacturing cluster policy offer medium-term support, but on Dec 7 only 1,556 A-shares rose versus 3,886 decliners and the median fell 1.604%; US tech and the overnight hardware and auto rankings also weakened. Hong Kong rose yesterday, while US representatives confirmed media, gaming, social and crypto strength. Today's checks are relative strength in HK content/gaming and stabilisation in A-share hard tech. JPT and Shenzhen Ridge are Conditional Watches; ST Zhonglu is Avoid."
+    },
     {
       "date": "2026-12-07",
       "title": "美股盘前：期指分化、NVDA延迟10‑Q拖累芯片；IONQ与网络安全股逆势走强",
@@ -848,5 +860,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-07 20:27 CST"
+  "updated": "2026-12-08 08:38 CST"
 }
