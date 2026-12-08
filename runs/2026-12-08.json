@@ -3,11 +3,11 @@
   "run_id": "ah-20261208-20261208083014",
   "date": "2026-12-08",
   "owner": "发布 MarketAhead A/H 早报",
-  "status": "running",
-  "stage": "prepublish_validation",
+  "status": "published",
+  "stage": "completed",
   "started_at": "2026-12-08T08:30:14+08:00",
-  "heartbeat_at": "2026-12-08T08:38:48+08:00",
-  "lease_until": "2026-12-08T08:48:48+08:00",
+  "heartbeat_at": "2026-12-08T08:43:23+08:00",
+  "lease_until": null,
   "source_cutoff": "2026-12-08T08:34:00+08:00",
   "main_base_sha": "9f443deee62ec6341939edf16d33f1f1a02f8878",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -208,11 +208,64 @@
       "risk_items": 5,
       "us_markers_unchanged": true,
       "outside_whitelist_unchanged": true
+    },
+    "remote_reread": {
+      "status": "exact",
+      "commit": "ef66cfbc17806f55447c687dd24a5189662d0736",
+      "changed_files": [
+        "index.html",
+        "history/data/2026-12-08.json",
+        "history/manifest.json"
+      ],
+      "blobs": {
+        "index.html": "b3a446f9fc878d91acf3508f8c7e53aa5b586072",
+        "history/data/2026-12-08.json": "929108128f34b8c642c0bbce0f893ae8b9b411b8",
+        "history/manifest.json": "2994cded51d97d8553c8d857e507ad8e56d05cfb"
+      },
+      "exact": true
+    },
+    "production": {
+      "checked_at": "2026-12-08T08:43:23+08:00",
+      "homepage": {
+        "url": "https://premarketor.com/",
+        "status": 200,
+        "rendered": true,
+        "bilingual": true,
+        "ranking_rows": 15,
+        "stock_cards": 3
+      },
+      "history": {
+        "url": "https://premarketor.com/history/?date=2026-12-08",
+        "status": 200,
+        "rendered": true,
+        "empty": false,
+        "stock_cards": 3
+      },
+      "archive_json": {
+        "url": "https://premarketor.com/history/data/2026-12-08.json",
+        "status": 200,
+        "date": "2026-12-08",
+        "types": [
+          "AH"
+        ],
+        "zh_nonempty": true,
+        "en_nonempty": true
+      },
+      "manifest": {
+        "url": "https://premarketor.com/history/manifest.json",
+        "status": 200,
+        "first_date": "2026-12-08",
+        "first_types": [
+          "AH"
+        ],
+        "records": 79
+      },
+      "deployment_status": "ready"
     }
   },
   "pending_increment": [],
-  "published_commit": null,
-  "candidate_commit": null,
+  "published_commit": "ef66cfbc17806f55447c687dd24a5189662d0736",
+  "candidate_commit": "ef66cfbc17806f55447c687dd24a5189662d0736",
   "stage_timings": {
     "initialization_started_at": "2026-12-08T08:30:14+08:00",
     "lease_acquired_at": "2026-12-08T08:30:14+08:00",
@@ -221,9 +274,16 @@
     "evidence_collection_started_at": "2026-12-08T08:31:40+08:00",
     "generation_started_at": "2026-12-08T08:34:50+08:00",
     "generation_completed_at": "2026-12-08T08:38:48+08:00",
-    "prepublish_validation_started_at": "2026-12-08T08:38:48+08:00"
+    "prepublish_validation_started_at": "2026-12-08T08:38:48+08:00",
+    "prepublish_validation_completed_at": "2026-12-08T08:39:10+08:00",
+    "main_commit_completed_at": "2026-12-08T08:39:47+08:00",
+    "production_verification_completed_at": "2026-12-08T08:43:23+08:00",
+    "completed_at": "2026-12-08T08:43:23+08:00"
   },
   "error": null,
-  "finished_at": null,
-  "completed_at": null
+  "finished_at": "2026-12-08T08:43:23+08:00",
+  "completed_at": "2026-12-08T08:43:23+08:00",
+  "metrics": {
+    "wall_clock_seconds": 789
+  }
 }
