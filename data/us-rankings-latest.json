@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-05T10:55:25+08:00",
-  "status": "partial",
+  "attemptedAt": "2026-12-08T08:31:42+08:00",
+  "status": "ok",
   "groups": {
     "industry": {
-      "status": "partial",
+      "status": "ok",
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-05T10:55:25+08:00",
+      "fetchedAt": "2026-12-08T08:31:42+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -17,88 +17,157 @@
       },
       "top": [
         {
-          "name": "杂货店",
-          "nameEn": "Grocery Stores",
-          "code": "BK2095",
-          "changePct": "+3.30%",
-          "leaderName": "Village Super Market",
-          "leaderTicker": "VLGEA",
-          "leaderChangePct": "+6.12%",
+          "name": "广播",
+          "nameEn": "Broadcasting",
+          "code": "BK2497",
+          "changePct": "+2.84%",
+          "leaderName": "iHeartMedia",
+          "leaderTicker": "IHRT",
+          "leaderChangePct": "+14.98%",
           "breadth": {
             "advancers": 9,
-            "decliners": 4,
+            "decliners": 7,
             "unchanged": 0
           }
         },
         {
-          "name": "咨询服务",
-          "nameEn": "Consulting Services",
-          "code": "BK2476",
-          "changePct": "+2.40%",
-          "leaderName": "恒峰科技创新",
-          "leaderTicker": "FOFO",
-          "leaderChangePct": "+29.39%",
+          "name": "电子游戏与多媒体",
+          "nameEn": "Electronic Gaming & Multimedia",
+          "code": "BK2253",
+          "changePct": "+2.26%",
+          "leaderName": "黑瞳科技",
+          "leaderTicker": "DKI",
+          "leaderChangePct": "+13.59%",
           "breadth": {
-            "advancers": 14,
-            "decliners": 7,
-            "unchanged": 2
-          }
-        },
-        {
-          "name": "医疗保健设施",
-          "nameEn": "Medical Care Facilities",
-          "code": "BK2486",
-          "changePct": "+2.32%",
-          "leaderName": "Basel Medical",
-          "leaderTicker": "BMGL",
-          "leaderChangePct": "+12.50%",
-          "breadth": {
-            "advancers": 36,
+            "advancers": 10,
             "decliners": 11,
-            "unchanged": 5
+            "unchanged": 0
           }
         },
         {
-          "name": "钢",
-          "nameEn": "Steel",
-          "code": "BK2101",
-          "changePct": "+2.32%",
-          "leaderName": "禄达技术",
-          "leaderTicker": "LUD",
-          "leaderChangePct": "+7.73%",
+          "name": "互联网内容与信息",
+          "nameEn": "Internet Content & Information",
+          "code": "BK2004",
+          "changePct": "+1.42%",
+          "leaderName": "Onfolio",
+          "leaderTicker": "ONFO",
+          "leaderChangePct": "+10.07%",
           "breadth": {
-            "advancers": 14,
-            "decliners": 5,
-            "unchanged": 2
+            "advancers": 35,
+            "decliners": 33,
+            "unchanged": 3
           }
         },
         {
-          "name": "黄金",
-          "nameEn": "Gold",
-          "code": "BK2110",
-          "changePct": "+2.28%",
-          "leaderName": "Goldgroup Mining",
-          "leaderTicker": "GORO",
-          "leaderChangePct": "+10.00%",
+          "name": "娱乐",
+          "nameEn": "Entertainment",
+          "code": "BK2491",
+          "changePct": "+1.38%",
+          "leaderName": "Kustom Entertainment",
+          "leaderTicker": "KUST",
+          "leaderChangePct": "+7.93%",
           "breadth": {
-            "advancers": 46,
-            "decliners": 11,
+            "advancers": 28,
+            "decliners": 17,
+            "unchanged": 3
+          }
+        },
+        {
+          "name": "金融数据与证券交易所",
+          "nameEn": "Financial Data & Stock Exchanges",
+          "code": "BK2490",
+          "changePct": "+1.21%",
+          "leaderName": "Coinbase",
+          "leaderTicker": "COIN",
+          "leaderChangePct": "+7.92%",
+          "breadth": {
+            "advancers": 11,
+            "decliners": 4,
             "unchanged": 0
           }
         }
       ],
-      "bottom": [],
-      "missing": [
-        "bottom5"
+      "bottom": [
+        {
+          "name": "计算机硬件",
+          "nameEn": "Computer Hardware",
+          "code": "BK2492",
+          "changePct": "-5.05%",
+          "leaderName": "Xtend AI Robotics",
+          "leaderTicker": "XTND",
+          "leaderChangePct": "+33.15%",
+          "breadth": {
+            "advancers": 16,
+            "decliners": 29,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "基础设施运营",
+          "nameEn": "Infrastructure Operations",
+          "code": "BK2477",
+          "changePct": "-5.36%",
+          "leaderName": "Mobile Infrastructure",
+          "leaderTicker": "BEEP",
+          "leaderChangePct": "-5.36%",
+          "breadth": {
+            "advancers": 0,
+            "decliners": 1,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "电气设备及零件",
+          "nameEn": "Electrical Equipment & Parts",
+          "code": "BK2493",
+          "changePct": "-6.12%",
+          "leaderName": "Ace Green",
+          "leaderTicker": "AGXI",
+          "leaderChangePct": "+513.21%",
+          "breadth": {
+            "advancers": 7,
+            "decliners": 48,
+            "unchanged": 2
+          }
+        },
+        {
+          "name": "汽车制造",
+          "nameEn": "Auto Manufacturers",
+          "code": "BK2468",
+          "changePct": "-7.70%",
+          "leaderName": "Digital Currency X Technology",
+          "leaderTicker": "DCX",
+          "leaderChangePct": "+9.92%",
+          "breadth": {
+            "advancers": 8,
+            "decliners": 18,
+            "unchanged": 2
+          }
+        },
+        {
+          "name": "百货公司",
+          "nameEn": "Department Stores",
+          "code": "BK2080",
+          "changePct": "-8.31%",
+          "leaderName": "DILLARDS CAP TR I 7.5% PRF CAP SECS USD25",
+          "leaderTicker": "DDT",
+          "leaderChangePct": "-0.35%",
+          "breadth": {
+            "advancers": 0,
+            "decliners": 5,
+            "unchanged": 0
+          }
+        }
       ],
-      "error": "TimeoutError: Timeout 20000ms exceeded while waiting for event \"response\""
+      "missing": [],
+      "error": null
     },
     "concept": {
       "status": "ok",
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-05T10:55:25+08:00",
+      "fetchedAt": "2026-12-08T08:31:42+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -107,72 +176,72 @@
       },
       "top": [
         {
-          "name": "固态电池",
-          "nameEn": "Solid State Battery",
-          "code": "BK2544",
-          "changePct": "+2.22%",
-          "leaderName": "丰田汽车",
-          "leaderTicker": "TM",
-          "leaderChangePct": "+2.41%",
+          "name": "以太坊储备概念",
+          "nameEn": "ETH-Holding Companies",
+          "code": "BK23775",
+          "changePct": "+4.83%",
+          "leaderName": "Coinbase",
+          "leaderTicker": "COIN",
+          "leaderChangePct": "+7.92%",
           "breadth": {
-            "advancers": 1,
+            "advancers": 3,
             "decliners": 7,
-            "unchanged": 0
+            "unchanged": 1
           }
         },
         {
-          "name": "基因编辑",
-          "nameEn": "Gene Editing",
-          "code": "BK2569",
-          "changePct": "+2.15%",
-          "leaderName": "福泰制药",
-          "leaderTicker": "VRTX",
-          "leaderChangePct": "+2.74%",
+          "name": "社交媒体",
+          "nameEn": "Social Media",
+          "code": "BK2433",
+          "changePct": "+3.87%",
+          "leaderName": "Meta Platforms",
+          "leaderTicker": "META",
+          "leaderChangePct": "+3.98%",
           "breadth": {
-            "advancers": 2,
-            "decliners": 5,
+            "advancers": 3,
+            "decliners": 4,
             "unchanged": 0
           }
         },
         {
-          "name": "医药外包概念",
-          "nameEn": "CRO",
-          "code": "BK2528",
-          "changePct": "+1.67%",
-          "leaderName": "奎斯特诊疗",
-          "leaderTicker": "DGX",
-          "leaderChangePct": "+2.20%",
+          "name": "NFT概念",
+          "nameEn": "Non-Fungible Tokens",
+          "code": "BK2561",
+          "changePct": "+2.74%",
+          "leaderName": "Roblox",
+          "leaderTicker": "RBLX",
+          "leaderChangePct": "+7.97%",
+          "breadth": {
+            "advancers": 4,
+            "decliners": 5,
+            "unchanged": 2
+          }
+        },
+        {
+          "name": "直播概念",
+          "nameEn": "Live Streaming",
+          "code": "BK2438",
+          "changePct": "+1.80%",
+          "leaderName": "哔哩哔哩",
+          "leaderTicker": "BILI",
+          "leaderChangePct": "+2.76%",
+          "breadth": {
+            "advancers": 3,
+            "decliners": 2,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "虚拟现实",
+          "nameEn": "Virtual Reality",
+          "code": "BK2139",
+          "changePct": "+1.55%",
+          "leaderName": "Meta Platforms",
+          "leaderTicker": "META",
+          "leaderChangePct": "+3.98%",
           "breadth": {
             "advancers": 5,
-            "decliners": 0,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "CAR-T疗法",
-          "nameEn": "CAR-T Therapy",
-          "code": "BK2113",
-          "changePct": "+1.58%",
-          "leaderName": "因塞特",
-          "leaderTicker": "INCY",
-          "leaderChangePct": "+2.56%",
-          "breadth": {
-            "advancers": 8,
-            "decliners": 0,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "抗癌医药",
-          "nameEn": "Cancer Research",
-          "code": "BK2573",
-          "changePct": "+1.54%",
-          "leaderName": "精确射线",
-          "leaderTicker": "ARAY",
-          "leaderChangePct": "+4.94%",
-          "breadth": {
-            "advancers": 6,
-            "decliners": 1,
+            "decliners": 2,
             "unchanged": 0
           }
         }
@@ -184,10 +253,10 @@
   },
   "publicationGate": {
     "ready": true,
-    "expected_session_date": "2026-12-04",
-    "checked_at": "2026-12-05T10:55:51+08:00",
-    "request_id": null,
-    "groups_sha256": "feb9a95baf8b8fb2bf1a7bd7202476da50294258037ee01667380abf19266533",
+    "expected_session_date": "2026-12-07",
+    "checked_at": "2026-12-08T08:31:53+08:00",
+    "request_id": "ah-20261208-20261208083014",
+    "groups_sha256": "184e05c051a3a211aadb46033c542c994e73e78d77bb879788de5e7167b57f84",
     "errors": []
   }
 }
