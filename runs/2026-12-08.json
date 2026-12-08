@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "run_id": "ah-20261208-20261208083014",
+  "run_id": "ah-review-20261208-20261208012506",
   "date": "2026-12-08",
-  "owner": "发布 MarketAhead A/H 早报",
-  "status": "published",
-  "stage": "completed",
-  "started_at": "2026-12-08T08:30:14+08:00",
-  "heartbeat_at": "2026-12-08T08:43:23+08:00",
-  "lease_until": null,
+  "owner": "MarketAhead A/H 09:15 增量复核",
+  "status": "running",
+  "stage": "incremental_review",
+  "started_at": "2026-12-08T01:25:06.145Z",
+  "heartbeat_at": "2026-12-08T01:25:06.145Z",
+  "lease_until": "2026-12-08T01:35:06.145Z",
   "source_cutoff": "2026-12-08T08:34:00+08:00",
-  "main_base_sha": "9f443deee62ec6341939edf16d33f1f1a02f8878",
+  "main_base_sha": "ef66cfbc17806f55447c687dd24a5189662d0736",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rules": {
@@ -261,6 +261,13 @@
         "records": 79
       },
       "deployment_status": "ready"
+    },
+    "incremental_review": {
+      "status": "running",
+      "checked_from": "2026-12-08T08:34:00+08:00",
+      "checked_to": null,
+      "items": [],
+      "decision": null
     }
   },
   "pending_increment": [],
@@ -278,12 +285,17 @@
     "prepublish_validation_completed_at": "2026-12-08T08:39:10+08:00",
     "main_commit_completed_at": "2026-12-08T08:39:47+08:00",
     "production_verification_completed_at": "2026-12-08T08:43:23+08:00",
-    "completed_at": "2026-12-08T08:43:23+08:00"
+    "completed_at": "2026-12-08T08:43:23+08:00",
+    "review_rules_read_at": "2026-12-08T01:25:06.145Z",
+    "review_lease_acquired_at": "2026-12-08T01:25:06.145Z",
+    "review_research_started_at": "2026-12-08T01:25:06.145Z"
   },
   "error": null,
-  "finished_at": "2026-12-08T08:43:23+08:00",
-  "completed_at": "2026-12-08T08:43:23+08:00",
+  "finished_at": null,
+  "completed_at": null,
   "metrics": {
-    "wall_clock_seconds": 789
+    "wall_clock_seconds": 789,
+    "review_main_commits_created": 0,
+    "review_wall_clock_seconds": 0
   }
 }
