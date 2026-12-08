@@ -6,10 +6,10 @@
   "status": "running",
   "stage": "evidence_collection",
   "started_at": "2026-12-08T08:30:14+08:00",
-  "heartbeat_at": "2026-12-08T08:31:40+08:00",
-  "lease_until": "2026-12-08T08:41:40+08:00",
-  "source_cutoff": null,
-  "main_base_sha": "22d8239f7256ed97aef12ad19af1b3597d008e03",
+  "heartbeat_at": "2026-12-08T08:33:52+08:00",
+  "lease_until": "2026-12-08T08:43:52+08:00",
+  "source_cutoff": "2026-12-08T08:33:52+08:00",
+  "main_base_sha": "9f443deee62ec6341939edf16d33f1f1a02f8878",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rules": {
@@ -18,19 +18,64 @@
       "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd"
     },
     "rankings": {
-      "status": "refresh_requested",
-      "snapshot_sha": "6bbaa36810d409657ad60f6ea91b1045be695cfd",
+      "status": "ready",
+      "snapshot_sha": "6e49551b5bc51f2b102cff0b95663c890d433375",
       "expected_session_date": "2026-12-07",
-      "actual_session_date": "2026-12-04",
+      "actual_session_date": "2026-12-07",
       "request_commit": "0c47cc19c3176a6a0523b180f17bfd4a22d8eecd",
-      "requested_at": "2026-12-08T08:30:50+08:00"
+      "refresh_main_commit": "9f443deee62ec6341939edf16d33f1f1a02f8878",
+      "fetched_at": "2026-12-08T08:31:42+08:00",
+      "industry_rows": 10,
+      "concept_rows": 5
     },
     "akshare": {
       "status": "ready_a_only",
       "snapshot_sha": "7068ba978a3e157d801c0646ca3649f0bca5ac7c",
+      "provider_version": "1.18.94",
+      "interface": "stock_zh_index_spot_em / stock_zh_a_spot_em",
       "fetched_at": "2026-12-07T16:14:45+08:00",
       "a_date": "2026-12-07",
+      "market_phase": "latest_close",
+      "a_breadth": {
+        "advancers": 1556,
+        "decliners": 3886,
+        "unchanged": 137,
+        "median_change_pct": -1.604
+      },
       "h_status": "missing"
+    },
+    "market": {
+      "us_cash_session": "2026-12-07",
+      "us_close": {
+        "sp500": -1.02,
+        "nasdaq": -1.49,
+        "dow": -0.67,
+        "russell2000": -1.72
+      },
+      "a_close": {
+        "shanghai": -0.499,
+        "shenzhen": -0.952,
+        "chinext": -2.252,
+        "star50": -2.404
+      },
+      "h_close": {
+        "hsi": 0.36,
+        "hstech": 0.95
+      }
+    },
+    "sources": {
+      "policy": [
+        "新华社政治局会议 2026-12-07",
+        "工信部2026年国家先进制造业集群名单"
+      ],
+      "companies": [
+        "杰普特战略框架协议",
+        "深圳瑞捷收购升达康70%股权",
+        "ST中路资金占用风险警示"
+      ],
+      "energy": [
+        "Reuters 2026-12-07 oil/tanker attacks"
+      ]
     }
   },
   "published_commit": null,
@@ -39,6 +84,7 @@
     "initialization_started_at": "2026-12-08T08:30:14+08:00",
     "lease_acquired_at": "2026-12-08T08:30:14+08:00",
     "rankings_refresh_requested_at": "2026-12-08T08:30:50+08:00",
+    "rankings_refresh_completed_at": "2026-12-08T08:31:53+08:00",
     "evidence_collection_started_at": "2026-12-08T08:31:40+08:00"
   },
   "error": null,
