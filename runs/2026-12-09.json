@@ -4,11 +4,11 @@
   "date": "2026-12-09",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "evidence_collection",
+  "stage": "generation",
   "started_at": "2026-12-09T08:33:11+08:00",
-  "heartbeat_at": "2026-12-09T08:38:38+08:00",
-  "lease_until": "2026-12-09T08:48:38+08:00",
-  "source_cutoff": null,
+  "heartbeat_at": "2026-12-09T08:43:26+08:00",
+  "lease_until": "2026-12-09T08:53:26+08:00",
+  "source_cutoff": "2026-12-09T08:40:00+08:00",
   "main_base_sha": "c7450fff37a01592321b182581ec14dabe63ddfe",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -52,7 +52,60 @@
       ],
       "representative_count": 15,
       "caveat": "delayed latest-reported quotes; not asserted as live"
-    }
+    },
+    "coverage": {
+      "status": "complete",
+      "cutoff": "2026-12-09T08:40:00+08:00",
+      "discovery_sources": [
+        "财联社",
+        "证券时报",
+        "东方财富"
+      ],
+      "primary_policy_sources": [
+        "工业和信息化部",
+        "商务部"
+      ],
+      "company_original_sources": [
+        "巨潮资讯",
+        "港交所披露易"
+      ],
+      "major_news_count": 12,
+      "domestic_policy_count": 2,
+      "domestic_tech_event_count": 3,
+      "company_event_count": 6
+    },
+    "candidates": [
+      {
+        "ticker": "002384.SZ",
+        "name": "东山精密",
+        "decision": "conditional_watch",
+        "quote_status": "post-filing market not open"
+      },
+      {
+        "ticker": "301419.SZ",
+        "name": "阿莱德",
+        "decision": "conditional_watch",
+        "quote_status": "post-filing market not open"
+      },
+      {
+        "ticker": "002531.SZ",
+        "name": "天顺风能",
+        "decision": "conditional_watch",
+        "quote_status": "post-filing market not open"
+      },
+      {
+        "ticker": "01109.HK",
+        "name": "华润置地",
+        "decision": "avoid",
+        "quote_status": "post-filing market not open"
+      },
+      {
+        "ticker": "603778.SH",
+        "name": "ST国晟",
+        "decision": "avoid",
+        "quote_status": "resumes 2026-12-09; opening price unavailable"
+      }
+    ]
   },
   "pending_increment": [],
   "published_commit": null,
@@ -62,7 +115,9 @@
     "lease_acquired_at": "2026-12-09T08:33:11+08:00",
     "rankings_check_completed_at": "2026-12-09T08:34:08+08:00",
     "rankings_refresh_completed_at": "2026-12-09T08:35:08+08:00",
-    "evidence_collection_checkpoint_at": "2026-12-09T08:38:38+08:00"
+    "evidence_collection_checkpoint_at": "2026-12-09T08:38:38+08:00",
+    "evidence_collection_completed_at": "2026-12-09T08:40:00+08:00",
+    "generation_started_at": "2026-12-09T08:43:26+08:00"
   },
   "error": null,
   "finished_at": null,
