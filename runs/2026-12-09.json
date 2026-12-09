@@ -4,10 +4,10 @@
   "date": "2026-12-09",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "prepublish_validation",
+  "stage": "deployment_verification",
   "started_at": "2026-12-09T02:11:23.714Z",
-  "heartbeat_at": "2026-12-09T02:18:31.840Z",
-  "lease_until": "2026-12-09T02:33:31.840Z",
+  "heartbeat_at": "2026-12-09T02:19:49.399Z",
+  "lease_until": "2026-12-09T02:34:49.399Z",
   "source_cutoff": "2026-12-09T08:40:00+08:00",
   "main_base_sha": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -135,9 +135,9 @@
       }
     },
     "publication": {
-      "status": "published_and_verified",
-      "commit": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
-      "parent": "c7450fff37a01592321b182581ec14dabe63ddfe",
+      "status": "committed_pending_production",
+      "commit": "4eda091060681d488ee4220cc87ff356706bd078",
+      "parent": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
       "force": false,
       "files": [
         "index.html",
@@ -147,21 +147,23 @@
     },
     "remote_reread": {
       "status": "passed",
-      "commit": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
+      "commit": "4eda091060681d488ee4220cc87ff356706bd078",
       "blobs": {
-        "commit": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
-        "index": "da30d43c76e1e6fd5ab849dd85cbc9e3c3ff1b8c",
-        "archive": "1f291f563fba6a0662234827063d0b912c811aca",
-        "manifest": "30892aee6ac6cf89e370204febc8014fab86ac9a",
+        "index": "a9af3dd08e54aa35fc22afbeff5533c98fcc3c84",
+        "archive": "065c00acef9a25b2b0aa96d1b3cf9a05ebda46dd",
+        "manifest": "0aa43928c47192c8fc8ed891713cfb008a2e6e58",
         "matches": [
           true,
           true,
           true
-        ],
-        "indexContent": true,
-        "archiveContent": true,
-        "manifestContent": true
-      }
+        ]
+      },
+      "main_head": "4eda091060681d488ee4220cc87ff356706bd078",
+      "changed_files": [
+        "history/data/2026-12-09.json",
+        "history/manifest.json",
+        "index.html"
+      ]
     },
     "production_verification": {
       "status": "passed",
@@ -225,13 +227,9 @@
       }
     }
   },
-  "pending_increment": [
-    "A/H开盘反馈",
-    "华润置地供股价格确认",
-    "板块轮动结构修订"
-  ],
-  "published_commit": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
-  "candidate_commit": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
+  "pending_increment": [],
+  "published_commit": "4eda091060681d488ee4220cc87ff356706bd078",
+  "candidate_commit": "4eda091060681d488ee4220cc87ff356706bd078",
   "stage_timings": {
     "initialization_started_at": "2026-12-09T08:33:11+08:00",
     "lease_acquired_at": "2026-12-09T08:33:11+08:00",
@@ -252,7 +250,9 @@
     "review_opening_feedback_checkpoint_at": "2026-12-09T02:13:39.824Z",
     "review_research_completed_at": "2026-12-09T02:18:31.840Z",
     "review_generation_completed_at": "2026-12-09T02:18:31.840Z",
-    "review_prepublish_validation_completed_at": "2026-12-09T02:18:31.840Z"
+    "review_prepublish_validation_completed_at": "2026-12-09T02:18:31.840Z",
+    "review_main_commit_created_at": "2026-12-09T02:19:49.399Z",
+    "review_remote_reread_completed_at": "2026-12-09T02:19:49.399Z"
   },
   "error": null,
   "finished_at": null,
