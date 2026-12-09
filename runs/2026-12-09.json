@@ -6,8 +6,8 @@
   "status": "running",
   "stage": "incremental_review",
   "started_at": "2026-12-09T02:11:23.714Z",
-  "heartbeat_at": "2026-12-09T02:11:23.714Z",
-  "lease_until": "2026-12-09T02:21:23.714Z",
+  "heartbeat_at": "2026-12-09T02:13:39.824Z",
+  "lease_until": "2026-12-09T02:28:39.824Z",
   "source_cutoff": "2026-12-09T08:40:00+08:00",
   "main_base_sha": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -185,12 +185,47 @@
     "incremental_review": {
       "status": "running",
       "checked_from": "2026-12-09T08:40:00+08:00",
-      "checked_to": null,
-      "items": [],
-      "decision": null
+      "checked_to": "2026-12-09T02:13:39.824Z",
+      "items": [
+        {
+          "type": "market_open",
+          "market": "A股",
+          "evidence": "09:25 上证-0.26%、深证-0.77%、创业板-1.19%，成长方向弱于早报基线",
+          "source": "新浪财经"
+        },
+        {
+          "type": "market_open",
+          "market": "港股",
+          "evidence": "恒指低开0.64%、恒生科技低开1.01%",
+          "source": "东方财富/财联社"
+        },
+        {
+          "type": "candidate_feedback",
+          "ticker": "01109.HK",
+          "evidence": "华润置地09:33报25.26港元、跌13.61%；财联社此前报跌9.99%，拟按100供15非包销供股",
+          "source": "AASTOCKS/财联社"
+        },
+        {
+          "type": "sector_rotation",
+          "market": "A股",
+          "evidence": "量子/华为高位分化，机器人、网络安全低位方向相对活跃",
+          "source": "财联社/新浪财经"
+        },
+        {
+          "type": "company_increment",
+          "ticker": "002384.SZ",
+          "evidence": "09:15后新增苏州吴中区会见与总部/光电集群签约确认，仍待价格反馈",
+          "source": "新浪财经"
+        }
+      ],
+      "decision": "material_opening_feedback_pending_candidate_checks"
     }
   },
-  "pending_increment": [],
+  "pending_increment": [
+    "A/H开盘反馈",
+    "候选股价格反馈",
+    "板块轮动复核"
+  ],
   "published_commit": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
   "candidate_commit": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
   "stage_timings": {
@@ -209,7 +244,8 @@
     "total_seconds": 850,
     "review_rules_read_at": "2026-12-09T02:11:23.714Z",
     "review_lease_acquired_at": "2026-12-09T02:11:23.714Z",
-    "review_research_started_at": "2026-12-09T02:11:23.714Z"
+    "review_research_started_at": "2026-12-09T02:11:23.714Z",
+    "review_opening_feedback_checkpoint_at": "2026-12-09T02:13:39.824Z"
   },
   "error": null,
   "finished_at": null,
