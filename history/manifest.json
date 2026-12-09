@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-08 20:31 CST",
+  "generatedAt": "2026-12-09T08:40:00+08:00",
   "records": [
+    {
+      "date": "2026-12-09",
+      "title": "A/H早报：科技反弹与通信政策共振，光通信、网络安全获催化；油价与联储决议约束追高",
+      "summary": "12月8日A股与港股收涨、市场宽度改善，隔夜美股科技反弹且网络安全、软件基础设施和通信设备居前；工信部通信网络部署与公司公告提供结构线索。但油价与长债压力仍在，五张卡片仅列三项条件关注、两项回避，均不构成即时买入指令。",
+      "updated": "2026-12-09 08:40 CST",
+      "types": [
+        "AH"
+      ],
+      "file": "history/data/2026-12-09.json",
+      "title_en": "A/H morning brief: Tech rebounds and communications policy align; optical links and cybersecurity gain catalysts while oil and the Fed cap chasing",
+      "summary_en": "Mainland and Hong Kong equities rose on 8 December with better breadth, while US technology rebounded and cybersecurity, software infrastructure and communications equipment ranked strongly. MIIT policy and company filings offer selective catalysts, but oil and long-duration rates remain constraints. The five cards contain three conditional watches and two avoids, not immediate buy calls."
+    },
     {
       "date": "2026-12-08",
       "title": "美股盘前：AI芯片反弹、期指小涨，FOMC加息前高收益率仍压制估值",
@@ -861,5 +873,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-08 20:31 CST"
+  "updated": "2026-12-09 08:40 CST"
 }
