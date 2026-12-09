@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-09T10:16:00+08:00",
+  "generatedAt": "2026-12-09T20:34:00+08:00",
   "records": [
     {
       "date": "2026-12-09",
-      "title": "A/H复核：A股成长低开、港股科技地产承压；机器人与网络安全逆势，华润置地回避获确认",
-      "summary": "09:25 A股三大指数低开，上证、深证与创业板分别跌0.26%、0.77%和1.19%；港股开盘恒指跌0.64%、恒生科技跌1.01%。量子科技与华为高位股分化，机器人和网络安全低位方向相对活跃；华润置地09:33跌13.61%，折价供股风险获得价格确认。三项条件关注保留但不追价，华润置地与ST国晟继续回避。",
-      "updated": "2026-12-09 10:16 CST",
+      "title": "美股盘前：FOMC加息前纳指期货跌近1%，芯片转弱；AVAV、NAVN与SNPS逆势走强",
+      "summary": "FOMC决议前美股期指转弱，纳指100期货跌近1%，NVDA、AMD、MU与AVGO盘前承压；与此同时，AVAV、NAVN与SNPS因财报超预期或上调展望逆势大涨。开盘基准情景是芯片与高估值科技承压、财报赢家相对强势，2:00 PM ET的利率决定及点阵图将决定尾盘方向。",
+      "updated": "2026-12-09 20:34 CST",
       "types": [
-        "AH"
+        "AH",
+        "US"
       ],
       "file": "history/data/2026-12-09.json",
-      "title_en": "A/H review: Mainland growth and Hong Kong tech/property open weaker; robotics and cybersecurity resist while the CR Land avoid is confirmed",
-      "summary_en": "At 09:25, Shanghai, Shenzhen and ChiNext opened 0.26%, 0.77% and 1.19% lower; Hong Kong opened with the HSI down 0.64% and HSTECH down 1.01%. High-momentum quantum and Huawei names diverged while lower-positioned robotics and cybersecurity were relatively active. CR Land was down 13.61% at 09:33, confirming the discounted-rights risk. Three conditional watches remain without a chase; CR Land and ST Guosheng stay avoids."
+      "title_en": "US premarket: Nasdaq futures fall nearly 1% before the Fed; chips weaken while AVAV, NAVN and SNPS rally",
+      "summary_en": "US futures weakened ahead of the FOMC decision, with Nasdaq-100 futures down nearly 1% and NVDA, AMD, MU and AVGO under pressure. AVAV, NAVN and SNPS rallied on earnings beats or stronger outlooks. The base case is pressure on chips and high-duration technology alongside relative strength in earnings winners, with the 2:00 p.m. ET decision and dot plot setting the late-session direction."
     },
     {
       "date": "2026-12-08",
@@ -873,5 +874,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-09 08:40 CST"
+  "updated": "2026-12-09 20:34 CST"
 }
