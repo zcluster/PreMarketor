@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-07 20:27 CST",
+  "generatedAt": "2026-12-08 20:31 CST",
   "records": [
+    {
+      "date": "2026-12-08",
+      "title": "美股盘前：AI芯片反弹、期指小涨，FOMC加息前高收益率仍压制估值",
+      "summary": "美股期指在前一交易日科技股抛售后小幅反弹，AMD、INTC、MU及云基础设施股获得正价格反馈；但10年期美债收益率仍接近5%，周三FOMC预期加息25个基点，开盘更可能呈现AI链修复与高估值约束并存的结构行情。",
+      "updated": "2026-12-08 20:31 CST",
+      "types": [
+        "AH",
+        "US"
+      ],
+      "file": "history/data/2026-12-08.json",
+      "title_en": "US premarket: AI chips rebound and futures edge higher; high yields cap valuations ahead of the Fed",
+      "summary_en": "US futures edged higher after the prior session's technology selloff, with AMD, INTC, MU and neocloud names receiving positive premarket feedback. The 10-year Treasury yield remained near 5% and a 25-basis-point Fed hike was expected Wednesday, pointing to a session where an AI rebound coexists with valuation pressure."
+    },
     {
       "date": "2026-12-07",
       "title": "美股盘前：期指分化、NVDA延迟10‑Q拖累芯片；IONQ与网络安全股逆势走强",
@@ -848,5 +861,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-07 20:27 CST"
+  "updated": "2026-12-08 20:31 CST"
 }
