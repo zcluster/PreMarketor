@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-09T08:40:00+08:00",
+  "generatedAt": "2026-12-09T10:16:00+08:00",
   "records": [
     {
       "date": "2026-12-09",
-      "title": "A/H早报：科技反弹与通信政策共振，光通信、网络安全获催化；油价与联储决议约束追高",
-      "summary": "12月8日A股与港股收涨、市场宽度改善，隔夜美股科技反弹且网络安全、软件基础设施和通信设备居前；工信部通信网络部署与公司公告提供结构线索。但油价与长债压力仍在，五张卡片仅列三项条件关注、两项回避，均不构成即时买入指令。",
-      "updated": "2026-12-09 08:40 CST",
+      "title": "A/H复核：A股成长低开、港股科技地产承压；机器人与网络安全逆势，华润置地回避获确认",
+      "summary": "09:25 A股三大指数低开，上证、深证与创业板分别跌0.26%、0.77%和1.19%；港股开盘恒指跌0.64%、恒生科技跌1.01%。量子科技与华为高位股分化，机器人和网络安全低位方向相对活跃；华润置地09:33跌13.61%，折价供股风险获得价格确认。三项条件关注保留但不追价，华润置地与ST国晟继续回避。",
+      "updated": "2026-12-09 10:16 CST",
       "types": [
         "AH"
       ],
       "file": "history/data/2026-12-09.json",
-      "title_en": "A/H morning brief: Tech rebounds and communications policy align; optical links and cybersecurity gain catalysts while oil and the Fed cap chasing",
-      "summary_en": "Mainland and Hong Kong equities rose on 8 December with better breadth, while US technology rebounded and cybersecurity, software infrastructure and communications equipment ranked strongly. MIIT policy and company filings offer selective catalysts, but oil and long-duration rates remain constraints. The five cards contain three conditional watches and two avoids, not immediate buy calls."
+      "title_en": "A/H review: Mainland growth and Hong Kong tech/property open weaker; robotics and cybersecurity resist while the CR Land avoid is confirmed",
+      "summary_en": "At 09:25, Shanghai, Shenzhen and ChiNext opened 0.26%, 0.77% and 1.19% lower; Hong Kong opened with the HSI down 0.64% and HSTECH down 1.01%. High-momentum quantum and Huawei names diverged while lower-positioned robotics and cybersecurity were relatively active. CR Land was down 13.61% at 09:33, confirming the discounted-rights risk. Three conditional watches remain without a chase; CR Land and ST Guosheng stay avoids."
     },
     {
       "date": "2026-12-08",
