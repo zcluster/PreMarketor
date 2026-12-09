@@ -4,12 +4,12 @@
   "date": "2026-12-09",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "rankings_refresh_requested",
+  "stage": "evidence_collection",
   "started_at": "2026-12-09T08:33:11+08:00",
-  "heartbeat_at": "2026-12-09T08:34:08+08:00",
-  "lease_until": "2026-12-09T08:44:08+08:00",
+  "heartbeat_at": "2026-12-09T08:38:38+08:00",
+  "lease_until": "2026-12-09T08:48:38+08:00",
   "source_cutoff": null,
-  "main_base_sha": "e747f8b69f56db49ab9b29aa2de88c912d6c908c",
+  "main_base_sha": "c7450fff37a01592321b182581ec14dabe63ddfe",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rules": {
@@ -18,12 +18,40 @@
       "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd"
     },
     "rankings": {
-      "status": "stale",
-      "snapshot_sha": "b6bb5d8bac811db6b246b9f809c08119beb929ae",
+      "status": "ready",
+      "snapshot_sha": "8b5c2762285d223f11a2c14cfb932465b2ac0662",
       "expected_session_date": "2026-12-08",
-      "actual_session_date": "2026-12-07",
-      "gate_ready": false,
-      "refresh_requested": false
+      "actual_session_date": "2026-12-08",
+      "gate_ready": true,
+      "refresh_requested": true,
+      "refresh_request_commit": "1cc08745dd1ed0d6718c349fcdd8bf0021ea2d19",
+      "refresh_main_commit": "c7450fff37a01592321b182581ec14dabe63ddfe",
+      "fetched_at": "2026-12-09T08:35:03+08:00",
+      "industry_rows": 10,
+      "concept_rows": 5
+    },
+    "akshare": {
+      "status": "ready",
+      "snapshot_sha": "5816a84569f9262aecd1e02de9e447db56f3f9ac",
+      "fetched_at": "2026-12-08T18:56:32+08:00",
+      "version": "1.18.94",
+      "a_market_date": "2026-12-08",
+      "hk_market_date": "2026-12-08",
+      "a_breadth": "5234/312/35",
+      "hk_breadth": "1209/781/812"
+    },
+    "runtime_quotes": {
+      "checked_at": "2026-12-09T08:36:00+08:00",
+      "status": "complete",
+      "etf_proxies": [
+        "SPY +0.45%",
+        "QQQ +0.86%",
+        "DIA +0.59%",
+        "TLT -0.30%",
+        "USO +1.26%"
+      ],
+      "representative_count": 15,
+      "caveat": "delayed latest-reported quotes; not asserted as live"
     }
   },
   "pending_increment": [],
@@ -32,7 +60,9 @@
   "stage_timings": {
     "initialization_started_at": "2026-12-09T08:33:11+08:00",
     "lease_acquired_at": "2026-12-09T08:33:11+08:00",
-    "rankings_check_completed_at": "2026-12-09T08:34:08+08:00"
+    "rankings_check_completed_at": "2026-12-09T08:34:08+08:00",
+    "rankings_refresh_completed_at": "2026-12-09T08:35:08+08:00",
+    "evidence_collection_checkpoint_at": "2026-12-09T08:38:38+08:00"
   },
   "error": null,
   "finished_at": null,
