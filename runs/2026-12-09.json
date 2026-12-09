@@ -4,10 +4,10 @@
   "date": "2026-12-09",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "incremental_review",
+  "stage": "prepublish_validation",
   "started_at": "2026-12-09T02:11:23.714Z",
-  "heartbeat_at": "2026-12-09T02:13:39.824Z",
-  "lease_until": "2026-12-09T02:28:39.824Z",
+  "heartbeat_at": "2026-12-09T02:18:31.840Z",
+  "lease_until": "2026-12-09T02:33:31.840Z",
   "source_cutoff": "2026-12-09T08:40:00+08:00",
   "main_base_sha": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -108,31 +108,30 @@
     ],
     "validation": {
       "status": "passed",
-      "checked_at": "2026-12-09T08:44:40+08:00",
+      "checked_at": "2026-12-09T02:18:31.840Z",
+      "scope": "rule-contract and generated artifact validation; not end-to-end production",
       "checks": {
-        "outside_allowed_markers_unchanged": true,
-        "us_brief_unchanged": true,
-        "us_full_markers_unchanged": true,
+        "latest_main_unchanged": true,
         "rules_sha_unchanged": true,
-        "no_today_preexisting": true,
-        "zh_major_news": true,
-        "en_major_news": true,
+        "outside_allowed_markers_unchanged": true,
+        "us_updated_unchanged": true,
+        "us_sector_panels_unchanged": true,
+        "us_time_unchanged": true,
+        "us_brief_unchanged": true,
+        "zh_major_news_12": true,
+        "en_major_news_12": true,
         "zh_overnight_three": true,
         "en_overnight_three": true,
-        "bilingual_cards": true,
-        "bilingual_sectors": true,
-        "bilingual_logic": true,
-        "bilingual_risks": true,
-        "statuses_consistent": true,
-        "no_pending_decision": true,
-        "source_cutoff_present": true,
-        "ranking_gate_visible": true,
-        "archive_one_ah": true,
+        "bilingual_cards_five": true,
+        "bilingual_tickers_and_statuses": true,
+        "single_ah_archive_entry": true,
         "manifest_one_today": true,
         "manifest_preserves_history": true,
         "all_links_https": true,
-        "html_balanced_div": true,
-        "html_balanced_section": true
+        "balanced_html": true,
+        "stale_preopen_claims_removed": true,
+        "negative_signals_not_bullish": true,
+        "price_data_boundaries_disclosed": true
       }
     },
     "publication": {
@@ -183,9 +182,9 @@
       "manifest_first_date": "2026-12-09"
     },
     "incremental_review": {
-      "status": "running",
+      "status": "material_increment_confirmed",
       "checked_from": "2026-12-09T08:40:00+08:00",
-      "checked_to": "2026-12-09T02:13:39.824Z",
+      "checked_to": "2026-12-09T02:18:31.840Z",
       "items": [
         {
           "type": "market_open",
@@ -218,13 +217,18 @@
           "source": "新浪财经"
         }
       ],
-      "decision": "material_opening_feedback_pending_candidate_checks"
+      "decision": "publish_opening_feedback_update",
+      "candidate_blobs": {
+        "index": "a9af3dd08e54aa35fc22afbeff5533c98fcc3c84",
+        "day": "065c00acef9a25b2b0aa96d1b3cf9a05ebda46dd",
+        "manifest": "0aa43928c47192c8fc8ed891713cfb008a2e6e58"
+      }
     }
   },
   "pending_increment": [
     "A/H开盘反馈",
-    "候选股价格反馈",
-    "板块轮动复核"
+    "华润置地供股价格确认",
+    "板块轮动结构修订"
   ],
   "published_commit": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
   "candidate_commit": "a010bcad235e9b3a10ddb93e2ff715be758caf14",
@@ -245,7 +249,10 @@
     "review_rules_read_at": "2026-12-09T02:11:23.714Z",
     "review_lease_acquired_at": "2026-12-09T02:11:23.714Z",
     "review_research_started_at": "2026-12-09T02:11:23.714Z",
-    "review_opening_feedback_checkpoint_at": "2026-12-09T02:13:39.824Z"
+    "review_opening_feedback_checkpoint_at": "2026-12-09T02:13:39.824Z",
+    "review_research_completed_at": "2026-12-09T02:18:31.840Z",
+    "review_generation_completed_at": "2026-12-09T02:18:31.840Z",
+    "review_prepublish_validation_completed_at": "2026-12-09T02:18:31.840Z"
   },
   "error": null,
   "finished_at": null,
