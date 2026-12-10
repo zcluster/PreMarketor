@@ -4,14 +4,14 @@
   "date": "2026-12-10",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "prepublication_validation",
+  "stage": "deployment_verification",
   "started_at": "2026-12-10T08:34:42+08:00",
-  "heartbeat_at": "2026-12-10T08:42:35+08:00",
-  "lease_until": "2026-12-10T08:52:35+08:00",
+  "heartbeat_at": "2026-12-10T08:43:44+08:00",
+  "lease_until": "2026-12-10T08:53:44+08:00",
   "source_cutoff": "2026-12-10T08:38:00+08:00",
   "main_base_sha": "5dd52c383c3cc51f95ffebd4bcdfb1f5120d231f",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "published_commit": null,
+  "published_commit": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
   "error": null,
   "checkpoints": {
     "rule_read": {
@@ -33,7 +33,25 @@
       "rankings_ready": true
     },
     "publication": {
-      "status": "pending"
+      "status": "committed_pending_production",
+      "commit": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
+      "parent": "5dd52c383c3cc51f95ffebd4bcdfb1f5120d231f",
+      "force": false,
+      "blobs": {
+        "index": "1a7d66c5b7a4b9d989ae65ace3715ced6eea3eb1",
+        "archive": "3498f91b630bd36db0c358ff4dba903e93f1dde5",
+        "manifest": "a325134193e946e2169765ae7551e1863d19f4c3"
+      },
+      "remote_readback": {
+        "head": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
+        "indexSha": "1a7d66c5b7a4b9d989ae65ace3715ced6eea3eb1",
+        "archiveSha": "3498f91b630bd36db0c358ff4dba903e93f1dde5",
+        "manifestSha": "a325134193e946e2169765ae7551e1863d19f4c3",
+        "indexExact": true,
+        "archiveExact": true,
+        "manifestExact": true
+      },
+      "completed_at": "2026-12-10T08:43:44+08:00"
     },
     "rankings_refresh": {
       "status": "passed",
@@ -91,6 +109,10 @@
         "numbers_en": true,
         "pass": true
       }
+    },
+    "production_verification": {
+      "status": "in_progress",
+      "started_at": "2026-12-10T08:43:44+08:00"
     }
   }
 }
