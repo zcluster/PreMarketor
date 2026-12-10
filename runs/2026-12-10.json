@@ -3,15 +3,15 @@
   "run_id": "ah-review-20261210-20261210014820",
   "date": "2026-12-10",
   "owner": "MarketAhead A/H 09:15 增量复核",
-  "status": "running",
-  "stage": "prepublication",
+  "status": "published",
+  "stage": "completed",
   "started_at": "2026-12-10T01:48:20.941Z",
-  "heartbeat_at": "2026-12-10T02:05:20.138Z",
-  "lease_until": "2026-12-10T02:20:20.138Z",
+  "heartbeat_at": "2026-12-10T02:08:11.163Z",
+  "lease_until": "2026-12-10T02:08:11.163Z",
   "source_cutoff": "2026-12-10T08:38:00+08:00",
   "main_base_sha": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "published_commit": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
+  "published_commit": "b7a43d0b3c3e3e0de4fa5bc12504a25d5a22fc5d",
   "error": null,
   "checkpoints": {
     "rule_read": {
@@ -203,9 +203,58 @@
         "archive_bytes": 32530,
         "manifest_bytes": 42867
       }
+    },
+    "review_publication": {
+      "status": "published",
+      "commit": "b7a43d0b3c3e3e0de4fa5bc12504a25d5a22fc5d",
+      "parent": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
+      "force": false,
+      "blobs": {
+        "index": "3587adcfcdc95086e5efd45fcd4442ddc2426210",
+        "archive": "453d68f1e17279e571ce8f198a2da35d25dec748",
+        "manifest": "027b570bde19c7fbe22cb79d09ab252204740218"
+      },
+      "remote_readback": {
+        "head": "b7a43d0b3c3e3e0de4fa5bc12504a25d5a22fc5d",
+        "commit": "b7a43d0b3c3e3e0de4fa5bc12504a25d5a22fc5d",
+        "headExact": true,
+        "indexSha": "3587adcfcdc95086e5efd45fcd4442ddc2426210",
+        "daySha": "453d68f1e17279e571ce8f198a2da35d25dec748",
+        "manifestSha": "027b570bde19c7fbe22cb79d09ab252204740218",
+        "indexExact": true,
+        "dayExact": true,
+        "manifestExact": true
+      },
+      "completed_at": "2026-12-10T02:08:11.163Z"
+    },
+    "review_deployment_verification": {
+      "status": "passed",
+      "deployment_id": "dpl_6tLq8X4Mef7W8EVn5hEp6D5t3ocX",
+      "deployment_state": "READY",
+      "target": "production",
+      "commit": "b7a43d0b3c3e3e0de4fa5bc12504a25d5a22fc5d",
+      "homepage": {
+        "url": "https://premarketor.com/",
+        "updated": "2026-12-10 09:52 CST",
+        "zh": true,
+        "en": true,
+        "news_each": 12,
+        "overnight_each": 3,
+        "stock_cards_each": 3,
+        "empty_state": false
+      },
+      "archive": {
+        "url": "https://premarketor.com/history/?date=2026-12-10",
+        "title": "中无人机涨逾9%确认大单催化，A/H高开后分化；天顺风能与工行反馈偏弱",
+        "updated": "2026-12-10 09:52 CST",
+        "zh": true,
+        "full": true,
+        "empty_state": false
+      },
+      "completed_at": "2026-12-10T02:08:11.163Z"
     }
   },
-  "duration_seconds": 689,
+  "duration_seconds": 1190,
   "previous_published_run": {
     "run_id": "ah-20261210-20261210083442",
     "owner": "发布 MarketAhead A/H 早报",
@@ -213,8 +262,8 @@
     "finished_at": "2026-12-10T08:46:11+08:00",
     "published_commit": "9b0c899856a476fbe11732d52c7606f18a3cfa95"
   },
-  "finished_at": null,
-  "completed_at": null,
+  "finished_at": "2026-12-10T02:08:11.163Z",
+  "completed_at": "2026-12-10T02:08:11.163Z",
   "pending_increment": [],
   "incremental_review": {
     "status": "material_increment_confirmed",
@@ -250,6 +299,10 @@
         "source_url": "https://finance.sina.com.cn/realstock/company/sh601398/nc.shtml"
       }
     ],
-    "decision": "update_required"
+    "decision": "published",
+    "updated_at": "2026-12-10 09:52 CST",
+    "material_change": true,
+    "published_commit": "b7a43d0b3c3e3e0de4fa5bc12504a25d5a22fc5d",
+    "summary": "09:51 live feedback: AVIC Chengdu UAS +9.38% positive confirmation with opening fade; Titan -1.07% below prior close, watch paused; ICBC -0.45%, avoid unchanged."
   }
 }
