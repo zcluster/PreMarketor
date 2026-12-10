@@ -4,10 +4,10 @@
   "date": "2026-12-10",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "incremental_review",
+  "stage": "generation",
   "started_at": "2026-12-10T01:48:20.941Z",
-  "heartbeat_at": "2026-12-10T01:50:49.513Z",
-  "lease_until": "2026-12-10T02:05:49.513Z",
+  "heartbeat_at": "2026-12-10T01:52:59.918Z",
+  "lease_until": "2026-12-10T02:07:59.918Z",
   "source_cutoff": "2026-12-10T08:38:00+08:00",
   "main_base_sha": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -157,14 +157,16 @@
       "previous_status": "published"
     },
     "review_research": {
-      "status": "running",
+      "status": "passed",
       "checked_from": "2026-12-10T08:38:00+08:00",
-      "checked_to": "2026-12-10T01:50:49.513Z",
+      "checked_to": "2026-12-10T01:52:59.918Z",
       "stale_quote_guard": true,
-      "completed_sources": [
-        "公开静态搜索",
-        "交易所/公司披露搜索"
-      ]
+      "material_increment": true,
+      "completed_at": "2026-12-10T01:52:59.918Z"
+    },
+    "review_generation": {
+      "status": "running",
+      "started_at": "2026-12-10T01:52:59.918Z"
     }
   },
   "duration_seconds": 689,
@@ -179,26 +181,39 @@
   "completed_at": null,
   "pending_increment": [],
   "incremental_review": {
-    "status": "running",
+    "status": "material_increment_confirmed",
     "checked_from": "2026-12-10T08:38:00+08:00",
-    "checked_to": "2026-12-10T01:50:49.513Z",
+    "checked_to": "2026-12-10T01:52:59.918Z",
     "items": [
       {
-        "type": "source_window",
-        "result": "checked",
-        "detail": "增量窗口从首发 source_cutoff 2026-12-10T08:38:00+08:00 起核查。"
+        "type": "market_open",
+        "result": "mixed",
+        "observed_at": "2026-12-10T09:51:45+08:00",
+        "detail": "上证约-0.19%、深证约+0.26%、恒指约-0.29%；指数高开后分化，不支持全面risk-on。",
+        "source_url": "https://finance.sina.com.cn/realstock/company/sh000001/nc.shtml"
       },
       {
-        "type": "candidate_price_feedback",
-        "result": "insufficient_fresh_evidence",
-        "detail": "当前静态搜索结果仅返回 2026-12-09 收盘值，未将其误认作 12月10日开盘/盘中报价。"
+        "type": "688297_price_feedback",
+        "result": "strong_positive_confirmation",
+        "observed_at": "2026-12-10T09:51:42+08:00",
+        "detail": "中无人机35.22元、+9.38%，今开37.15元，公告后获得显著正价格确认；关联交易审批与高开回落风险仍保留。",
+        "source_url": "https://finance.sina.com.cn/realstock/company/sh688297/nc.shtml"
       },
       {
-        "type": "601398_01398_placement",
-        "result": "already_reflected_no_new_material_fact",
-        "detail": "12月10日登记稿重申配售稀释、每股收益和净资产收益率风险，首发已按负面融资事件列为回避；继续核查是否出现新的交易反馈。"
+        "type": "002531_price_feedback",
+        "result": "failed_to_hold_confirmation",
+        "observed_at": "2026-12-10T09:51:45+08:00",
+        "detail": "天顺风能今开5.74元后回落至5.53元、-1.07%，未守住前收5.59元，暂不升级多头。",
+        "source_url": "https://finance.sina.com.cn/realstock/company/sz002531/nc.shtml"
+      },
+      {
+        "type": "601398_price_feedback",
+        "result": "negative_conclusion_unchanged",
+        "observed_at": "2026-12-10T09:51:44+08:00",
+        "detail": "工商银行8.77元、-0.45%，定增摊薄风险未获价格反转确认，维持回避。",
+        "source_url": "https://finance.sina.com.cn/realstock/company/sh601398/nc.shtml"
       }
     ],
-    "decision": "pending_opening_price_and_news_confirmation"
+    "decision": "update_required"
   }
 }
