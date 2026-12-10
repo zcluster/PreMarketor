@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-09T20:34:00+08:00",
+  "generatedAt": "2026-12-10T08:38:00+08:00",
   "records": [
+    {
+      "date": "2026-12-10",
+      "title": "联储加息后美股分化，煤炭、加密与存储领涨；通信政策和重大订单提供A/H结构线索",
+      "summary": "美联储加息25个基点并暗示2027年仍可能继续收紧，隔夜美股指数近乎持平但煤炭、加密与存储主题走强。A/H昨收广度偏弱；中无人机37亿元关联销售合同和天顺风能21.4亿至23.5亿元油轮合同只作条件关注，工商银行千亿元级A股定增获批且昨收走弱，明确回避。",
+      "updated": "2026-12-10 08:38 CST",
+      "types": [
+        "AH"
+      ],
+      "file": "history/data/2026-12-10.json",
+      "title_en": "Fed hike leaves US equities mixed as coal, crypto and storage lead; communications policy and major orders shape A/H themes",
+      "summary_en": "The Fed raised rates by 25 basis points and signaled possible further tightening in 2027. US indexes finished nearly flat while coal, crypto and storage themes rallied. A/H breadth was weak at the latest close; AVIC Chengdu UAS and Titan Wind Energy are conditional watches on major contracts, while ICBC is an avoid after approval of a large A-share placement and negative price feedback."
+    },
     {
       "date": "2026-12-09",
       "title": "美股盘前：FOMC加息前纳指期货跌近1%，芯片转弱；AVAV、NAVN与SNPS逆势走强",
@@ -874,5 +886,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-09 20:34 CST"
+  "updated": "2026-12-10 08:38 CST"
 }
