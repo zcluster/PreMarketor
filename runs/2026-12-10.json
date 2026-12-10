@@ -4,11 +4,11 @@
   "date": "2026-12-10",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "research",
+  "stage": "prepublication_validation",
   "started_at": "2026-12-10T08:34:42+08:00",
-  "heartbeat_at": "2026-12-10T08:37:59+08:00",
-  "lease_until": "2026-12-10T08:47:59+08:00",
-  "source_cutoff": null,
+  "heartbeat_at": "2026-12-10T08:42:35+08:00",
+  "lease_until": "2026-12-10T08:52:35+08:00",
+  "source_cutoff": "2026-12-10T08:38:00+08:00",
   "main_base_sha": "5dd52c383c3cc51f95ffebd4bcdfb1f5120d231f",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "published_commit": null,
@@ -44,8 +44,53 @@
       "completed_at": "2026-12-10T08:37:59+08:00"
     },
     "research": {
-      "status": "in_progress",
-      "started_at": "2026-12-10T08:36:40+08:00"
+      "status": "passed",
+      "completed_at": "2026-12-10T08:42:35+08:00",
+      "source_cutoff": "2026-12-10T08:38:00+08:00"
+    },
+    "generation": {
+      "status": "passed",
+      "completed_at": "2026-12-10T08:42:35+08:00",
+      "title": "联储加息后美股分化，煤炭、加密与存储领涨；通信政策和重大订单提供A/H结构线索",
+      "cards": {
+        "conditional_watch": [
+          "688297.SH",
+          "002531.SZ"
+        ],
+        "avoid": [
+          "601398.SH / 01398.HK"
+        ]
+      }
+    },
+    "prepublication_validation": {
+      "status": "passed",
+      "completed_at": "2026-12-10T08:42:35+08:00",
+      "checks": {
+        "protected_bytes": true,
+        "us_brief_same": true,
+        "us_time_same": true,
+        "us_updated_same": true,
+        "sector_panel_same": true,
+        "sector_panel_en_same": true,
+        "root_zh": true,
+        "root_en": true,
+        "direct_news_count": 12,
+        "overnight_sections": 1,
+        "overnight_items": 3,
+        "takeaway": 1,
+        "order": true,
+        "cards_zh": 3,
+        "cards_en": 3,
+        "archive_one_ah": true,
+        "bilingual_archive": true,
+        "manifest_first": true,
+        "old_manifest_preserved": true,
+        "title_present": true,
+        "no_empty": true,
+        "numbers_zh": true,
+        "numbers_en": true,
+        "pass": true
+      }
     }
   }
 }
