@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-10T08:38:00+08:00",
+  "generatedAt": "2026-12-10T09:52:00+08:00",
   "records": [
     {
       "date": "2026-12-10",
-      "title": "联储加息后美股分化，煤炭、加密与存储领涨；通信政策和重大订单提供A/H结构线索",
-      "summary": "美联储加息25个基点并暗示2027年仍可能继续收紧，隔夜美股指数近乎持平但煤炭、加密与存储主题走强。A/H昨收广度偏弱；中无人机37亿元关联销售合同和天顺风能21.4亿至23.5亿元油轮合同只作条件关注，工商银行千亿元级A股定增获批且昨收走弱，明确回避。",
-      "updated": "2026-12-10 08:38 CST",
+      "title": "中无人机涨逾9%确认大单催化，A/H高开后分化；天顺风能与工行反馈偏弱",
+      "summary": "截至09:52 CST，上证约跌0.19%、深证约涨0.26%、恒指约跌0.29%，A/H高开后转为分化。中无人机涨9.38%至35.22元，37亿元合同获得显著正价格确认但高开回落、关联审批风险仍在；天顺风能由5.74元高开回落至5.53元、跌1.07%，未守前收，暂缓关注；工商银行跌0.45%，定增摊薄风险结论不变。",
+      "updated": "2026-12-10 09:52 CST",
       "types": [
         "AH"
       ],
       "file": "history/data/2026-12-10.json",
-      "title_en": "Fed hike leaves US equities mixed as coal, crypto and storage lead; communications policy and major orders shape A/H themes",
-      "summary_en": "The Fed raised rates by 25 basis points and signaled possible further tightening in 2027. US indexes finished nearly flat while coal, crypto and storage themes rallied. A/H breadth was weak at the latest close; AVIC Chengdu UAS and Titan Wind Energy are conditional watches on major contracts, while ICBC is an avoid after approval of a large A-share placement and negative price feedback."
+      "title_en": "AVIC Chengdu UAS jumps over 9% on order confirmation as A/H markets diverge; Titan and ICBC lag",
+      "summary_en": "As of 09:52 CST, the Shanghai Composite was down about 0.19%, Shenzhen up 0.26% and HSI down 0.29% after an initially firmer open. AVIC Chengdu UAS rose 9.38% to RMB35.22, giving the RMB3.7bn contract strong price confirmation, though it faded from the open and still faces related-party approval risk. Titan Wind Energy opened at RMB5.74 but fell to RMB5.53, down 1.07% and below the prior close, so the watch is paused. ICBC fell 0.45%, leaving the dilution-risk avoid view unchanged."
     },
     {
       "date": "2026-12-09",
