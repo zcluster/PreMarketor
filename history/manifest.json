@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-10T09:52:00+08:00",
+  "generatedAt": "2026-12-10T20:33:00+08:00",
   "records": [
     {
       "date": "2026-12-10",
-      "title": "中无人机涨逾9%确认大单催化，A/H高开后分化；天顺风能与工行反馈偏弱",
-      "summary": "截至09:52 CST，上证约跌0.19%、深证约涨0.26%、恒指约跌0.29%，A/H高开后转为分化。中无人机涨9.38%至35.22元，37亿元合同获得显著正价格确认但高开回落、关联审批风险仍在；天顺风能由5.74元高开回落至5.53元、跌1.07%，未守前收，暂缓关注；工商银行跌0.45%，定增摊薄风险结论不变。",
-      "updated": "2026-12-10 09:52 CST",
+      "title": "美股盘前：鹰派加息与CPI风险压制期指，纳指期货跌0.9%；AVGO、NVDA与PL逆势走强",
+      "summary": "美联储加息25个基点并释放2027年继续加息信号，06:48 ET三大期指下跌0.63%至0.90%，市场等待08:30 ET CPI与初请数据。AI基础设施风险拖累芯片与新云股，但AVGO财报后逆势上涨、NVDA相对抗跌，PL在盘后财报前走强。基准情景为高波动低开，CPI将决定利率敏感科技股能否修复。",
+      "updated": "2026-12-10 20:33 CST",
       "types": [
-        "AH"
+        "AH",
+        "US"
       ],
       "file": "history/data/2026-12-10.json",
-      "title_en": "AVIC Chengdu UAS jumps over 9% on order confirmation as A/H markets diverge; Titan and ICBC lag",
-      "summary_en": "As of 09:52 CST, the Shanghai Composite was down about 0.19%, Shenzhen up 0.26% and HSI down 0.29% after an initially firmer open. AVIC Chengdu UAS rose 9.38% to RMB35.22, giving the RMB3.7bn contract strong price confirmation, though it faded from the open and still faces related-party approval risk. Titan Wind Energy opened at RMB5.74 but fell to RMB5.53, down 1.07% and below the prior close, so the watch is paused. ICBC fell 0.45%, leaving the dilution-risk avoid view unchanged."
+      "title_en": "US premarket: Hawkish Fed and CPI risk push Nasdaq futures down 0.9%; AVGO, NVDA and PL outperform",
+      "summary_en": "The Fed raised rates by 25 basis points and signaled further tightening in 2027, leaving the three major US futures down 0.63%–0.90% at 6:48 a.m. ET ahead of the 8:30 a.m. CPI and jobless-claims releases. AI-infrastructure financing concerns pressured chips and neoclouds, while AVGO rallied after earnings, NVDA held up relatively well and PL strengthened ahead of its after-hours report. The base case is a volatile lower open, with CPI determining whether rate-sensitive technology can recover."
     },
     {
       "date": "2026-12-09",
@@ -886,5 +887,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-10 08:38 CST"
+  "updated": "2026-12-10 20:33 CST"
 }
