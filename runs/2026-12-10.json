@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "run_id": "ah-20261210-20261210083442",
+  "date": "2026-12-10",
+  "owner": "发布 MarketAhead A/H 早报",
+  "status": "running",
+  "stage": "initialization",
+  "started_at": "2026-12-10T08:34:42+08:00",
+  "heartbeat_at": "2026-12-10T08:34:42+08:00",
+  "lease_until": "2026-12-10T08:44:42+08:00",
+  "source_cutoff": null,
+  "main_base_sha": "0a43ce7b45b108abd16b16fff6342ce1e6b6f63f",
+  "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+  "published_commit": null,
+  "error": null,
+  "checkpoints": {
+    "rule_read": {
+      "status": "passed",
+      "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "completed_at": "2026-12-10T08:34:42+08:00"
+    },
+    "main_read": {
+      "status": "passed",
+      "head": "0a43ce7b45b108abd16b16fff6342ce1e6b6f63f",
+      "completed_at": "2026-12-10T08:34:42+08:00"
+    },
+    "snapshots": {
+      "status": "checked",
+      "akshare_blob": "009800fdd7446f211ca6aa2568c58ebad32196fc",
+      "akshare_fetched_at": "2026-12-09T19:24:49+08:00",
+      "rankings_blob": "7717baf7e719efe5dae11a9683e7d75b19ea0264",
+      "rankings_session": "2026-12-08",
+      "rankings_ready": false
+    },
+    "publication": {
+      "status": "pending"
+    }
+  }
+}
