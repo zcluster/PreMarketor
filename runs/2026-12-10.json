@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "run_id": "ah-20261210-20261210083442",
+  "run_id": "ah-review-20261210-20261210014820",
   "date": "2026-12-10",
-  "owner": "发布 MarketAhead A/H 早报",
-  "status": "published",
-  "stage": "published",
-  "started_at": "2026-12-10T08:34:42+08:00",
-  "heartbeat_at": "2026-12-10T08:46:11+08:00",
-  "lease_until": null,
+  "owner": "MarketAhead A/H 09:15 增量复核",
+  "status": "running",
+  "stage": "incremental_review",
+  "started_at": "2026-12-10T01:48:20.941Z",
+  "heartbeat_at": "2026-12-10T01:48:20.941Z",
+  "lease_until": "2026-12-10T01:58:20.941Z",
   "source_cutoff": "2026-12-10T08:38:00+08:00",
-  "main_base_sha": "5dd52c383c3cc51f95ffebd4bcdfb1f5120d231f",
+  "main_base_sha": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "published_commit": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
   "error": null,
@@ -140,7 +140,39 @@
         "us_markers_unchanged": true,
         "remote_files_exact": true
       }
+    },
+    "review_rule_read": {
+      "status": "passed",
+      "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "completed_at": "2026-12-10T01:48:20.941Z"
+    },
+    "review_main_read": {
+      "status": "passed",
+      "head": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
+      "completed_at": "2026-12-10T01:48:20.941Z"
+    },
+    "review_lease_acquired": {
+      "status": "passed",
+      "completed_at": "2026-12-10T01:48:20.941Z",
+      "previous_status": "published"
     }
   },
-  "duration_seconds": 689
+  "duration_seconds": 689,
+  "previous_published_run": {
+    "run_id": "ah-20261210-20261210083442",
+    "owner": "发布 MarketAhead A/H 早报",
+    "status": "published",
+    "finished_at": "2026-12-10T08:46:11+08:00",
+    "published_commit": "9b0c899856a476fbe11732d52c7606f18a3cfa95"
+  },
+  "finished_at": null,
+  "completed_at": null,
+  "pending_increment": [],
+  "incremental_review": {
+    "status": "running",
+    "checked_from": "2026-12-10T08:38:00+08:00",
+    "checked_to": null,
+    "items": [],
+    "decision": null
+  }
 }
