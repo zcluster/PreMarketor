@@ -3,11 +3,11 @@
   "run_id": "ah-20261210-20261210083442",
   "date": "2026-12-10",
   "owner": "发布 MarketAhead A/H 早报",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-10T08:34:42+08:00",
-  "heartbeat_at": "2026-12-10T08:43:44+08:00",
-  "lease_until": "2026-12-10T08:53:44+08:00",
+  "heartbeat_at": "2026-12-10T08:46:11+08:00",
+  "lease_until": null,
   "source_cutoff": "2026-12-10T08:38:00+08:00",
   "main_base_sha": "5dd52c383c3cc51f95ffebd4bcdfb1f5120d231f",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -33,7 +33,7 @@
       "rankings_ready": true
     },
     "publication": {
-      "status": "committed_pending_production",
+      "status": "published_and_verified",
       "commit": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
       "parent": "5dd52c383c3cc51f95ffebd4bcdfb1f5120d231f",
       "force": false,
@@ -51,7 +51,7 @@
         "archiveExact": true,
         "manifestExact": true
       },
-      "completed_at": "2026-12-10T08:43:44+08:00"
+      "completed_at": "2026-12-10T08:46:11+08:00"
     },
     "rankings_refresh": {
       "status": "passed",
@@ -111,8 +111,36 @@
       }
     },
     "production_verification": {
-      "status": "in_progress",
-      "started_at": "2026-12-10T08:43:44+08:00"
+      "status": "passed",
+      "started_at": "2026-12-10T08:43:44+08:00",
+      "verified_at": "2026-12-10T08:46:11+08:00",
+      "urls": {
+        "homepage": "https://premarketor.com/",
+        "history": "https://premarketor.com/history/?date=2026-12-10",
+        "archive_json": "https://premarketor.com/history/data/2026-12-10.json",
+        "manifest": "https://premarketor.com/history/manifest.json"
+      },
+      "checks": {
+        "homepage_rendered": true,
+        "bilingual_homepage": true,
+        "current_title": true,
+        "major_news_count": 12,
+        "overnight_items": 3,
+        "stock_cards_zh": 3,
+        "stock_cards_en": 3,
+        "industry_rows": 10,
+        "concept_rows": 5,
+        "history_rendered": true,
+        "history_stock_cards": 3,
+        "history_no_empty_state": true,
+        "archive_json_nonempty": true,
+        "archive_json_bilingual": true,
+        "archive_json_stock_cards_total": 6,
+        "manifest_current_date_first": true,
+        "us_markers_unchanged": true,
+        "remote_files_exact": true
+      }
     }
-  }
+  },
+  "duration_seconds": 689
 }
