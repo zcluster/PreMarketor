@@ -4,10 +4,10 @@
   "date": "2026-12-10",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "validation",
+  "stage": "prepublication",
   "started_at": "2026-12-10T01:48:20.941Z",
-  "heartbeat_at": "2026-12-10T02:04:20.822Z",
-  "lease_until": "2026-12-10T02:19:20.822Z",
+  "heartbeat_at": "2026-12-10T02:05:20.138Z",
+  "lease_until": "2026-12-10T02:20:20.138Z",
   "source_cutoff": "2026-12-10T08:38:00+08:00",
   "main_base_sha": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -169,19 +169,39 @@
       "started_at": "2026-12-10T01:52:59.918Z"
     },
     "review_validation": {
-      "status": "in_progress",
-      "started_at": "2026-12-10T02:04:20.822Z",
+      "status": "passed",
+      "completed_at": "2026-12-10T02:05:20.138Z",
+      "errors": [],
+      "checks": {
+        "json_parse": true,
+        "news_zh": 12,
+        "news_en": 12,
+        "overnight_zh": 3,
+        "overnight_en": 3,
+        "cards_zh": 3,
+        "cards_en": 3,
+        "bilingual": true,
+        "full_archive": true,
+        "us_byte_exact": true,
+        "index_outside_ah_byte_exact": true,
+        "manifest_history_unchanged": true,
+        "negative_guard": true,
+        "mapping_retained": true
+      }
+    },
+    "review_prepublication": {
+      "status": "ready",
+      "completed_at": "2026-12-10T02:05:20.138Z",
+      "expected_main_head": "9b0c899856a476fbe11732d52c7606f18a3cfa95",
+      "allowed_files": [
+        "index.html",
+        "history/data/2026-12-10.json",
+        "history/manifest.json"
+      ],
       "candidate": {
-        "updated": "2026-12-10 09:52 CST",
-        "zh_news": 12,
-        "en_news": 12,
-        "zh_cards": 3,
-        "en_cards": 3
-      },
-      "guards": {
-        "us_markers_byte_exact": true,
-        "index_outside_ah_markers_byte_exact": true,
-        "manifest_history_unchanged": true
+        "index_bytes": 90570,
+        "archive_bytes": 32530,
+        "manifest_bytes": 42867
       }
     }
   },
