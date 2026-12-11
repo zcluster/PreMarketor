@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "run_id": "ah-20261211-20261211083432",
+  "run_id": "ah-review-20261211-20261211013441",
   "date": "2026-12-11",
-  "owner": "发布 MarketAhead A/H 早报",
-  "status": "published",
-  "stage": "published",
-  "started_at": "2026-12-11T08:34:32+08:00",
-  "heartbeat_at": "2026-12-11T08:53:20+08:00",
-  "lease_until": "2026-12-11T08:53:20+08:00",
+  "owner": "MarketAhead A/H 09:15 增量复核",
+  "status": "running",
+  "stage": "research",
+  "started_at": "2026-12-11T01:34:41.090Z",
+  "heartbeat_at": "2026-12-11T01:34:41.090Z",
+  "lease_until": "2026-12-11T01:44:41.090Z",
   "source_cutoff": "2026-12-11T08:40:41+08:00",
   "main_base_sha": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -392,6 +392,29 @@
         "ok": true,
         "errors": []
       }
+    },
+    "review_rule_read": {
+      "status": "passed",
+      "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "completed_at": "2026-12-11T01:34:41.090Z"
+    },
+    "review_lease": {
+      "status": "acquiring",
+      "started_at": "2026-12-11T01:34:41.090Z",
+      "expected_state_head": "cd7d90ae977ac2a0a627f0873861d710ed28e9ea"
     }
+  },
+  "previous_published_run": {
+    "run_id": "ah-20261211-20261211083432",
+    "owner": "发布 MarketAhead A/H 早报",
+    "status": "published",
+    "published_commit": "04a301bf064b6c28f3e9aaea9cc8c43dc3d69a0f",
+    "completed_at": "2026-12-11T08:53:20+08:00"
+  },
+  "incremental_review": {
+    "status": "running",
+    "source_cutoff": "2026-12-11T08:40:41+08:00",
+    "review_started_at": "2026-12-11T01:34:41.090Z",
+    "material_change": null
   }
 }
