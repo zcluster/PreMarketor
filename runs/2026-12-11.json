@@ -4,14 +4,46 @@
   "date": "2026-12-11",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "rankings_refresh",
+  "stage": "research",
   "started_at": "2026-12-11T08:34:32+08:00",
-  "heartbeat_at": "2026-12-11T08:36:15+08:00",
-  "lease_until": "2026-12-11T08:46:15+08:00",
+  "heartbeat_at": "2026-12-11T08:39:21+08:00",
+  "lease_until": "2026-12-11T08:49:21+08:00",
   "source_cutoff": null,
-  "main_base_sha": "2c76a84099997a37122d307827e97503842037fa",
+  "main_base_sha": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "evidence": {},
+  "evidence": {
+    "rankings": {
+      "status": "passed",
+      "request_commit": "01ca256aac98bd1b78d6f94c7b9cb12861ec5086",
+      "snapshot_blob": "bc91c0587b5b3bc2556181dc854dca97a015eaf2",
+      "expected_session_date": "2026-12-10",
+      "fetched_at": "2026-12-11T08:37:28+08:00",
+      "gate_checked_at": "2026-12-11T08:38:06+08:00",
+      "industry": {
+        "status": "partial",
+        "top_rows": 4,
+        "bottom_rows": 0,
+        "missing": [
+          "bottom5"
+        ]
+      },
+      "concept": {
+        "status": "partial",
+        "top_rows": 2,
+        "missing": [
+          "top5_incomplete"
+        ]
+      }
+    },
+    "akshare": {
+      "status": "ok",
+      "blob": "2c306938c77ed5ef7e3b47d0b0d94520927f2c76",
+      "fetched_at": "2026-12-10T22:29:21+08:00",
+      "A_marketDate": "2026-12-10",
+      "A_marketPhase": "latest_close",
+      "HK_marketPhase": "latest_close"
+    }
+  },
   "pending_increment": [],
   "published_commit": null,
   "error": null,
@@ -21,7 +53,11 @@
       "completed_at": "2026-12-11T08:34:32+08:00"
     },
     "rankings_refresh": {
-      "started_at": "2026-12-11T08:36:15+08:00"
+      "started_at": "2026-12-11T08:36:15+08:00",
+      "completed_at": "2026-12-11T08:38:26+08:00"
+    },
+    "research": {
+      "started_at": "2026-12-11T08:38:26+08:00"
     }
   },
   "checkpoints": {
@@ -48,6 +84,13 @@
       "akshare_blob": "2c306938c77ed5ef7e3b47d0b0d94520927f2c76",
       "akshare_fetched_at": "2026-12-10T22:29:21+08:00",
       "completed_at": "2026-12-11T08:36:15+08:00"
+    },
+    "rankings_refresh": {
+      "status": "passed",
+      "request_commit": "01ca256aac98bd1b78d6f94c7b9cb12861ec5086",
+      "snapshot_blob": "bc91c0587b5b3bc2556181dc854dca97a015eaf2",
+      "main_head": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
+      "completed_at": "2026-12-11T08:38:26+08:00"
     }
   }
 }
