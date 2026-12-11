@@ -4,10 +4,10 @@
   "date": "2026-12-11",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "generation",
+  "stage": "prepublication_validation",
   "started_at": "2026-12-11T08:34:32+08:00",
-  "heartbeat_at": "2026-12-11T08:40:41+08:00",
-  "lease_until": "2026-12-11T08:50:41+08:00",
+  "heartbeat_at": "2026-12-11T08:46:20+08:00",
+  "lease_until": "2026-12-11T08:56:20+08:00",
   "source_cutoff": "2026-12-11T08:40:41+08:00",
   "main_base_sha": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -153,7 +153,11 @@
       "completed_at": "2026-12-11T08:40:41+08:00"
     },
     "generation": {
-      "started_at": "2026-12-11T08:40:41+08:00"
+      "started_at": "2026-12-11T08:40:41+08:00",
+      "completed_at": "2026-12-11T08:46:20+08:00"
+    },
+    "prepublication_validation": {
+      "started_at": "2026-12-11T08:46:20+08:00"
     }
   },
   "checkpoints": {
@@ -191,6 +195,16 @@
     "research": {
       "status": "passed",
       "completed_at": "2026-12-11T08:40:41+08:00"
+    },
+    "generation": {
+      "status": "passed",
+      "completed_at": "2026-12-11T08:46:20+08:00",
+      "title": "中央经济工作会议托底内需与AI+，美股约3%下挫压制风险偏好；算电合同与半导体并购提供结构线索",
+      "stock_cards": [
+        "特锐德 300001.SZ 条件关注",
+        "宝利国际 300135.SZ 条件关注",
+        "珂玛科技 301611.SZ 条件关注"
+      ]
     }
   }
 }
