@@ -4,10 +4,10 @@
   "date": "2026-12-11",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "prepublication_validation",
+  "stage": "candidate_commit",
   "started_at": "2026-12-11T08:34:32+08:00",
-  "heartbeat_at": "2026-12-11T08:46:20+08:00",
-  "lease_until": "2026-12-11T08:56:20+08:00",
+  "heartbeat_at": "2026-12-11T08:49:45+08:00",
+  "lease_until": "2026-12-11T08:59:45+08:00",
   "source_cutoff": "2026-12-11T08:40:41+08:00",
   "main_base_sha": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -134,6 +134,92 @@
         "included": false,
         "reason": "不改变核心板块与个股判断，仅留日程观察"
       }
+    ],
+    "major_theme_decisions": [
+      {
+        "theme": "广播 / Broadcasting",
+        "rank_row": "+1.79% / XHLD +25.93%",
+        "trigger": "行业榜首",
+        "candidate": null,
+        "business_evidence": "未发现可靠A/H直接业务映射",
+        "price_feedback": "A/H候选不适用",
+        "confirmation": "出现可核验公司级业务催化与正向价格反馈",
+        "invalidation": "仅窄样本或情绪关联",
+        "decision": "no_candidate",
+        "reason": "不强行造股"
+      },
+      {
+        "theme": "抵押贷款REIT / Mortgage REIT",
+        "rank_row": "+0.45% / RWT +7.22%",
+        "trigger": "行业榜第二",
+        "candidate": null,
+        "business_evidence": "未发现可靠A/H直接业务映射",
+        "price_feedback": "A/H候选不适用",
+        "confirmation": "出现直接资产敞口及公告后确认",
+        "invalidation": "缺乏直接业务联系",
+        "decision": "no_candidate",
+        "reason": "无可靠本地映射"
+      },
+      {
+        "theme": "太空 / Space",
+        "rank_row": "+0.13% / PL +4.57%",
+        "trigger": "概念榜首",
+        "candidate": null,
+        "business_evidence": "板块涨幅有限且广度7涨24跌",
+        "price_feedback": "PL延迟报价+4.74%",
+        "confirmation": "A/H直接标的出现公告与量价共振",
+        "invalidation": "继续由单股驱动且板块广度偏弱",
+        "decision": "no_candidate",
+        "reason": "保留板块观察，不强行个股"
+      },
+      {
+        "theme": "无人机 / Drones",
+        "rank_row": "+0.12% / EH +14.17%",
+        "trigger": "概念榜第二",
+        "candidate": null,
+        "business_evidence": "板块涨幅有限且广度6涨13跌1平",
+        "price_feedback": "EH延迟报价+14.38%",
+        "confirmation": "A/H直接标的出现可核验催化与量价共振",
+        "invalidation": "代表股强而板块不扩散",
+        "decision": "no_candidate",
+        "reason": "保留板块观察"
+      },
+      {
+        "theme": "算电协同",
+        "rank_row": null,
+        "trigger": "特锐德算力中心电力模块合同",
+        "candidate": "特锐德 300001.SZ",
+        "business_evidence": "巨潮公告，5.5亿至5.8亿元，覆盖变配电、UPS与智能监控",
+        "price_feedback": "12月10日28.30元、+0.68%，发生在公告前",
+        "confirmation": "公告后放量强于宽基并守住前收",
+        "invalidation": "订单、回款或履约恶化，或公告后跌破前收",
+        "decision": "conditional_watch",
+        "reason": "公司级合同真实但尚无公告后确认"
+      },
+      {
+        "theme": "光通信设备并购",
+        "rank_row": null,
+        "trigger": "宝利国际收购创凯智能控制权",
+        "candidate": "宝利国际 300135.SZ",
+        "business_evidence": "巨潮公告，3.142亿元取得60.4231%股权",
+        "price_feedback": "12月10日3.64元、+6.74%，发生在公告前",
+        "confirmation": "公告后价格强于板块且整合路径清晰",
+        "invalidation": "商誉、业绩承诺、现金占用或整合风险恶化",
+        "decision": "conditional_watch",
+        "reason": "催化明确但财务与整合反证需保留"
+      },
+      {
+        "theme": "半导体材料并购",
+        "rank_row": null,
+        "trigger": "珂玛科技筹划收购沈阳晶润控制权并停牌",
+        "candidate": "珂玛科技 301611.SZ",
+        "business_evidence": "巨潮公告，交易范围与定价尚未确定",
+        "price_feedback": "12月10日78.42元、+10.20%发生在公告前；12月11日停牌",
+        "confirmation": "复牌后量价与交易条款确认",
+        "invalidation": "交易终止、估值或融资条件恶化、复牌负反馈",
+        "decision": "conditional_watch",
+        "reason": "真实事件但条款未定且无公告后反馈"
+      }
     ]
   },
   "pending_increment": [],
@@ -157,7 +243,11 @@
       "completed_at": "2026-12-11T08:46:20+08:00"
     },
     "prepublication_validation": {
-      "started_at": "2026-12-11T08:46:20+08:00"
+      "started_at": "2026-12-11T08:46:20+08:00",
+      "completed_at": "2026-12-11T08:49:45+08:00"
+    },
+    "candidate_commit": {
+      "started_at": "2026-12-11T08:49:45+08:00"
     }
   },
   "checkpoints": {
@@ -205,6 +295,26 @@
         "宝利国际 300135.SZ 条件关注",
         "珂玛科技 301611.SZ 条件关注"
       ]
+    },
+    "prepublication_validation": {
+      "status": "passed",
+      "completed_at": "2026-12-11T08:49:45+08:00",
+      "checks": 53,
+      "main_base_sha": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
+      "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "rankings_blob_sha": "bc91c0587b5b3bc2556181dc854dca97a015eaf2",
+      "authorized_files": [
+        "index.html",
+        "history/data/2026-12-11.json",
+        "history/manifest.json"
+      ],
+      "news_items": 9,
+      "overnight_items": 3,
+      "stock_cards": 3,
+      "industry_rows": 4,
+      "concept_rows": 2,
+      "marker_only": true,
+      "bilingual_dom_isomorphic": true
     }
   }
 }
