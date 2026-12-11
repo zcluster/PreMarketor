@@ -4,10 +4,10 @@
   "date": "2026-12-11",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "research",
+  "stage": "generation",
   "started_at": "2026-12-11T01:34:41.090Z",
-  "heartbeat_at": "2026-12-11T01:34:41.090Z",
-  "lease_until": "2026-12-11T01:44:41.090Z",
+  "heartbeat_at": "2026-12-11T01:37:47.100Z",
+  "lease_until": "2026-12-11T01:47:47.100Z",
   "source_cutoff": "2026-12-11T08:40:41+08:00",
   "main_base_sha": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -220,7 +220,56 @@
         "decision": "conditional_watch",
         "reason": "真实事件但条款未定且无公告后反馈"
       }
-    ]
+    ],
+    "opening_feedback": {
+      "captured_at": "2026-12-11T09:36:54+08:00",
+      "source": "Sina Finance live quote pages",
+      "broad_market": {
+        "shanghai": {
+          "level": 3605.13,
+          "pct": -1.3
+        },
+        "shenzhen": {
+          "level": 10555.81,
+          "pct": -2.22
+        },
+        "hang_seng": {
+          "level": 21932.53,
+          "pct": -2.19
+        }
+      },
+      "candidates": [
+        {
+          "symbol": "300001.SZ",
+          "name": "特锐德",
+          "price": 28.26,
+          "pct": -0.14,
+          "open": 27.89,
+          "prev_close": 28.3,
+          "decision": "neutral_watch",
+          "reason": "先低开后回补但尚未形成明确强于前收的正反馈"
+        },
+        {
+          "symbol": "300135.SZ",
+          "name": "宝利国际",
+          "price": 3.35,
+          "pct": -7.97,
+          "open": 3.64,
+          "prev_close": 3.64,
+          "decision": "exclude_bullish",
+          "reason": "公告后显著负面价格反馈，必须从多头候选排除并转风险观察"
+        },
+        {
+          "symbol": "301611.SZ",
+          "name": "珂玛科技",
+          "price": null,
+          "pct": null,
+          "prev_close": 78.42,
+          "decision": "suspended_watch",
+          "reason": "12月11日继续停牌，交易条款与复牌反馈仍待确认"
+        }
+      ]
+    }
   },
   "pending_increment": [],
   "published_commit": "04a301bf064b6c28f3e9aaea9cc8c43dc3d69a0f",
@@ -399,9 +448,21 @@
       "completed_at": "2026-12-11T01:34:41.090Z"
     },
     "review_lease": {
-      "status": "acquiring",
+      "status": "passed",
       "started_at": "2026-12-11T01:34:41.090Z",
-      "expected_state_head": "cd7d90ae977ac2a0a627f0873861d710ed28e9ea"
+      "expected_state_head": "cd7d90ae977ac2a0a627f0873861d710ed28e9ea",
+      "completed_at": "2026-12-11T01:37:47.100Z"
+    },
+    "review_research": {
+      "status": "passed",
+      "completed_at": "2026-12-11T01:37:47.100Z",
+      "source_cutoff": "2026-12-11T08:40:41+08:00",
+      "post_cutoff_search": "no new high-confidence company event",
+      "opening_feedback": "material"
+    },
+    "review_generation": {
+      "status": "running",
+      "started_at": "2026-12-11T01:37:47.100Z"
     }
   },
   "previous_published_run": {
@@ -415,6 +476,8 @@
     "status": "running",
     "source_cutoff": "2026-12-11T08:40:41+08:00",
     "review_started_at": "2026-12-11T01:34:41.090Z",
-    "material_change": null
+    "material_change": true,
+    "decision_at": "2026-12-11T01:37:47.100Z",
+    "reason": "09:36 opening feedback materially changes risk framing: 宝利国际约-7.97%，不得继续包装为多头条件关注；A/H宽基亦显著低开。"
   }
 }
