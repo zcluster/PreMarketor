@@ -4,10 +4,10 @@
   "date": "2026-12-11",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "candidate_commit",
+  "stage": "deployment_verification",
   "started_at": "2026-12-11T08:34:32+08:00",
-  "heartbeat_at": "2026-12-11T08:49:45+08:00",
-  "lease_until": "2026-12-11T08:59:45+08:00",
+  "heartbeat_at": "2026-12-11T08:51:10+08:00",
+  "lease_until": "2026-12-11T09:01:10+08:00",
   "source_cutoff": "2026-12-11T08:40:41+08:00",
   "main_base_sha": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -223,7 +223,7 @@
     ]
   },
   "pending_increment": [],
-  "published_commit": null,
+  "published_commit": "04a301bf064b6c28f3e9aaea9cc8c43dc3d69a0f",
   "error": null,
   "stage_timings": {
     "rule_read": {
@@ -247,7 +247,11 @@
       "completed_at": "2026-12-11T08:49:45+08:00"
     },
     "candidate_commit": {
-      "started_at": "2026-12-11T08:49:45+08:00"
+      "started_at": "2026-12-11T08:49:45+08:00",
+      "completed_at": "2026-12-11T08:51:10+08:00"
+    },
+    "deployment_verification": {
+      "started_at": "2026-12-11T08:51:10+08:00"
     }
   },
   "checkpoints": {
@@ -315,6 +319,18 @@
       "concept_rows": 2,
       "marker_only": true,
       "bilingual_dom_isomorphic": true
+    },
+    "candidate_commit": {
+      "status": "passed",
+      "completed_at": "2026-12-11T08:51:10+08:00",
+      "commit": "04a301bf064b6c28f3e9aaea9cc8c43dc3d69a0f",
+      "parent": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
+      "force": false,
+      "files": [
+        "index.html",
+        "history/data/2026-12-11.json",
+        "history/manifest.json"
+      ]
     }
   }
 }
