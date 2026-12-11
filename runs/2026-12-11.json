@@ -4,10 +4,10 @@
   "date": "2026-12-11",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "lease_acquired",
+  "stage": "rankings_refresh",
   "started_at": "2026-12-11T08:34:32+08:00",
-  "heartbeat_at": "2026-12-11T08:34:32+08:00",
-  "lease_until": "2026-12-11T08:44:32+08:00",
+  "heartbeat_at": "2026-12-11T08:36:15+08:00",
+  "lease_until": "2026-12-11T08:46:15+08:00",
   "source_cutoff": null,
   "main_base_sha": "2c76a84099997a37122d307827e97503842037fa",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -19,6 +19,9 @@
     "rule_read": {
       "started_at": "2026-12-11T08:32:27+08:00",
       "completed_at": "2026-12-11T08:34:32+08:00"
+    },
+    "rankings_refresh": {
+      "started_at": "2026-12-11T08:36:15+08:00"
     }
   },
   "checkpoints": {
@@ -28,7 +31,23 @@
       "completed_at": "2026-12-11T08:34:32+08:00"
     },
     "lease": {
-      "status": "acquiring"
+      "status": "passed",
+      "completed_at": "2026-12-11T08:34:32+08:00"
+    },
+    "main_read": {
+      "status": "passed",
+      "head": "2c76a84099997a37122d307827e97503842037fa",
+      "completed_at": "2026-12-11T08:35:45+08:00"
+    },
+    "snapshots": {
+      "status": "checked",
+      "rankings_blob": "8909d1966380d8355678e11fa92df5c3aaa3d815",
+      "rankings_ready": false,
+      "rankings_expected": "2026-12-10",
+      "rankings_gate_expected": "2026-12-09",
+      "akshare_blob": "2c306938c77ed5ef7e3b47d0b0d94520927f2c76",
+      "akshare_fetched_at": "2026-12-10T22:29:21+08:00",
+      "completed_at": "2026-12-11T08:36:15+08:00"
     }
   }
 }
