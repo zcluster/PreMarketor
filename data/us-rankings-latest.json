@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-10T17:43:06+08:00",
-  "status": "ok",
+  "attemptedAt": "2026-12-11T08:37:28+08:00",
+  "status": "partial",
   "groups": {
     "industry": {
-      "status": "ok",
+      "status": "partial",
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-10T17:43:06+08:00",
+      "fetchedAt": "2026-12-11T08:37:28+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -17,157 +17,74 @@
       },
       "top": [
         {
-          "name": "动力煤",
-          "nameEn": "Thermal Coal",
-          "code": "BK2487",
-          "changePct": "+4.64%",
-          "leaderName": "Core Natural Resources",
-          "leaderTicker": "CNR",
-          "leaderChangePct": "+10.01%",
-          "breadth": {
-            "advancers": 3,
-            "decliners": 2,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "焦炭",
-          "nameEn": "Coking Coal",
-          "code": "BK2505",
-          "changePct": "+4.17%",
-          "leaderName": "Ramaco Resources-B",
-          "leaderTicker": "METCB",
-          "leaderChangePct": "+11.27%",
-          "breadth": {
-            "advancers": 4,
-            "decliners": 1,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "其他贵金属和采矿",
-          "nameEn": "Other Precious Metals & Mining",
-          "code": "BK2507",
-          "changePct": "+4.00%",
-          "leaderName": "Greenland Mines",
-          "leaderTicker": "GRML",
-          "leaderChangePct": "+6.56%",
-          "breadth": {
-            "advancers": 15,
-            "decliners": 0,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "半导体",
-          "nameEn": "Semiconductors",
-          "code": "BK2015",
-          "changePct": "+3.18%",
-          "leaderName": "Mobix Labs",
-          "leaderTicker": "MOBX",
-          "leaderChangePct": "+87.09%",
-          "breadth": {
-            "advancers": 66,
-            "decliners": 2,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "油气钻探",
-          "nameEn": "Oil & Gas Drilling",
-          "code": "BK2274",
-          "changePct": "+3.16%",
-          "leaderName": "Noble",
-          "leaderTicker": "NE",
-          "leaderChangePct": "+6.38%",
-          "breadth": {
-            "advancers": 7,
-            "decliners": 2,
-            "unchanged": 1
-          }
-        }
-      ],
-      "bottom": [
-        {
-          "name": "人力资源与就业服务",
-          "nameEn": "Staffing & Employment Services",
-          "code": "BK2496",
-          "changePct": "-1.85%",
-          "leaderName": "Star Equity",
-          "leaderTicker": "STRR",
-          "leaderChangePct": "+3.41%",
-          "breadth": {
-            "advancers": 4,
-            "decliners": 12,
-            "unchanged": 4
-          }
-        },
-        {
-          "name": "软件基础设施",
-          "nameEn": "Software - Infrastructure",
-          "code": "BK2508",
-          "changePct": "-2.82%",
-          "leaderName": "数海信息",
-          "leaderTicker": "DTSS",
-          "leaderChangePct": "+105.37%",
-          "breadth": {
-            "advancers": 81,
-            "decliners": 97,
-            "unchanged": 2
-          }
-        },
-        {
           "name": "广播",
           "nameEn": "Broadcasting",
           "code": "BK2497",
-          "changePct": "-3.03%",
+          "changePct": "+1.79%",
           "leaderName": "TEN Holdings",
           "leaderTicker": "XHLD",
-          "leaderChangePct": "+19.11%",
+          "leaderChangePct": "+25.93%",
           "breadth": {
-            "advancers": 3,
-            "decliners": 13,
+            "advancers": 8,
+            "decliners": 8,
             "unchanged": 0
           }
         },
         {
-          "name": "汽车制造",
-          "nameEn": "Auto Manufacturers",
-          "code": "BK2468",
-          "changePct": "-3.41%",
-          "leaderName": "Faraday Future Intelligent Electric Inc.",
-          "leaderTicker": "FFAI",
-          "leaderChangePct": "+58.69%",
+          "name": "抵押贷款REITs",
+          "nameEn": "REIT - Mortgage",
+          "code": "BK2469",
+          "changePct": "+0.45%",
+          "leaderName": "Redwood Trust",
+          "leaderTicker": "RWT",
+          "leaderChangePct": "+7.22%",
           "breadth": {
-            "advancers": 10,
-            "decliners": 15,
+            "advancers": 20,
+            "decliners": 25,
             "unchanged": 3
           }
         },
         {
-          "name": "基础设施运营",
-          "nameEn": "Infrastructure Operations",
-          "code": "BK2477",
-          "changePct": "-11.30%",
-          "leaderName": "Mobile Infrastructure",
-          "leaderTicker": "BEEP",
-          "leaderChangePct": "-11.30%",
+          "name": "医疗分销",
+          "nameEn": "Medical Distribution",
+          "code": "BK2220",
+          "changePct": "+0.27%",
+          "leaderName": "1药网",
+          "leaderTicker": "YI",
+          "leaderChangePct": "+6.77%",
           "breadth": {
-            "advancers": 0,
-            "decliners": 1,
-            "unchanged": 0
+            "advancers": 4,
+            "decliners": 6,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "农产品",
+          "nameEn": "Farm Products",
+          "code": "BK2007",
+          "changePct": "+0.13%",
+          "leaderName": "邦吉",
+          "leaderTicker": "BG",
+          "leaderChangePct": "+2.37%",
+          "breadth": {
+            "advancers": 7,
+            "decliners": 20,
+            "unchanged": 1
           }
         }
       ],
-      "missing": [],
-      "error": null
+      "bottom": [],
+      "missing": [
+        "bottom5"
+      ],
+      "error": "TimeoutError: Timeout 20000ms exceeded while waiting for event \"response\""
     },
     "concept": {
-      "status": "ok",
+      "status": "partial",
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-10T17:43:06+08:00",
+      "fetchedAt": "2026-12-11T08:37:28+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -176,87 +93,47 @@
       },
       "top": [
         {
-          "name": "加密储备概念",
-          "nameEn": "Crypto Treasury",
-          "code": "BK23920",
-          "changePct": "+8.87%",
-          "leaderName": "MARA Holdings",
-          "leaderTicker": "MARA",
-          "leaderChangePct": "+16.58%",
+          "name": "太空概念",
+          "nameEn": "Space",
+          "code": "BK2556",
+          "changePct": "+0.13%",
+          "leaderName": "Planet Labs",
+          "leaderTicker": "PL",
+          "leaderChangePct": "+4.57%",
           "breadth": {
-            "advancers": 21,
-            "decliners": 9,
-            "unchanged": 2
-          }
-        },
-        {
-          "name": "加密矿企",
-          "nameEn": "Crypto Mining",
-          "code": "BK23921",
-          "changePct": "+8.58%",
-          "leaderName": "Bitdeer Technologies Group",
-          "leaderTicker": "BTDR",
-          "leaderChangePct": "+22.04%",
-          "breadth": {
-            "advancers": 14,
-            "decliners": 0,
+            "advancers": 7,
+            "decliners": 24,
             "unchanged": 0
           }
         },
         {
-          "name": "以太坊储备概念",
-          "nameEn": "ETH-Holding Companies",
-          "code": "BK23775",
-          "changePct": "+8.45%",
-          "leaderName": "BTCS Inc",
-          "leaderTicker": "BTCS",
-          "leaderChangePct": "+15.45%",
+          "name": "无人机概念股",
+          "nameEn": "Drone concept stocks",
+          "code": "BK23548",
+          "changePct": "+0.12%",
+          "leaderName": "亿航智能",
+          "leaderTicker": "EH",
+          "leaderChangePct": "+14.17%",
           "breadth": {
-            "advancers": 7,
-            "decliners": 3,
+            "advancers": 6,
+            "decliners": 13,
             "unchanged": 1
-          }
-        },
-        {
-          "name": "存储概念",
-          "nameEn": "Data storage stock",
-          "code": "BK23925",
-          "changePct": "+7.15%",
-          "leaderName": "美光科技",
-          "leaderTicker": "MU",
-          "leaderChangePct": "+11.11%",
-          "breadth": {
-            "advancers": 7,
-            "decliners": 0,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "加密货币概念股",
-          "nameEn": "Crypto",
-          "code": "BK20010",
-          "changePct": "+6.52%",
-          "leaderName": "Faraday Future Intelligent Electric Inc.",
-          "leaderTicker": "FFAI",
-          "leaderChangePct": "+58.69%",
-          "breadth": {
-            "advancers": 47,
-            "decliners": 18,
-            "unchanged": 7
           }
         }
       ],
       "bottom": [],
-      "missing": [],
+      "missing": [
+        "top5_incomplete"
+      ],
       "error": null
     }
   },
   "publicationGate": {
     "ready": true,
-    "expected_session_date": "2026-12-09",
-    "checked_at": "2026-12-10T17:43:26+08:00",
-    "request_id": null,
-    "groups_sha256": "a38db1dc3215fda586a934ec0a9032e0378b6b609bae5d3bb417ffa7f3c91e35",
+    "expected_session_date": "2026-12-10",
+    "checked_at": "2026-12-11T08:38:06+08:00",
+    "request_id": "ah-20261211-20261211083432",
+    "groups_sha256": "15fabc83dac4ce2d3185d5b46fc720f7fa095da949a1e18449e222af217aedc3",
     "errors": []
   }
 }
