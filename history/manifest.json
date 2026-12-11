@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-11T09:41:00+08:00",
+  "generatedAt": "2026-12-11T20:34:00+08:00",
   "records": [
     {
       "date": "2026-12-11",
-      "title": "A/H开盘承压、宝利国际跌近8%触发风险排除；特锐德守住前收附近，珂玛科技继续停牌",
-      "summary": "09:36实时反馈显示沪指、深成指和恒指分别约跌1.30%、2.22%和2.19%；宝利国际公告后显著负反馈，已从正向条件关注转为风险观察。",
-      "updated": "2026-12-11 09:41 CST",
+      "title": "美股盘前：AI抛售后期指反弹，纳指期货涨0.49%；MU、NET与AVGO领涨修复",
+      "summary": "经历周四三大指数约3%的AI驱动抛售后，美股期指在06:49 ET转为小幅上涨，纳指100、标普500和道指期货分别涨0.49%、0.27%和0.17%。MU、NET与AVGO领涨修复，但核心CPI高于预期、美联储暗示2027年继续加息，AI基础设施融资与回报担忧尚未消退；基准情景是技术性反弹伴随高波动，而非已确认的趋势反转。",
+      "updated": "2026-12-11 20:34 CST",
       "types": [
-        "AH"
+        "AH",
+        "US"
       ],
       "file": "history/data/2026-12-11.json",
-      "title_en": "A/H markets open under pressure and Baoli's near-8% drop triggers a bullish exclusion; TGOOD holds near its prior close while Kematek remains suspended",
-      "summary_en": "Live feedback at 09:36 CST shows the Shanghai Composite, Shenzhen Component and HSI down about 1.30%, 2.22% and 2.19%; Baoli's sharp post-filing decline moves it from a positive conditional watch to risk monitoring."
+      "title_en": "US premarket: Futures rebound after the AI selloff; Nasdaq futures rise 0.49% as MU, NET and AVGO lead",
+      "summary_en": "After Thursday's roughly 3% AI-driven selloff across the major indexes, US futures turned modestly higher at 6:49 a.m. ET, with Nasdaq-100, S&P 500 and Dow futures up 0.49%, 0.27% and 0.17%. MU, NET and AVGO led the repair, but hotter-than-expected core CPI, the Fed's signal of further 2027 hikes and unresolved AI-infrastructure financing and return concerns mean the base case is a volatile technical rebound rather than a confirmed trend reversal."
     },
     {
       "date": "2026-12-10",
@@ -899,5 +900,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-11 09:41 CST"
+  "updated": "2026-12-11 20:34 CST"
 }
