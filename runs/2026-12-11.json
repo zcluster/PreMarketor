@@ -6,8 +6,8 @@
   "status": "running",
   "stage": "candidate_commit",
   "started_at": "2026-12-11T01:34:41.090Z",
-  "heartbeat_at": "2026-12-11T01:46:54.061Z",
-  "lease_until": "2026-12-11T01:56:54.061Z",
+  "heartbeat_at": "2026-12-11T01:48:40.609Z",
+  "lease_until": "2026-12-11T01:58:40.609Z",
   "source_cutoff": "2026-12-11T08:40:41+08:00",
   "main_base_sha": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -486,11 +486,23 @@
     },
     "review_prepublication_validation": {
       "status": "passed",
-      "completed_at": "2026-12-11T01:46:54.061Z",
-      "checks": 69,
+      "completed_at": "2026-12-11T01:48:40.609Z",
+      "structural_checks": 69,
+      "core_checks": 42,
       "errors": [],
       "main_base_sha": "04a301bf064b6c28f3e9aaea9cc8c43dc3d69a0f",
       "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "rankings_gate_ready": true,
+      "rankings_rows": {
+        "industry": 4,
+        "concept": 2
+      },
+      "akshare": {
+        "status": "ok",
+        "market_date": "2026-12-10",
+        "phase": "latest_close",
+        "calendar_verified": true
+      },
       "authorized_files": [
         "index.html",
         "history/data/2026-12-11.json",
@@ -504,8 +516,9 @@
       "us_fragments_unchanged": true
     },
     "review_candidate_commit": {
-      "status": "running",
+      "status": "ready",
       "started_at": "2026-12-11T01:46:54.061Z",
+      "validated_at": "2026-12-11T01:48:40.609Z",
       "expected_main_head": "04a301bf064b6c28f3e9aaea9cc8c43dc3d69a0f",
       "force": false
     }
