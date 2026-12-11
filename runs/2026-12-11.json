@@ -4,10 +4,10 @@
   "date": "2026-12-11",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "prepublication_validation",
+  "stage": "candidate_commit",
   "started_at": "2026-12-11T01:34:41.090Z",
-  "heartbeat_at": "2026-12-11T01:45:28.288Z",
-  "lease_until": "2026-12-11T01:55:28.288Z",
+  "heartbeat_at": "2026-12-11T01:46:54.061Z",
+  "lease_until": "2026-12-11T01:56:54.061Z",
   "source_cutoff": "2026-12-11T08:40:41+08:00",
   "main_base_sha": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -485,13 +485,29 @@
       "dom_isomorphic": true
     },
     "review_prepublication_validation": {
-      "status": "running",
-      "started_at": "2026-12-11T01:45:28.288Z",
-      "expected_files": [
+      "status": "passed",
+      "completed_at": "2026-12-11T01:46:54.061Z",
+      "checks": 69,
+      "errors": [],
+      "main_base_sha": "04a301bf064b6c28f3e9aaea9cc8c43dc3d69a0f",
+      "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "authorized_files": [
         "index.html",
         "history/data/2026-12-11.json",
         "history/manifest.json"
-      ]
+      ],
+      "news_items": 9,
+      "overnight_items": 3,
+      "stock_cards": 3,
+      "marker_only": true,
+      "bilingual_dom_isomorphic": true,
+      "us_fragments_unchanged": true
+    },
+    "review_candidate_commit": {
+      "status": "running",
+      "started_at": "2026-12-11T01:46:54.061Z",
+      "expected_main_head": "04a301bf064b6c28f3e9aaea9cc8c43dc3d69a0f",
+      "force": false
     }
   },
   "previous_published_run": {
