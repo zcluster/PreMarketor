@@ -3,11 +3,11 @@
   "run_id": "ah-20261211-20261211083432",
   "date": "2026-12-11",
   "owner": "发布 MarketAhead A/H 早报",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-11T08:34:32+08:00",
-  "heartbeat_at": "2026-12-11T08:51:10+08:00",
-  "lease_until": "2026-12-11T09:01:10+08:00",
+  "heartbeat_at": "2026-12-11T08:53:20+08:00",
+  "lease_until": "2026-12-11T08:53:20+08:00",
   "source_cutoff": "2026-12-11T08:40:41+08:00",
   "main_base_sha": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -251,7 +251,13 @@
       "completed_at": "2026-12-11T08:51:10+08:00"
     },
     "deployment_verification": {
-      "started_at": "2026-12-11T08:51:10+08:00"
+      "started_at": "2026-12-11T08:51:10+08:00",
+      "completed_at": "2026-12-11T08:53:20+08:00"
+    },
+    "total": {
+      "started_at": "2026-12-11T08:34:32+08:00",
+      "completed_at": "2026-12-11T08:53:20+08:00",
+      "duration_seconds": 1128
     }
   },
   "checkpoints": {
@@ -331,6 +337,61 @@
         "history/data/2026-12-11.json",
         "history/manifest.json"
       ]
+    },
+    "remote_reread": {
+      "status": "passed",
+      "completed_at": "2026-12-11T08:51:25+08:00",
+      "commit": "04a301bf064b6c28f3e9aaea9cc8c43dc3d69a0f",
+      "index_exact": true,
+      "archive_exact": true,
+      "manifest_exact": true
+    },
+    "deployment_verification": {
+      "status": "passed",
+      "completed_at": "2026-12-11T08:53:20+08:00",
+      "production": {
+        "homepage": {
+          "url": "https://premarketor.com/",
+          "http_ok": true,
+          "ah_time": "2026-12-11 08:46 CST",
+          "asset_rows": 6,
+          "keywords": 12,
+          "major_news": 9,
+          "overnight_items": 3,
+          "stock_cards": 3,
+          "ranking_rows": 6,
+          "language": "en"
+        },
+        "archive_page": {
+          "url": "https://premarketor.com/history/?date=2026-12-11",
+          "http_ok": true,
+          "title_match": true,
+          "empty_state": false,
+          "stock_cards": 3,
+          "language": "zh"
+        },
+        "archive_json": {
+          "url": "https://premarketor.com/history/data/2026-12-11.json",
+          "http_ok": true,
+          "bilingual": true,
+          "stock_cards": 3
+        },
+        "manifest": {
+          "url": "https://premarketor.com/history/manifest.json",
+          "http_ok": true,
+          "date_present": true,
+          "title_match": true
+        }
+      }
+    },
+    "terminal_validation": {
+      "status": "passed",
+      "completed_at": "2026-12-11T08:53:25+08:00",
+      "validator_blob_sha": "1b2622292fcaa1a9ed6c775d1a9890b8d93c5b42",
+      "result": {
+        "ok": true,
+        "errors": []
+      }
     }
   }
 }
