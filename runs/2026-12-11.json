@@ -4,11 +4,11 @@
   "date": "2026-12-11",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "research",
+  "stage": "generation",
   "started_at": "2026-12-11T08:34:32+08:00",
-  "heartbeat_at": "2026-12-11T08:39:21+08:00",
-  "lease_until": "2026-12-11T08:49:21+08:00",
-  "source_cutoff": null,
+  "heartbeat_at": "2026-12-11T08:40:41+08:00",
+  "lease_until": "2026-12-11T08:50:41+08:00",
+  "source_cutoff": "2026-12-11T08:40:41+08:00",
   "main_base_sha": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -42,7 +42,99 @@
       "A_marketDate": "2026-12-10",
       "A_marketPhase": "latest_close",
       "HK_marketPhase": "latest_close"
-    }
+    },
+    "research": {
+      "status": "passed",
+      "source_cutoff": "2026-12-11T08:40:41+08:00",
+      "discovery_sources": [
+        "金十数据A股盘前市场要闻",
+        "财联社早报/电报",
+        "证券时报",
+        "东方财富盘前"
+      ],
+      "primary_sources": [
+        "https://www.cac.gov.cn/2026-12/10/c_1798662496382709.htm",
+        "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_f24f8f067ea946f5976f0ee0508d3b4a.html",
+        "https://static.cninfo.com.cn/finalpage/2026-12-10/1225719593.PDF",
+        "https://static.cninfo.com.cn/finalpage/2026-12-10/1225719254.PDF",
+        "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719328.PDF",
+        "https://www.hkex.com.hk/-/media/HKEX_Common/Market/Indices/Tech-100/Circular/202612-Review/202612_TC_HKEXT100_REVIEW_RESULT.pdf",
+        "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
+        "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
+      ],
+      "runtime_quotes": {
+        "captured_at": "2026-12-11T08:23:09+08:00",
+        "QQQ": -3.24772,
+        "SPY": -2.9555,
+        "DIA": -3.13633,
+        "KWEB": -0.64161,
+        "XHLD": 28.32814,
+        "RWT": 7.22433,
+        "YI": 8.27068,
+        "BG": 2.38311,
+        "PL": 4.73773,
+        "EH": 14.375
+      }
+    },
+    "coverage_reconciliation": [
+      {
+        "event": "中央经济工作会议",
+        "discovery": "财联社/东方财富",
+        "primary": "新华社/网信办",
+        "impact": "内需、AI+、稳市机制",
+        "importance": "high",
+        "included": true
+      },
+      {
+        "event": "工业互联网平台培育培优",
+        "discovery": "证券时报/财联社",
+        "primary": "工信部",
+        "impact": "工业互联网、AI智能体",
+        "importance": "high",
+        "included": true
+      },
+      {
+        "event": "特锐德算力中心合同",
+        "discovery": "财联社",
+        "primary": "巨潮公告",
+        "impact": "算电协同、电网设备",
+        "importance": "high",
+        "included": true
+      },
+      {
+        "event": "宝利国际收购创凯智能",
+        "discovery": "财联社",
+        "primary": "巨潮公告",
+        "impact": "光通信设备",
+        "importance": "high",
+        "included": true
+      },
+      {
+        "event": "珂玛科技筹划半导体材料并购停牌",
+        "discovery": "财联社/东方财富",
+        "primary": "巨潮公告",
+        "impact": "半导体材料",
+        "importance": "high",
+        "included": true
+      },
+      {
+        "event": "港交所科技100调整",
+        "discovery": "财联社",
+        "primary": "港交所指数通告",
+        "impact": "港股科技资金面",
+        "importance": "medium",
+        "included": true
+      },
+      {
+        "event": "指数样本定期调整",
+        "discovery": "财联社/东方财富",
+        "primary": "中证/上交所日程",
+        "impact": "被动资金",
+        "importance": "medium",
+        "included": false,
+        "reason": "不改变核心板块与个股判断，仅留日程观察"
+      }
+    ]
   },
   "pending_increment": [],
   "published_commit": null,
@@ -57,7 +149,11 @@
       "completed_at": "2026-12-11T08:38:26+08:00"
     },
     "research": {
-      "started_at": "2026-12-11T08:38:26+08:00"
+      "started_at": "2026-12-11T08:38:26+08:00",
+      "completed_at": "2026-12-11T08:40:41+08:00"
+    },
+    "generation": {
+      "started_at": "2026-12-11T08:40:41+08:00"
     }
   },
   "checkpoints": {
@@ -91,6 +187,10 @@
       "snapshot_blob": "bc91c0587b5b3bc2556181dc854dca97a015eaf2",
       "main_head": "406d387b136d9f383e0821c2dbc293f3a6a3c02d",
       "completed_at": "2026-12-11T08:38:26+08:00"
+    },
+    "research": {
+      "status": "passed",
+      "completed_at": "2026-12-11T08:40:41+08:00"
     }
   }
 }
