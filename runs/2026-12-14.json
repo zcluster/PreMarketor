@@ -4,10 +4,10 @@
   "date": "2026-12-14",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "candidate_commit",
+  "stage": "main_update",
   "started_at": "2026-12-14T09:35:00+08:00",
-  "heartbeat_at": "2026-12-14T09:48:00+08:00",
-  "lease_until": "2026-12-14T09:58:00+08:00",
+  "heartbeat_at": "2026-12-14T09:51:00+08:00",
+  "lease_until": "2026-12-14T10:01:00+08:00",
   "source_cutoff": "2026-12-14T08:38:53+08:00",
   "main_base_sha": "8b836eaa40cf43b35a6e3e1ed7302382f34eff60",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -335,6 +335,16 @@
         "history_AH": 1,
         "manifest_records": 83
       }
+    },
+    "review_candidate_commit": {
+      "status": "created",
+      "completed_at": "2026-12-14T09:51:00+08:00",
+      "commit": "0583aadb90ca2359243ed35a5920bfba5792e7cc",
+      "blobs": {
+        "index": "4087aa51c148d75b406a0af28532c188112398ae",
+        "day": "284c0046bc0c2e5505bcd2b4663e94f18ac914f3",
+        "manifest": "7329ad79034d33c9abee295b3f9540d59831efeb"
+      }
     }
   },
   "metrics": {
@@ -348,5 +358,6 @@
     "method": "exact validate_ah_run_state.py contract reproduced in Work Cloud",
     "ok": true,
     "errors": []
-  }
+  },
+  "candidate_commit": "0583aadb90ca2359243ed35a5920bfba5792e7cc"
 }
