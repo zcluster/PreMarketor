@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-14T08:43:00+08:00",
+  "generatedAt": "2026-12-14T20:34:00+08:00",
   "records": [
     {
       "date": "2026-12-14",
-      "title": "美股期指与A/H开盘同步转强，博迈科催化获价格确认；富创精密相对走弱、配售风险仍需防守",
-      "summary": "财政、发改与货币政策继续托底；12月11日美股半导体、光通信、存储和航空走强，油气链显著回落。由于12月14日运行时夜盘报价不可得、A/H行情快照仅覆盖最近交易日，博迈科与富创精密仅列条件关注，晶华微和佑驾创新明确回避。",
-      "updated": "2026-12-14 08:43 CST",
+      "title": "美股盘前：期指分化、AI融资忧虑未消；ORCL财报前走强，TSLA、GOOGL与IREN获正反馈",
+      "summary": "05:30 ET道指与标普期指分别涨0.29%和0.19%，纳指100期指跌0.08%，10年期美债收益率约4.889%。AI融资疑虑继续压制芯片与高杠杆新云，但ORCL盘前约涨2.8%，TSLA、GOOGL与IREN亦获得正价格反馈；Oracle盘后财报与本周PPI、零售销售将决定科技修复能否扩散。",
+      "updated": "2026-12-14 20:34 CST",
       "types": [
-        "AH"
+        "AH",
+        "US"
       ],
       "file": "history/data/2026-12-14.json",
-      "title_en": "Policy support meets a US tech and airline rebound, but A/H still needs opening confirmation; contracts diverge as delisting and placement risks stand out",
-      "summary_en": "Fiscal, development and monetary policy remain supportive, while US semiconductors, optical communications, storage and airlines strengthened on Dec 11 and oil groups fell sharply. With Dec 14 runtime overnight quotes unavailable and A/H data limited to the latest trading session, BOMESC and Fortune Precision remain Conditional Watch, while SDIC Micro and MINIEYE are Avoid."
+      "title_en": "US premarket: Futures diverge as AI-financing concerns persist; ORCL strengthens before earnings while TSLA, GOOGL and IREN gain positive feedback",
+      "summary_en": "At 05:30 ET, Dow and S&P 500 futures gained 0.29% and 0.19% while Nasdaq-100 futures slipped 0.08%, with the 10-year Treasury yield near 4.889%. AI-financing concerns still restrain chips and leveraged neoclouds, but ORCL rose about 2.8% premarket and TSLA, GOOGL and IREN also showed positive feedback. Oracle's after-hours report plus this week's PPI and retail sales will determine whether the technology repair broadens."
     },
     {
       "date": "2026-12-11",
