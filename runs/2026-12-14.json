@@ -4,14 +4,47 @@
   "date": "2026-12-14",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "rule_read",
+  "stage": "research",
   "started_at": "2026-12-14T08:34:30+08:00",
-  "heartbeat_at": "2026-12-14T08:34:30+08:00",
-  "lease_until": "2026-12-14T08:44:30+08:00",
+  "heartbeat_at": "2026-12-14T08:36:10+08:00",
+  "lease_until": "2026-12-14T08:46:10+08:00",
   "source_cutoff": null,
   "main_base_sha": "254d727b8b1720579e63e46f1d69f9b7b97ce37f",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "evidence": {},
+  "evidence": {
+    "rankings": {
+      "status": "passed",
+      "snapshot_blob": "5c9fbb0a9e8fe89673767f510ea8a183bf81ce3b",
+      "expected_session_date": "2026-12-11",
+      "fetched_at": "2026-12-12T19:10:56+08:00",
+      "gate": {
+        "ready": true,
+        "expected_session_date": "2026-12-11",
+        "checked_at": "2026-12-12T19:11:20+08:00",
+        "request_id": null,
+        "groups_sha256": "1d549fe3edb7b9691377c3f257627ae3bbc6bd5b75a65826b2d9ba2137e86bf1",
+        "errors": []
+      },
+      "industry": {
+        "status": "ok",
+        "top_rows": 5,
+        "bottom_rows": 5
+      },
+      "concept": {
+        "status": "ok",
+        "top_rows": 5
+      }
+    },
+    "akshare": {
+      "status": "stale_degraded",
+      "blob": "bec0ece2f94eab43ae7010ba91f32b6d459f853c",
+      "fetched_at": "2026-12-11T23:08:13+08:00",
+      "reason": "未取得2026-12-14当天08:20云端刷新；保留12月11日最近交易日收盘基线并显式降级",
+      "A_marketDate": "2026-12-11",
+      "A_marketPhase": "latest_close",
+      "HK_marketPhase": "latest_close"
+    }
+  },
   "pending_increment": [],
   "published_commit": null,
   "error": null,
@@ -19,6 +52,9 @@
     "rule_read": {
       "started_at": "2026-12-14T08:32:54+08:00",
       "completed_at": "2026-12-14T08:34:30+08:00"
+    },
+    "research": {
+      "started_at": "2026-12-14T08:36:10+08:00"
     }
   },
   "checkpoints": {
@@ -36,6 +72,12 @@
       "head": "254d727b8b1720579e63e46f1d69f9b7b97ce37f",
       "tree": "771e13d7ae8d96b7754332d73a2cbda83a8c0243",
       "completed_at": "2026-12-14T08:34:30+08:00"
+    },
+    "snapshots": {
+      "status": "passed_with_akshare_degradation",
+      "completed_at": "2026-12-14T08:36:10+08:00",
+      "rankings_blob": "5c9fbb0a9e8fe89673767f510ea8a183bf81ce3b",
+      "akshare_blob": "bec0ece2f94eab43ae7010ba91f32b6d459f853c"
     }
   }
 }
