@@ -3,11 +3,11 @@
   "run_id": "ah-20261214-20261214083430",
   "date": "2026-12-14",
   "owner": "发布 MarketAhead A/H 早报",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-14T08:34:30+08:00",
-  "heartbeat_at": "2026-12-14T08:45:00+08:00",
-  "lease_until": "2026-12-14T08:55:00+08:00",
+  "heartbeat_at": "2026-12-14T08:47:24+08:00",
+  "lease_until": "2026-12-14T08:47:24+08:00",
   "source_cutoff": "2026-12-14T08:38:53+08:00",
   "main_base_sha": "254d727b8b1720579e63e46f1d69f9b7b97ce37f",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -121,7 +121,13 @@
       "completed_at": "2026-12-14T08:44:57+08:00"
     },
     "deployment_verification": {
-      "started_at": "2026-12-14T08:45:00+08:00"
+      "started_at": "2026-12-14T08:45:00+08:00",
+      "completed_at": "2026-12-14T08:47:24+08:00"
+    },
+    "total": {
+      "started_at": "2026-12-14T08:32:54+08:00",
+      "completed_at": "2026-12-14T08:47:24+08:00",
+      "wall_seconds": 870
     }
   },
   "checkpoints": {
@@ -185,6 +191,64 @@
         "history/data/2026-12-14.json",
         "history/manifest.json"
       ]
+    },
+    "remote_readback": {
+      "status": "passed",
+      "completed_at": "2026-12-14T08:45:20+08:00",
+      "commit": "8b836eaa40cf43b35a6e3e1ed7302382f34eff60",
+      "files": [
+        "index.html",
+        "history/data/2026-12-14.json",
+        "history/manifest.json"
+      ],
+      "blobs": {
+        "index": "1ee791e3b86418b5d27cc13afd656c3557f2c66b",
+        "archive": "1aa0b0c8e15a106d35739168a647a8f24d4681a4",
+        "manifest": "dc42ee85992c21f403cbbb145dacf335bba4ff4e"
+      }
+    },
+    "production": {
+      "status": "passed",
+      "completed_at": "2026-12-14T08:47:24+08:00",
+      "deployment_id": "dpl_5L8QppQgW7BqP1syuNukL3Mvruw6",
+      "deployment_state": "READY",
+      "deployment_commit": "8b836eaa40cf43b35a6e3e1ed7302382f34eff60",
+      "urls": [
+        "https://premarketor.com/",
+        "https://premarketor.com/history/?date=2026-12-14",
+        "https://premarketor.com/history/data/2026-12-14.json",
+        "https://premarketor.com/history/manifest.json"
+      ],
+      "http_statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "assertions": {
+        "homepage_zh_exact": true,
+        "archive_bilingual_exact": true,
+        "manifest_today_ah": true,
+        "history_renderer_present": true,
+        "major_news": 10,
+        "overnight_items": 3,
+        "stock_cards": 4,
+        "ranking_rows_zh": 15,
+        "ranking_rows_en": 15,
+        "us_markers_unchanged": true
+      }
     }
+  },
+  "metrics": {
+    "request_retries": 0,
+    "cache_hits": 7,
+    "external_research_batches": 6
+  },
+  "completed_at": "2026-12-14T08:47:24+08:00",
+  "validation": {
+    "validator_blob_sha": "1b2622292fcaa1a9ed6c775d1a9890b8d93c5b42",
+    "method": "exact logic reproduced in Work Cloud because no executor/computer is attached",
+    "ok": true,
+    "errors": []
   }
 }
