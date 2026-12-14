@@ -4,10 +4,10 @@
   "date": "2026-12-14",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "research",
+  "stage": "validation",
   "started_at": "2026-12-14T08:34:30+08:00",
-  "heartbeat_at": "2026-12-14T08:39:00+08:00",
-  "lease_until": "2026-12-14T08:49:00+08:00",
+  "heartbeat_at": "2026-12-14T08:43:30+08:00",
+  "lease_until": "2026-12-14T08:53:30+08:00",
   "source_cutoff": "2026-12-14T08:38:53+08:00",
   "main_base_sha": "254d727b8b1720579e63e46f1d69f9b7b97ce37f",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -107,6 +107,13 @@
     "research": {
       "started_at": "2026-12-14T08:36:10+08:00",
       "completed_at": "2026-12-14T08:39:00+08:00"
+    },
+    "generation": {
+      "started_at": "2026-12-14T08:39:00+08:00",
+      "completed_at": "2026-12-14T08:43:00+08:00"
+    },
+    "validation": {
+      "started_at": "2026-12-14T08:43:00+08:00"
     }
   },
   "checkpoints": {
@@ -134,6 +141,31 @@
     "research": {
       "status": "passed_with_current_session_quote_degradation",
       "completed_at": "2026-12-14T08:39:00+08:00"
+    },
+    "generation": {
+      "status": "passed",
+      "completed_at": "2026-12-14T08:43:00+08:00",
+      "zh_bytes": 10116,
+      "en_bytes": 17785,
+      "major_news": 10,
+      "stock_cards": 4
+    },
+    "prepublish_validation": {
+      "status": "passed",
+      "completed_at": "2026-12-14T08:43:30+08:00",
+      "method": "Work Cloud equivalent static contract checks against scripts/validate_ah_run_state.py schema and brief_rules.md hard checks",
+      "details": {
+        "bilingual_class_sequence": true,
+        "major_news": 10,
+        "overnight_items": 3,
+        "assets": 6,
+        "keywords": 12,
+        "stock_cards": 4,
+        "rankings_zh": 15,
+        "rankings_en": 15,
+        "marker_only": true,
+        "us_markers_unchanged": true
+      }
     }
   }
 }
