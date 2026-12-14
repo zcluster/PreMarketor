@@ -4,10 +4,10 @@
   "date": "2026-12-14",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "incremental_research",
+  "stage": "generation",
   "started_at": "2026-12-14T09:35:00+08:00",
-  "heartbeat_at": "2026-12-14T09:35:00+08:00",
-  "lease_until": "2026-12-14T09:45:00+08:00",
+  "heartbeat_at": "2026-12-14T09:40:00+08:00",
+  "lease_until": "2026-12-14T09:50:00+08:00",
   "source_cutoff": "2026-12-14T08:38:53+08:00",
   "main_base_sha": "8b836eaa40cf43b35a6e3e1ed7302382f34eff60",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -96,11 +96,50 @@
       }
     },
     "incremental_review": {
-      "status": "running",
+      "status": "material_increment",
       "source_cutoff": "2026-12-14T08:38:53+08:00",
       "started_at": "2026-12-14T09:35:00+08:00",
       "main_head": "8b836eaa40cf43b35a6e3e1ed7302382f34eff60",
-      "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd"
+      "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "reviewed_at": "2026-12-14T09:39:00+08:00",
+      "new_high_impact_items": 0,
+      "discovery_sources": [
+        "https://www.cls.cn/detail/2560847",
+        "https://m.cls.cn/telegraph",
+        "https://finance.eastmoney.com/a/202612143954449389.html"
+      ],
+      "opening_snapshot": {
+        "fetched_at": "2026-12-14T09:36:45+08:00",
+        "source": "Eastmoney delayed public quote API",
+        "indexes": {
+          "SSE": "+0.38%",
+          "SZSE": "+1.29%",
+          "ChiNext": "+1.00%",
+          "STAR50": "+0.12%",
+          "HSI": "+0.43%"
+        },
+        "candidates": {
+          "BOMESC": "18.16/+6.32%",
+          "FortunePrecision": "126.00/-1.57%",
+          "MINIEYE": "1.345/+3.46%",
+          "SDICMicro": "suspended"
+        }
+      },
+      "us_futures": {
+        "fetched_at": "2026-12-14T09:27:09+08:00",
+        "source": "Yahoo Finance CME/CBOT futures",
+        "NQ": "+0.699%",
+        "ES": "+0.725%",
+        "YM": "+0.602%",
+        "representative_equity_overnight": "unavailable; latest records remained Dec 11 cash/post-market"
+      },
+      "material_changes": [
+        "replace unavailable futures statement with current positive CME/CBOT futures",
+        "replace pending A/H opening conditions with verified opening quotes",
+        "strengthen BOMESC catalyst but keep Conditional Watch pending sector-level confirmation",
+        "retain Fortune Precision Conditional Watch with negative relative feedback",
+        "retain MINIEYE Avoid because positive price does not remove discounted-placement dilution"
+      ]
     }
   },
   "pending_increment": [],
@@ -137,7 +176,9 @@
       "wall_seconds": 870
     },
     "incremental_review": {
-      "started_at": "2026-12-14T09:35:00+08:00"
+      "started_at": "2026-12-14T09:35:00+08:00",
+      "research_completed_at": "2026-12-14T09:39:00+08:00",
+      "generation_started_at": "2026-12-14T09:40:00+08:00"
     }
   },
   "checkpoints": {
@@ -256,6 +297,13 @@
     "review_lease": {
       "status": "passed",
       "completed_at": "2026-12-14T09:35:00+08:00"
+    },
+    "review_research": {
+      "status": "passed_material_increment",
+      "completed_at": "2026-12-14T09:40:00+08:00",
+      "new_high_impact_items": 0,
+      "opening_feedback": true,
+      "current_futures": true
     }
   },
   "metrics": {
