@@ -6,9 +6,9 @@
   "status": "running",
   "stage": "research",
   "started_at": "2026-12-14T08:34:30+08:00",
-  "heartbeat_at": "2026-12-14T08:36:10+08:00",
-  "lease_until": "2026-12-14T08:46:10+08:00",
-  "source_cutoff": null,
+  "heartbeat_at": "2026-12-14T08:39:00+08:00",
+  "lease_until": "2026-12-14T08:49:00+08:00",
+  "source_cutoff": "2026-12-14T08:38:53+08:00",
   "main_base_sha": "254d727b8b1720579e63e46f1d69f9b7b97ce37f",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -43,6 +43,57 @@
       "A_marketDate": "2026-12-11",
       "A_marketPhase": "latest_close",
       "HK_marketPhase": "latest_close"
+    },
+    "research": {
+      "cutoff": "2026-12-14T08:38:53+08:00",
+      "official_sources": [
+        "https://www.csrc.gov.cn/csrc/c100028/c7676746/content.shtml",
+        "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261212_1408321.html",
+        "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261212_3979995.htm",
+        "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900048393&stockCode=688409",
+        "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722923.PDF",
+        "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=ZH&market=SEHK&stockId=1000243516"
+      ],
+      "discovery_sources": [
+        "https://www.cnstock.com/commonDetail/842089",
+        "https://www.cls.cn/detail/2240410",
+        "https://apnews.com/article/stocks-markets-oil-iran-war-wall-street-bf56b1ae90838572cd9c86e2d921b2bb"
+      ],
+      "company_events": [
+        {
+          "symbol": "603727",
+          "name": "博迈科",
+          "event": "两项重大模块合同合计约34亿至45亿元；其中FPSO上部模块22亿至28亿元",
+          "decision": "conditional_watch",
+          "quote": "2026-12-11收盘17.08元/+1.24%，公告后价格反馈不可得"
+        },
+        {
+          "symbol": "688409",
+          "name": "富创精密",
+          "event": "南通富创拟获战略投资现金增资不超过10亿元，增资后投资者持股不超过29.9402%",
+          "decision": "conditional_watch",
+          "quote": "2026-12-11收盘128.01元/-2.21%，公告后价格反馈不可得"
+        },
+        {
+          "symbol": "688130",
+          "name": "晶华微",
+          "event": "证监会拟罚1.1亿元并可能触及重大违法强制退市，12月14日停牌",
+          "decision": "avoid",
+          "quote": "2026-12-11收盘14.29元/+0.35%，负面公告后停牌"
+        },
+        {
+          "symbol": "02431.HK",
+          "name": "佑驾创新",
+          "event": "拟按1.07港元配售最多6235.02万股，较12月11日收市价折让17.69%",
+          "decision": "avoid",
+          "quote": "2026-12-11收盘1.30港元/+4.84%，配售后价格反馈不可得"
+        }
+      ],
+      "runtime_quotes": {
+        "checked_at": "2026-12-14T08:37:30+08:00",
+        "status": "current_session_unavailable",
+        "note": "查询仅返回12月11日美股/AH收盘或盘后记录；未取得12月14日当前夜盘成交，未作实时确认"
+      }
     }
   },
   "pending_increment": [],
@@ -54,7 +105,8 @@
       "completed_at": "2026-12-14T08:34:30+08:00"
     },
     "research": {
-      "started_at": "2026-12-14T08:36:10+08:00"
+      "started_at": "2026-12-14T08:36:10+08:00",
+      "completed_at": "2026-12-14T08:39:00+08:00"
     }
   },
   "checkpoints": {
@@ -78,6 +130,10 @@
       "completed_at": "2026-12-14T08:36:10+08:00",
       "rankings_blob": "5c9fbb0a9e8fe89673767f510ea8a183bf81ce3b",
       "akshare_blob": "bec0ece2f94eab43ae7010ba91f32b6d459f853c"
+    },
+    "research": {
+      "status": "passed_with_current_session_quote_degradation",
+      "completed_at": "2026-12-14T08:39:00+08:00"
     }
   }
 }
