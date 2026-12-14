@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "run_id": "ah-20261214-20261214083430",
+  "run_id": "ah-review-20261214-20261214093500",
   "date": "2026-12-14",
-  "owner": "发布 MarketAhead A/H 早报",
-  "status": "published",
-  "stage": "published",
-  "started_at": "2026-12-14T08:34:30+08:00",
-  "heartbeat_at": "2026-12-14T08:47:24+08:00",
-  "lease_until": "2026-12-14T08:47:24+08:00",
+  "owner": "MarketAhead A/H 09:15 增量复核",
+  "status": "running",
+  "stage": "incremental_research",
+  "started_at": "2026-12-14T09:35:00+08:00",
+  "heartbeat_at": "2026-12-14T09:35:00+08:00",
+  "lease_until": "2026-12-14T09:45:00+08:00",
   "source_cutoff": "2026-12-14T08:38:53+08:00",
-  "main_base_sha": "254d727b8b1720579e63e46f1d69f9b7b97ce37f",
+  "main_base_sha": "8b836eaa40cf43b35a6e3e1ed7302382f34eff60",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rankings": {
@@ -94,6 +94,13 @@
         "status": "current_session_unavailable",
         "note": "查询仅返回12月11日美股/AH收盘或盘后记录；未取得12月14日当前夜盘成交，未作实时确认"
       }
+    },
+    "incremental_review": {
+      "status": "running",
+      "source_cutoff": "2026-12-14T08:38:53+08:00",
+      "started_at": "2026-12-14T09:35:00+08:00",
+      "main_head": "8b836eaa40cf43b35a6e3e1ed7302382f34eff60",
+      "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd"
     }
   },
   "pending_increment": [],
@@ -128,6 +135,9 @@
       "started_at": "2026-12-14T08:32:54+08:00",
       "completed_at": "2026-12-14T08:47:24+08:00",
       "wall_seconds": 870
+    },
+    "incremental_review": {
+      "started_at": "2026-12-14T09:35:00+08:00"
     }
   },
   "checkpoints": {
@@ -237,6 +247,15 @@
         "ranking_rows_en": 15,
         "us_markers_unchanged": true
       }
+    },
+    "review_rule_read": {
+      "status": "passed",
+      "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "completed_at": "2026-12-14T09:35:00+08:00"
+    },
+    "review_lease": {
+      "status": "passed",
+      "completed_at": "2026-12-14T09:35:00+08:00"
     }
   },
   "metrics": {
@@ -244,10 +263,10 @@
     "cache_hits": 7,
     "external_research_batches": 6
   },
-  "completed_at": "2026-12-14T08:47:24+08:00",
+  "completed_at": null,
   "validation": {
     "validator_blob_sha": "1b2622292fcaa1a9ed6c775d1a9890b8d93c5b42",
-    "method": "exact logic reproduced in Work Cloud because no executor/computer is attached",
+    "method": "exact validate_ah_run_state.py contract reproduced in Work Cloud",
     "ok": true,
     "errors": []
   }
