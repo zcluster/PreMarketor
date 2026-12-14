@@ -3,11 +3,11 @@
   "run_id": "ah-review-20261214-20261214093500",
   "date": "2026-12-14",
   "owner": "MarketAhead A/H 09:15 增量复核",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-14T09:35:00+08:00",
-  "heartbeat_at": "2026-12-14T09:53:00+08:00",
-  "lease_until": "2026-12-14T10:03:00+08:00",
+  "heartbeat_at": "2026-12-14T09:54:00+08:00",
+  "lease_until": "2026-12-14T09:54:00+08:00",
   "source_cutoff": "2026-12-14T08:38:53+08:00",
   "main_base_sha": "8b836eaa40cf43b35a6e3e1ed7302382f34eff60",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -184,7 +184,9 @@
       "validation_completed_at": "2026-12-14T09:48:00+08:00",
       "submit_started_at": "2026-12-14T09:48:00+08:00",
       "submit_completed_at": "2026-12-14T09:53:00+08:00",
-      "deployment_started_at": "2026-12-14T09:53:00+08:00"
+      "deployment_started_at": "2026-12-14T09:53:00+08:00",
+      "deployment_completed_at": "2026-12-14T09:54:00+08:00",
+      "completed_at": "2026-12-14T09:54:00+08:00"
     }
   },
   "checkpoints": {
@@ -358,6 +360,56 @@
         "history/data/2026-12-14.json",
         "history/manifest.json"
       ]
+    },
+    "review_remote_readback": {
+      "status": "passed",
+      "completed_at": "2026-12-14T09:53:30+08:00",
+      "commit": "0583aadb90ca2359243ed35a5920bfba5792e7cc",
+      "files": [
+        "index.html",
+        "history/data/2026-12-14.json",
+        "history/manifest.json"
+      ],
+      "blobs": {
+        "index": "4087aa51c148d75b406a0af28532c188112398ae",
+        "archive": "284c0046bc0c2e5505bcd2b4663e94f18ac914f3",
+        "manifest": "7329ad79034d33c9abee295b3f9540d59831efeb"
+      },
+      "exact": true
+    },
+    "review_production": {
+      "status": "passed",
+      "completed_at": "2026-12-14T09:54:00+08:00",
+      "deployment_id": "dpl_Cr6WiFSPqTrRHrZisGvtfv3AQP6W",
+      "deployment_state": "READY",
+      "deployment_commit": "0583aadb90ca2359243ed35a5920bfba5792e7cc",
+      "urls": [
+        "https://premarketor.com/",
+        "https://premarketor.com/history/?date=2026-12-14",
+        "https://premarketor.com/history/data/2026-12-14.json",
+        "https://premarketor.com/history/manifest.json"
+      ],
+      "http_statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "assertions": {
+        "homepage_exact": true,
+        "archive_bilingual_exact": true,
+        "manifest_today_ah": true,
+        "history_renderer_present": true,
+        "major_news": 10,
+        "overnight_items": 3,
+        "assets": 6,
+        "keywords": 12,
+        "stock_cards": 4,
+        "ranking_rows_zh": 15,
+        "ranking_rows_en": 15,
+        "us_markers_unchanged": true,
+        "no_empty_state": true
+      }
     }
   },
   "metrics": {
@@ -365,7 +417,7 @@
     "cache_hits": 7,
     "external_research_batches": 6
   },
-  "completed_at": null,
+  "completed_at": "2026-12-14T09:54:00+08:00",
   "validation": {
     "validator_blob_sha": "1b2622292fcaa1a9ed6c775d1a9890b8d93c5b42",
     "method": "exact validate_ah_run_state.py contract reproduced in Work Cloud",
