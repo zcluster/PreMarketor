@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-11T20:34:00+08:00",
+  "generatedAt": "2026-12-14T08:43:00+08:00",
   "records": [
+    {
+      "date": "2026-12-14",
+      "title": "政策托底叠加美股科技与航空修复，A/H仍须用开盘量价验证；重大合同分化、退市与配售风险明确",
+      "summary": "财政、发改与货币政策继续托底；12月11日美股半导体、光通信、存储和航空走强，油气链显著回落。由于12月14日运行时夜盘报价不可得、A/H行情快照仅覆盖最近交易日，博迈科与富创精密仅列条件关注，晶华微和佑驾创新明确回避。",
+      "updated": "2026-12-14 08:43 CST",
+      "types": [
+        "AH"
+      ],
+      "file": "history/data/2026-12-14.json",
+      "title_en": "Policy support meets a US tech and airline rebound, but A/H still needs opening confirmation; contracts diverge as delisting and placement risks stand out",
+      "summary_en": "Fiscal, development and monetary policy remain supportive, while US semiconductors, optical communications, storage and airlines strengthened on Dec 11 and oil groups fell sharply. With Dec 14 runtime overnight quotes unavailable and A/H data limited to the latest trading session, BOMESC and Fortune Precision remain Conditional Watch, while SDIC Micro and MINIEYE are Avoid."
+    },
     {
       "date": "2026-12-11",
       "title": "美股盘前：AI抛售后期指反弹，纳指期货涨0.49%；MU、NET与AVGO领涨修复",
@@ -900,5 +912,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-11 20:34 CST"
+  "updated": "2026-12-14 08:43 CST"
 }
