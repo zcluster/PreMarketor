@@ -4,10 +4,10 @@
   "date": "2026-12-14",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "hard_validation",
+  "stage": "candidate_commit",
   "started_at": "2026-12-14T09:35:00+08:00",
-  "heartbeat_at": "2026-12-14T09:45:00+08:00",
-  "lease_until": "2026-12-14T09:55:00+08:00",
+  "heartbeat_at": "2026-12-14T09:48:00+08:00",
+  "lease_until": "2026-12-14T09:58:00+08:00",
   "source_cutoff": "2026-12-14T08:38:53+08:00",
   "main_base_sha": "8b836eaa40cf43b35a6e3e1ed7302382f34eff60",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -180,7 +180,9 @@
       "research_completed_at": "2026-12-14T09:39:00+08:00",
       "generation_started_at": "2026-12-14T09:40:00+08:00",
       "generation_completed_at": "2026-12-14T09:45:00+08:00",
-      "validation_started_at": "2026-12-14T09:45:00+08:00"
+      "validation_started_at": "2026-12-14T09:45:00+08:00",
+      "validation_completed_at": "2026-12-14T09:48:00+08:00",
+      "submit_started_at": "2026-12-14T09:48:00+08:00"
     }
   },
   "checkpoints": {
@@ -314,6 +316,25 @@
       "en_bytes": 18430,
       "major_news": 10,
       "stock_cards": 4
+    },
+    "review_prepublish_validation": {
+      "status": "passed",
+      "completed_at": "2026-12-14T09:48:00+08:00",
+      "details": {
+        "marker_only": true,
+        "us_markers_unchanged": true,
+        "major_news": 10,
+        "overnight_items": 3,
+        "assets": 6,
+        "keywords": 12,
+        "stock_cards": 4,
+        "ranking_rows_zh": 15,
+        "ranking_rows_en": 15,
+        "class_sequence": 147,
+        "tag_sequence": 477,
+        "history_AH": 1,
+        "manifest_records": 83
+      }
     }
   },
   "metrics": {
