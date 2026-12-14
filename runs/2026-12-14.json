@@ -4,10 +4,10 @@
   "date": "2026-12-14",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "generation",
+  "stage": "hard_validation",
   "started_at": "2026-12-14T09:35:00+08:00",
-  "heartbeat_at": "2026-12-14T09:40:00+08:00",
-  "lease_until": "2026-12-14T09:50:00+08:00",
+  "heartbeat_at": "2026-12-14T09:45:00+08:00",
+  "lease_until": "2026-12-14T09:55:00+08:00",
   "source_cutoff": "2026-12-14T08:38:53+08:00",
   "main_base_sha": "8b836eaa40cf43b35a6e3e1ed7302382f34eff60",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -178,7 +178,9 @@
     "incremental_review": {
       "started_at": "2026-12-14T09:35:00+08:00",
       "research_completed_at": "2026-12-14T09:39:00+08:00",
-      "generation_started_at": "2026-12-14T09:40:00+08:00"
+      "generation_started_at": "2026-12-14T09:40:00+08:00",
+      "generation_completed_at": "2026-12-14T09:45:00+08:00",
+      "validation_started_at": "2026-12-14T09:45:00+08:00"
     }
   },
   "checkpoints": {
@@ -304,6 +306,14 @@
       "new_high_impact_items": 0,
       "opening_feedback": true,
       "current_futures": true
+    },
+    "review_generation": {
+      "status": "passed",
+      "completed_at": "2026-12-14T09:45:00+08:00",
+      "zh_bytes": 10452,
+      "en_bytes": 18430,
+      "major_news": 10,
+      "stock_cards": 4
     }
   },
   "metrics": {
