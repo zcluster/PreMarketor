@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-15T08:51:35+08:00",
+  "attemptedAt": "2026-12-15T23:26:54+08:00",
   "status": "partial",
   "groups": {
     "industry": {
@@ -9,7 +9,7 @@
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-15T08:51:35+08:00",
+      "fetchedAt": "2026-12-15T23:26:54+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -17,27 +17,13 @@
       },
       "top": [
         {
-          "name": "基础设施运营",
-          "nameEn": "Infrastructure Operations",
-          "code": "BK2477",
-          "changePct": "+6.25%",
-          "leaderName": "Mobile Infrastructure",
-          "leaderTicker": "BEEP",
-          "leaderChangePct": "+6.25%",
-          "breadth": {
-            "advancers": 1,
-            "decliners": 0,
-            "unchanged": 0
-          }
-        },
-        {
           "name": "独立电力生产商",
           "nameEn": "Utilities - Independent Power Producers",
           "code": "BK2462",
-          "changePct": "+3.20%",
-          "leaderName": "TransAlta",
-          "leaderTicker": "TAC",
-          "leaderChangePct": "+4.60%",
+          "changePct": "+2.46%",
+          "leaderName": "NRG Energy",
+          "leaderTicker": "NRG",
+          "leaderChangePct": "+3.34%",
           "breadth": {
             "advancers": 7,
             "decliners": 3,
@@ -45,45 +31,59 @@
           }
         },
         {
+          "name": "应用软件",
+          "nameEn": "Software - Application",
+          "code": "BK2470",
+          "changePct": "+2.23%",
+          "leaderName": "Blaize Holdings",
+          "leaderTicker": "BZAI",
+          "leaderChangePct": "+195.66%",
+          "breadth": {
+            "advancers": 77,
+            "decliners": 145,
+            "unchanged": 16
+          }
+        },
+        {
           "name": "汽车制造",
           "nameEn": "Auto Manufacturers",
           "code": "BK2468",
-          "changePct": "+2.60%",
-          "leaderName": "Faraday Future Intelligent Electric Inc.",
-          "leaderTicker": "FFAI",
-          "leaderChangePct": "+20.47%",
+          "changePct": "+1.61%",
+          "leaderName": "小牛电动",
+          "leaderTicker": "NIU",
+          "leaderChangePct": "+4.03%",
           "breadth": {
-            "advancers": 10,
-            "decliners": 17,
+            "advancers": 8,
+            "decliners": 19,
             "unchanged": 1
           }
         },
         {
-          "name": "可再生能源公用事业",
-          "nameEn": "Utilities - Renewable",
-          "code": "BK2461",
-          "changePct": "+2.42%",
-          "leaderName": "Stem Inc",
-          "leaderTicker": "STEM",
-          "leaderChangePct": "+94.78%",
+          "name": "专业REITs",
+          "nameEn": "REIT - Specialty",
+          "code": "BK2482",
+          "changePct": "+1.60%",
+          "leaderName": "Power REIT",
+          "leaderTicker": "PW",
+          "leaderChangePct": "+5.46%",
           "breadth": {
-            "advancers": 13,
-            "decliners": 5,
-            "unchanged": 2
+            "advancers": 12,
+            "decliners": 10,
+            "unchanged": 0
           }
         },
         {
-          "name": "服装零售",
-          "nameEn": "Apparel Retail",
-          "code": "BK2494",
-          "changePct": "+1.69%",
-          "leaderName": "维多利亚的秘密",
-          "leaderTicker": "VSXY",
-          "leaderChangePct": "+3.56%",
+          "name": "软件基础设施",
+          "nameEn": "Software - Infrastructure",
+          "code": "BK2508",
+          "changePct": "+1.26%",
+          "leaderName": "Alarum Technologies",
+          "leaderTicker": "ALAR",
+          "leaderChangePct": "+21.05%",
           "breadth": {
-            "advancers": 14,
-            "decliners": 20,
-            "unchanged": 0
+            "advancers": 86,
+            "decliners": 89,
+            "unchanged": 6
           }
         }
       ],
@@ -98,7 +98,7 @@
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-15T08:51:35+08:00",
+      "fetchedAt": "2026-12-15T23:26:54+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -107,30 +107,30 @@
       },
       "top": [
         {
-          "name": "新能源汽车",
-          "nameEn": "Electric Vehicles",
-          "code": "BK2568",
-          "changePct": "+2.88%",
-          "leaderName": "蔚来",
-          "leaderTicker": "NIO",
-          "leaderChangePct": "+4.94%",
+          "name": "激光雷达概念",
+          "nameEn": "Lidar Technology",
+          "code": "BK2539",
+          "changePct": "+2.78%",
+          "leaderName": "禾赛",
+          "leaderTicker": "HSAI",
+          "leaderChangePct": "+8.25%",
           "breadth": {
-            "advancers": 6,
-            "decliners": 6,
+            "advancers": 2,
+            "decliners": 5,
             "unchanged": 0
           }
         },
         {
-          "name": "充电桩",
-          "nameEn": "EV Charging",
-          "code": "BK2547",
-          "changePct": "+2.79%",
+          "name": "新能源汽车",
+          "nameEn": "Electric Vehicles",
+          "code": "BK2568",
+          "changePct": "+1.67%",
           "leaderName": "特斯拉",
           "leaderTicker": "TSLA",
-          "leaderChangePct": "+3.84%",
+          "leaderChangePct": "+2.27%",
           "breadth": {
-            "advancers": 3,
-            "decliners": 6,
+            "advancers": 4,
+            "decliners": 8,
             "unchanged": 0
           }
         },
@@ -138,10 +138,10 @@
           "name": "储能概念股",
           "nameEn": "Energy Storage Concept",
           "code": "BK23939",
-          "changePct": "+1.54%",
+          "changePct": "+1.63%",
           "leaderName": "GE Vernova",
           "leaderTicker": "GEV",
-          "leaderChangePct": "+2.72%",
+          "leaderChangePct": "+2.54%",
           "breadth": {
             "advancers": 4,
             "decliners": 3,
@@ -149,30 +149,30 @@
           }
         },
         {
-          "name": "品牌服饰",
-          "nameEn": "Clothing",
-          "code": "BK2575",
-          "changePct": "+1.05%",
-          "leaderName": "TJX公司",
-          "leaderTicker": "TJX",
-          "leaderChangePct": "+2.40%",
+          "name": "充电桩",
+          "nameEn": "EV Charging",
+          "code": "BK2547",
+          "changePct": "+1.51%",
+          "leaderName": "能链智电",
+          "leaderTicker": "NAAS",
+          "leaderChangePct": "+2.74%",
           "breadth": {
             "advancers": 4,
-            "decliners": 3,
+            "decliners": 5,
             "unchanged": 0
           }
         },
         {
-          "name": "太空概念",
-          "nameEn": "Space",
-          "code": "BK2556",
-          "changePct": "+0.80%",
-          "leaderName": "Telesat",
-          "leaderTicker": "TSAT",
-          "leaderChangePct": "+10.89%",
+          "name": "白银概念",
+          "nameEn": "Silver Concept",
+          "code": "BK24035",
+          "changePct": "+1.44%",
+          "leaderName": "Wheaton Precious Metals",
+          "leaderTicker": "WPM",
+          "leaderChangePct": "+1.74%",
           "breadth": {
-            "advancers": 13,
-            "decliners": 18,
+            "advancers": 8,
+            "decliners": 0,
             "unchanged": 0
           }
         }
@@ -185,9 +185,9 @@
   "publicationGate": {
     "ready": true,
     "expected_session_date": "2026-12-14",
-    "checked_at": "2026-12-15T08:52:19+08:00",
-    "request_id": "ah-20261215-20261215084935",
-    "groups_sha256": "04fa04ced178ca6c917dbc9fef94cc8f544e38968af06a7e0f7d34a393c4ffc1",
+    "checked_at": "2026-12-15T23:27:36+08:00",
+    "request_id": null,
+    "groups_sha256": "cf92905ae92176242630c9f2492acef96c862ffabe6857cf1e01550b90774026",
     "errors": []
   }
 }
