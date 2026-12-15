@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "run_id": "ah-20261215-20261215084935",
+  "date": "2026-12-15",
+  "owner": "发布 MarketAhead A/H 早报",
+  "status": "running",
+  "stage": "lease",
+  "started_at": "2026-12-15T08:49:35+08:00",
+  "heartbeat_at": "2026-12-15T08:49:35+08:00",
+  "lease_until": "2026-12-15T08:59:35+08:00",
+  "source_cutoff": null,
+  "main_base_sha": "4323198201179a23fe83d18ccc946dccb87fad04",
+  "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+  "evidence": {},
+  "pending_increment": [],
+  "published_commit": null,
+  "error": null,
+  "stage_timings": {
+    "rule_read": {
+      "started_at": "2026-12-15T08:48:34+08:00",
+      "completed_at": "2026-12-15T08:49:35+08:00"
+    }
+  },
+  "checkpoints": {
+    "rule_read": {
+      "status": "passed",
+      "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "completed_at": "2026-12-15T08:49:35+08:00"
+    },
+    "lease": {
+      "status": "passed",
+      "completed_at": "2026-12-15T08:49:35+08:00"
+    }
+  }
+}
