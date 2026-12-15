@@ -4,10 +4,10 @@
   "date": "2026-12-15",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "prepublication_validation",
+  "stage": "deployment_verification",
   "started_at": "2026-12-15T08:49:35+08:00",
-  "heartbeat_at": "2026-12-15T08:59:15+08:00",
-  "lease_until": "2026-12-15T09:09:15+08:00",
+  "heartbeat_at": "2026-12-15T09:00:55+08:00",
+  "lease_until": "2026-12-15T09:10:55+08:00",
   "source_cutoff": "2026-12-15T08:58:06+08:00",
   "main_base_sha": "df6ad559d5aa8877ffbb54af44ac85efa17df279",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -50,7 +50,7 @@
     }
   },
   "pending_increment": [],
-  "published_commit": null,
+  "published_commit": "ab2bd31900243bf41b078877c347d447fd7b817b",
   "error": null,
   "stage_timings": {
     "rule_read": {
@@ -66,7 +66,15 @@
       "completed_at": "2026-12-15T08:58:55+08:00"
     },
     "prepublication_validation": {
-      "started_at": "2026-12-15T08:58:55+08:00"
+      "started_at": "2026-12-15T08:58:55+08:00",
+      "completed_at": "2026-12-15T08:59:15+08:00"
+    },
+    "publish": {
+      "started_at": "2026-12-15T08:59:16+08:00",
+      "completed_at": "2026-12-15T09:00:48+08:00"
+    },
+    "deployment_verification": {
+      "started_at": "2026-12-15T09:00:48+08:00"
     }
   },
   "checkpoints": {
@@ -118,6 +126,17 @@
         "rankings_current",
         "akshare_current",
         "negative_evidence_not_bullish"
+      ]
+    },
+    "publish": {
+      "status": "passed",
+      "completed_at": "2026-12-15T09:00:48+08:00",
+      "commit": "ab2bd31900243bf41b078877c347d447fd7b817b",
+      "force": false,
+      "files": [
+        "index.html",
+        "history/data/2026-12-15.json",
+        "history/manifest.json"
       ]
     }
   }
