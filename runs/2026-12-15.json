@@ -4,14 +4,44 @@
   "date": "2026-12-15",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "lease",
+  "stage": "research",
   "started_at": "2026-12-15T08:49:35+08:00",
-  "heartbeat_at": "2026-12-15T08:49:35+08:00",
-  "lease_until": "2026-12-15T08:59:35+08:00",
+  "heartbeat_at": "2026-12-15T08:51:10+08:00",
+  "lease_until": "2026-12-15T09:01:10+08:00",
   "source_cutoff": null,
   "main_base_sha": "4323198201179a23fe83d18ccc946dccb87fad04",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "evidence": {},
+  "evidence": {
+    "rankings": {
+      "status": "refresh_requested",
+      "snapshot_blob": "5c9fbb0a9e8fe89673767f510ea8a183bf81ce3b",
+      "old_expected_session_date": "2026-12-11",
+      "required_expected_session_date": "2026-12-14",
+      "request_id": "ah-20261215-20261215084935",
+      "requested_at": "2026-12-15T08:50:42+08:00",
+      "request_commit": "e670af6db1d900750e81bbd9bd16f231a3b3427a"
+    },
+    "akshare": {
+      "status": "passed",
+      "blob": "0a2d961472eb970aa40a6615bbf37ca98e55f7bc",
+      "fetched_at": "2026-12-14T22:07:54+08:00",
+      "A_marketDate": "2026-12-14",
+      "A_marketPhase": "latest_close",
+      "A_breadth": {
+        "advancers": 3743,
+        "decliners": 1672,
+        "unchanged": 164,
+        "medianChangePct": 0.666
+      },
+      "HK_marketPhase": "latest_close",
+      "HK_breadth": {
+        "advancers": 1200,
+        "decliners": 817,
+        "unchanged": 784,
+        "medianChangePct": 0
+      }
+    }
+  },
   "pending_increment": [],
   "published_commit": null,
   "error": null,
@@ -19,6 +49,9 @@
     "rule_read": {
       "started_at": "2026-12-15T08:48:34+08:00",
       "completed_at": "2026-12-15T08:49:35+08:00"
+    },
+    "research": {
+      "started_at": "2026-12-15T08:51:10+08:00"
     }
   },
   "checkpoints": {
@@ -30,6 +63,18 @@
     "lease": {
       "status": "passed",
       "completed_at": "2026-12-15T08:49:35+08:00"
+    },
+    "main_read": {
+      "status": "passed",
+      "head": "4323198201179a23fe83d18ccc946dccb87fad04",
+      "tree": "4a531f345c9b0457765758d58d5d2d1d5fad1544",
+      "completed_at": "2026-12-15T08:50:30+08:00"
+    },
+    "snapshots": {
+      "status": "rankings_refresh_requested_akshare_passed",
+      "completed_at": "2026-12-15T08:51:10+08:00",
+      "rankings_blob": "5c9fbb0a9e8fe89673767f510ea8a183bf81ce3b",
+      "akshare_blob": "0a2d961472eb970aa40a6615bbf37ca98e55f7bc"
     }
   }
 }
