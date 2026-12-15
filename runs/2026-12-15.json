@@ -4,10 +4,10 @@
   "date": "2026-12-15",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "incremental_review_validated",
+  "stage": "deployment_verification",
   "started_at": "2026-12-15T09:23:34+08:00",
-  "heartbeat_at": "2026-12-15T09:31:00+08:00",
-  "lease_until": "2026-12-15T09:41:00+08:00",
+  "heartbeat_at": "2026-12-15T09:33:00+08:00",
+  "lease_until": "2026-12-15T09:43:00+08:00",
   "source_cutoff": "2026-12-15T08:58:06+08:00",
   "main_base_sha": "ab2bd31900243bf41b078877c347d447fd7b817b",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -99,10 +99,8 @@
       ]
     }
   },
-  "pending_increment": [
-    "publish validated A/H update for omitted Skychem filing and opening-price feedback"
-  ],
-  "published_commit": "ab2bd31900243bf41b078877c347d447fd7b817b",
+  "pending_increment": [],
+  "published_commit": "0fd0cc89983452595ba57b7f022745d563ca504f",
   "error": null,
   "stage_timings": {
     "rule_read": {
@@ -133,7 +131,9 @@
       "started_at": "2026-12-15T09:23:34+08:00",
       "research_completed_at": "2026-12-15T09:27:00+08:00",
       "generation_completed_at": "2026-12-15T09:30:30+08:00",
-      "validation_completed_at": "2026-12-15T09:31:00+08:00"
+      "validation_completed_at": "2026-12-15T09:31:00+08:00",
+      "publish_completed_at": "2026-12-15T09:33:00+08:00",
+      "deployment_verification_started_at": "2026-12-15T09:33:00+08:00"
     }
   },
   "checkpoints": {
@@ -284,6 +284,17 @@
         "bilingual_structure": true,
         "marker_whitelist": true
       }
+    },
+    "review_publish": {
+      "status": "passed",
+      "completed_at": "2026-12-15T09:33:00+08:00",
+      "commit": "0fd0cc89983452595ba57b7f022745d563ca504f",
+      "force": false,
+      "files": [
+        "index.html",
+        "history/data/2026-12-15.json",
+        "history/manifest.json"
+      ]
     }
   },
   "completed_at": null
