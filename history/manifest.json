@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-15T08:58:00+08:00",
+  "generatedAt": "2026-12-15T09:28:00+08:00",
   "records": [
     {
       "date": "2026-12-15",
-      "title": "稳市政策托底、A/H广度偏正，隔夜AI回撤与汽车链强势形成结构分化",
-      "summary": "12月14日A股上涨3743家、港股上涨1200家，政策稳市与先进制造方向提供国内托底；隔夜美股三大指数跌逾1%，但新能源汽车、充电与储能概念逆势居前。海光信息、天承科技列条件关注，*ST东珠因触及退市条件明确回避。",
-      "updated": "2026-12-15 08:58 CST",
+      "title": "期指微升未抵A股低开，海光与天承负反馈扩大；天承股东减持增添供给压力",
+      "summary": "09:25 CST A股主要指数低开0.47%—1.20%，美股三大期指仅微升0.03%—0.12%；海光信息与天承科技分别低开2.44%和3.27%。天承科技持股5%以上股东累计减持1.25个百分点、持股降至10.00%，使并购催化叠加供给风险；*ST东珠停牌并维持回避。",
+      "updated": "2026-12-15 09:28 CST",
       "types": [
         "AH"
       ],
       "file": "history/data/2026-12-15.json",
-      "title_en": "Stability policy and positive A/H breadth provide a floor as overnight AI weakness diverges from auto strength",
-      "summary_en": "On Dec 14, 3,743 A shares and 1,200 Hong Kong shares advanced, while stability and advanced-manufacturing policy provided a domestic floor. All three major US indexes fell more than 1% overnight, but EV, charging and storage concepts led. Hygon and Skychem are conditional watches; *ST Dongzhu is an explicit avoid after triggering a delisting condition."
+      "title_en": "Slightly higher US futures fail to offset a weak A-share open; Hygon and Skychem underperform as shareholder selling adds supply risk",
+      "summary_en": "At 09:25 CST, major A-share indexes opened 0.47%–1.20% lower while the three main US futures rose only 0.03%–0.12%; Hygon and Skychem opened down 2.44% and 3.27%. A 5%+ Skychem shareholder cut its stake by 1.25 percentage points to 10.00%, adding supply risk to the acquisition catalyst; *ST Dongzhu remains suspended and an explicit avoid."
     },
     {
       "date": "2026-12-14",
@@ -925,5 +925,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-15 08:58 CST"
+  "updated": "2026-12-15 09:28 CST"
 }
