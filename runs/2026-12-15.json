@@ -4,10 +4,10 @@
   "date": "2026-12-15",
   "owner": "MarketAhead A/H 09:15 增量复核",
   "status": "running",
-  "stage": "incremental_review",
+  "stage": "incremental_review_research_complete",
   "started_at": "2026-12-15T09:23:34+08:00",
-  "heartbeat_at": "2026-12-15T09:23:34+08:00",
-  "lease_until": "2026-12-15T09:33:34+08:00",
+  "heartbeat_at": "2026-12-15T09:27:00+08:00",
+  "lease_until": "2026-12-15T09:37:00+08:00",
   "source_cutoff": "2026-12-15T08:58:06+08:00",
   "main_base_sha": "ab2bd31900243bf41b078877c347d447fd7b817b",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -47,6 +47,56 @@
         "unchanged": 784,
         "medianChangePct": 0
       }
+    },
+    "incremental_review": {
+      "status": "material_increment",
+      "source_cutoff": "2026-12-15T08:58:06+08:00",
+      "reviewed_at": "2026-12-15T09:27:00+08:00",
+      "new_high_impact_items": 1,
+      "omitted_items": 1,
+      "omitted_event": {
+        "symbol": "688603",
+        "name": "天承科技",
+        "event": "持股5%以上股东上海青骐于2026-09-22至12-14累计减持155.5621万股，持股由11.25%降至10.00%",
+        "disclosure_time": "2026-12-14T16:00:00+08:00",
+        "source": "https://www.cninfo.com.cn/new/commonUrl/pageOfSearch?code=688603&endDate=2026-12-15&name=%E5%A4%A9%E6%89%BF%E7%A7%91%E6%8A%80&orgId=9900048047&startDate=2026-12-15&url=disclosure%2Flist%2Fsearch",
+        "impact": "adds shareholder-supply risk to an existing conditional-watch card; omission changes the risk statement"
+      },
+      "opening_snapshot": {
+        "fetched_at": "2026-12-15T09:25:57+08:00",
+        "source": "Eastmoney delayed public quote API",
+        "indexes": {
+          "SSE": "-0.47%",
+          "SZSE": "-0.54%",
+          "ChiNext": "-0.64%",
+          "STAR50": "-1.20%"
+        },
+        "candidates": {
+          "Hygon": "194.80/-2.44%",
+          "Skychem": "69.45/-3.27%",
+          "Pingmei": "7.34/+0.41%",
+          "ST_Dongzhu": "suspended"
+        }
+      },
+      "us_futures": {
+        "fetched_at": "2026-12-15T09:16:11+08:00",
+        "source": "Yahoo Finance CME/CBOT futures",
+        "NQ": "+0.087%",
+        "ES": "+0.124%",
+        "YM": "+0.031%"
+      },
+      "material_changes": [
+        "replace pending A/H opening validation with verified negative opening feedback",
+        "add omitted Skychem 5%+ shareholder reduction and supply-risk context",
+        "retain Hygon and Skychem as conditional watches without bullish upgrade",
+        "retain *ST Dongzhu as avoid and note suspension",
+        "record small positive US futures as insufficient to offset the A/H weak open"
+      ],
+      "discovery_sources": [
+        "https://finance.eastmoney.com/a/202612153955333423.html",
+        "https://m.cls.cn/telegraph",
+        "https://www.cls.cn/detail/2562077"
+      ]
     }
   },
   "pending_increment": [],
@@ -78,7 +128,8 @@
       "completed_at": "2026-12-15T09:03:05+08:00"
     },
     "incremental_review": {
-      "started_at": "2026-12-15T09:23:34+08:00"
+      "started_at": "2026-12-15T09:23:34+08:00",
+      "research_completed_at": "2026-12-15T09:27:00+08:00"
     }
   },
   "checkpoints": {
@@ -172,6 +223,14 @@
     "review_lease": {
       "status": "passed",
       "completed_at": "2026-12-15T09:23:34+08:00"
+    },
+    "review_research": {
+      "status": "passed_material_increment",
+      "completed_at": "2026-12-15T09:27:00+08:00",
+      "new_high_impact_items": 1,
+      "omitted_items": 1,
+      "opening_feedback": true,
+      "current_futures": true
     }
   },
   "completed_at": null
