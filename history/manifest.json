@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-15T09:28:00+08:00",
+  "generatedAt": "2026-12-15T20:33:00+08:00",
   "records": [
     {
       "date": "2026-12-15",
-      "title": "期指微升未抵A股低开，海光与天承负反馈扩大；天承股东减持增添供给压力",
-      "summary": "09:25 CST A股主要指数低开0.47%—1.20%，美股三大期指仅微升0.03%—0.12%；海光信息与天承科技分别低开2.44%和3.27%。天承科技持股5%以上股东累计减持1.25个百分点、持股降至10.00%，使并购催化叠加供给风险；*ST东珠停牌并维持回避。",
-      "updated": "2026-12-15 09:28 CST",
+      "title": "美股盘前：Oracle强劲财报推动期指普涨，NET、MU与AVGO同步获正反馈",
+      "summary": "Oracle FY27 Q2营收221亿美元、调整后EPS 2.04美元，云收入增长80%，并披露420亿美元新云合同及FY30前资金安排；05:43 ET三大期指均涨约0.3%。ORCL、NET、MU和AVGO盘前上涨，但08:30 ET PPI尚未公布，高资本开支与AI融资风险仍限制追涨空间。",
+      "updated": "2026-12-15 20:33 CST",
       "types": [
-        "AH"
+        "AH",
+        "US"
       ],
       "file": "history/data/2026-12-15.json",
-      "title_en": "Slightly higher US futures fail to offset a weak A-share open; Hygon and Skychem underperform as shareholder selling adds supply risk",
-      "summary_en": "At 09:25 CST, major A-share indexes opened 0.47%–1.20% lower while the three main US futures rose only 0.03%–0.12%; Hygon and Skychem opened down 2.44% and 3.27%. A 5%+ Skychem shareholder cut its stake by 1.25 percentage points to 10.00%, adding supply risk to the acquisition catalyst; *ST Dongzhu remains suspended and an explicit avoid."
+      "title_en": "US premarket: Oracle's strong report lifts futures broadly as NET, MU and AVGO gain positive feedback",
+      "summary_en": "Oracle reported FY27 Q2 revenue of $22.1 billion and adjusted EPS of $2.04, with cloud revenue up 80%, $42 billion of new cloud contracts and funding arrangements through FY30. All three futures rose about 0.3% at 05:43 ET. ORCL, NET, MU and AVGO advanced premarket, but the 08:30 ET PPI is still pending and heavy capex plus AI-financing risk limit room to chase."
     },
     {
       "date": "2026-12-14",
