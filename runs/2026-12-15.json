@@ -3,10 +3,10 @@
   "run_id": "ah-review-20261215-20261215092334",
   "date": "2026-12-15",
   "owner": "MarketAhead A/H 09:15 增量复核",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-15T09:23:34+08:00",
-  "heartbeat_at": "2026-12-15T09:33:00+08:00",
+  "heartbeat_at": "2026-12-15T09:43:00+08:00",
   "lease_until": "2026-12-15T09:43:00+08:00",
   "source_cutoff": "2026-12-15T08:58:06+08:00",
   "main_base_sha": "ab2bd31900243bf41b078877c347d447fd7b817b",
@@ -133,7 +133,8 @@
       "generation_completed_at": "2026-12-15T09:30:30+08:00",
       "validation_completed_at": "2026-12-15T09:31:00+08:00",
       "publish_completed_at": "2026-12-15T09:33:00+08:00",
-      "deployment_verification_started_at": "2026-12-15T09:33:00+08:00"
+      "deployment_verification_started_at": "2026-12-15T09:33:00+08:00",
+      "deployment_verification_completed_at": "2026-12-15T09:43:00+08:00"
     }
   },
   "checkpoints": {
@@ -295,7 +296,60 @@
         "history/data/2026-12-15.json",
         "history/manifest.json"
       ]
+    },
+    "review_remote_readback": {
+      "status": "passed",
+      "completed_at": "2026-12-15T09:34:00+08:00",
+      "exact": {
+        "index": true,
+        "day": true,
+        "manifest": true
+      },
+      "files": [
+        "history/data/2026-12-15.json",
+        "history/manifest.json",
+        "index.html"
+      ]
+    },
+    "review_deployment_verification": {
+      "status": {
+        "home": 200,
+        "history": 200,
+        "day": 200,
+        "manifest": 200
+      },
+      "completed_at": "2026-12-15T09:43:00+08:00",
+      "deployment": {
+        "state": "READY",
+        "target": "production",
+        "commit": "0fd0cc89983452595ba57b7f022745d563ca504f"
+      },
+      "exact": {
+        "homepage": true,
+        "day_json": true,
+        "manifest": true
+      },
+      "history_shell": {
+        "fetches_date_json": true,
+        "renders_entries": true,
+        "empty_state_present": true,
+        "missing_state_present": true
+      },
+      "content": {
+        "updated": "2026-12-15 09:28 CST",
+        "title": "期指微升未抵A股低开，海光与天承负反馈扩大；天承股东减持增添供给压力",
+        "ah_entries": 1,
+        "zh_news": 13,
+        "en_news": 13,
+        "zh_stocks": 3,
+        "en_stocks": 3,
+        "zh_rankings": 10,
+        "en_rankings": 10,
+        "bilingual": true,
+        "nonempty": true,
+        "us_preserved": true
+      }
     }
   },
-  "completed_at": null
+  "completed_at": "2026-12-15T09:43:00+08:00"
 }
