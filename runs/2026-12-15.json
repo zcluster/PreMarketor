@@ -4,12 +4,12 @@
   "date": "2026-12-15",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "research",
+  "stage": "prepublication_validation",
   "started_at": "2026-12-15T08:49:35+08:00",
-  "heartbeat_at": "2026-12-15T08:53:20+08:00",
-  "lease_until": "2026-12-15T09:03:20+08:00",
-  "source_cutoff": null,
-  "main_base_sha": "4323198201179a23fe83d18ccc946dccb87fad04",
+  "heartbeat_at": "2026-12-15T08:59:15+08:00",
+  "lease_until": "2026-12-15T09:09:15+08:00",
+  "source_cutoff": "2026-12-15T08:58:06+08:00",
+  "main_base_sha": "df6ad559d5aa8877ffbb54af44ac85efa17df279",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rankings": {
@@ -58,7 +58,15 @@
       "completed_at": "2026-12-15T08:49:35+08:00"
     },
     "research": {
-      "started_at": "2026-12-15T08:51:10+08:00"
+      "started_at": "2026-12-15T08:51:10+08:00",
+      "completed_at": "2026-12-15T08:58:06+08:00"
+    },
+    "generation": {
+      "started_at": "2026-12-15T08:58:06+08:00",
+      "completed_at": "2026-12-15T08:58:55+08:00"
+    },
+    "prepublication_validation": {
+      "started_at": "2026-12-15T08:58:55+08:00"
     }
   },
   "checkpoints": {
@@ -82,6 +90,35 @@
       "completed_at": "2026-12-15T08:53:20+08:00",
       "rankings_blob": "bf9594e0913701330de5b53d860ce15d9483bed2",
       "akshare_blob": "0a2d961472eb970aa40a6615bbf37ca98e55f7bc"
+    },
+    "research": {
+      "status": "passed",
+      "completed_at": "2026-12-15T08:58:06+08:00",
+      "major_news": 10,
+      "stock_cards": 3
+    },
+    "generation": {
+      "status": "passed",
+      "completed_at": "2026-12-15T08:58:55+08:00",
+      "planned_files": [
+        "index.html",
+        "history/data/2026-12-15.json",
+        "history/manifest.json"
+      ]
+    },
+    "prepublication_validation": {
+      "status": "passed",
+      "completed_at": "2026-12-15T08:59:15+08:00",
+      "checks": [
+        "markers_unique",
+        "bilingual_isomorphic",
+        "archive_home_consistent",
+        "manifest_consistent",
+        "us_markers_protected",
+        "rankings_current",
+        "akshare_current",
+        "negative_evidence_not_bullish"
+      ]
     }
   }
 }
