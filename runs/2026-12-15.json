@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "run_id": "ah-20261215-20261215084935",
+  "run_id": "ah-review-20261215-20261215092334",
   "date": "2026-12-15",
-  "owner": "发布 MarketAhead A/H 早报",
-  "status": "published",
-  "stage": "published",
-  "started_at": "2026-12-15T08:49:35+08:00",
-  "heartbeat_at": "2026-12-15T09:03:05+08:00",
-  "lease_until": "2026-12-15T09:03:05+08:00",
+  "owner": "MarketAhead A/H 09:15 增量复核",
+  "status": "running",
+  "stage": "incremental_review",
+  "started_at": "2026-12-15T09:23:34+08:00",
+  "heartbeat_at": "2026-12-15T09:23:34+08:00",
+  "lease_until": "2026-12-15T09:33:34+08:00",
   "source_cutoff": "2026-12-15T08:58:06+08:00",
-  "main_base_sha": "df6ad559d5aa8877ffbb54af44ac85efa17df279",
+  "main_base_sha": "ab2bd31900243bf41b078877c347d447fd7b817b",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rankings": {
@@ -76,6 +76,9 @@
     "deployment_verification": {
       "started_at": "2026-12-15T09:00:48+08:00",
       "completed_at": "2026-12-15T09:03:05+08:00"
+    },
+    "incremental_review": {
+      "started_at": "2026-12-15T09:23:34+08:00"
     }
   },
   "checkpoints": {
@@ -160,7 +163,16 @@
       "ranking_rows_cn": 10,
       "ranking_rows_en": 10,
       "us_protected": true
+    },
+    "review_rule_read": {
+      "status": "passed",
+      "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "completed_at": "2026-12-15T09:23:34+08:00"
+    },
+    "review_lease": {
+      "status": "passed",
+      "completed_at": "2026-12-15T09:23:34+08:00"
     }
   },
-  "completed_at": "2026-12-15T09:03:05+08:00"
+  "completed_at": null
 }
