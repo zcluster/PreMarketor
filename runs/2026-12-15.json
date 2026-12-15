@@ -3,11 +3,11 @@
   "run_id": "ah-20261215-20261215084935",
   "date": "2026-12-15",
   "owner": "发布 MarketAhead A/H 早报",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-15T08:49:35+08:00",
-  "heartbeat_at": "2026-12-15T09:00:55+08:00",
-  "lease_until": "2026-12-15T09:10:55+08:00",
+  "heartbeat_at": "2026-12-15T09:03:05+08:00",
+  "lease_until": "2026-12-15T09:03:05+08:00",
   "source_cutoff": "2026-12-15T08:58:06+08:00",
   "main_base_sha": "df6ad559d5aa8877ffbb54af44ac85efa17df279",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -74,7 +74,8 @@
       "completed_at": "2026-12-15T09:00:48+08:00"
     },
     "deployment_verification": {
-      "started_at": "2026-12-15T09:00:48+08:00"
+      "started_at": "2026-12-15T09:00:48+08:00",
+      "completed_at": "2026-12-15T09:03:05+08:00"
     }
   },
   "checkpoints": {
@@ -138,6 +139,28 @@
         "history/data/2026-12-15.json",
         "history/manifest.json"
       ]
+    },
+    "deployment_verification": {
+      "status": "passed",
+      "completed_at": "2026-12-15T09:03:05+08:00",
+      "http": {
+        "homepage": 200,
+        "archive_page": 200,
+        "archive_json": 200,
+        "manifest": 200
+      },
+      "exact_match": {
+        "homepage": true,
+        "archive_json": true,
+        "manifest": true
+      },
+      "bilingual": true,
+      "stock_cards_cn": 3,
+      "stock_cards_en": 3,
+      "ranking_rows_cn": 10,
+      "ranking_rows_en": 10,
+      "us_protected": true
     }
-  }
+  },
+  "completed_at": "2026-12-15T09:03:05+08:00"
 }
