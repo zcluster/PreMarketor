@@ -6,20 +6,27 @@
   "status": "running",
   "stage": "research",
   "started_at": "2026-12-15T08:49:35+08:00",
-  "heartbeat_at": "2026-12-15T08:51:10+08:00",
-  "lease_until": "2026-12-15T09:01:10+08:00",
+  "heartbeat_at": "2026-12-15T08:53:20+08:00",
+  "lease_until": "2026-12-15T09:03:20+08:00",
   "source_cutoff": null,
   "main_base_sha": "4323198201179a23fe83d18ccc946dccb87fad04",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rankings": {
-      "status": "refresh_requested",
-      "snapshot_blob": "5c9fbb0a9e8fe89673767f510ea8a183bf81ce3b",
-      "old_expected_session_date": "2026-12-11",
-      "required_expected_session_date": "2026-12-14",
+      "status": "passed",
+      "snapshot_blob": "bf9594e0913701330de5b53d860ce15d9483bed2",
+      "expected_session_date": "2026-12-14",
       "request_id": "ah-20261215-20261215084935",
-      "requested_at": "2026-12-15T08:50:42+08:00",
-      "request_commit": "e670af6db1d900750e81bbd9bd16f231a3b3427a"
+      "checked_at": "2026-12-15T08:52:19+08:00",
+      "attempted_at": "2026-12-15T08:51:35+08:00",
+      "industry_status": "partial",
+      "concept_status": "ok",
+      "industry_rows": 5,
+      "concept_rows": 5,
+      "missing": [
+        "industry_bottom5"
+      ],
+      "refresh_request_commit": "e670af6db1d900750e81bbd9bd16f231a3b3427a"
     },
     "akshare": {
       "status": "passed",
@@ -71,9 +78,9 @@
       "completed_at": "2026-12-15T08:50:30+08:00"
     },
     "snapshots": {
-      "status": "rankings_refresh_requested_akshare_passed",
-      "completed_at": "2026-12-15T08:51:10+08:00",
-      "rankings_blob": "5c9fbb0a9e8fe89673767f510ea8a183bf81ce3b",
+      "status": "passed_with_rankings_partial_disclosure",
+      "completed_at": "2026-12-15T08:53:20+08:00",
+      "rankings_blob": "bf9594e0913701330de5b53d860ce15d9483bed2",
       "akshare_blob": "0a2d961472eb970aa40a6615bbf37ca98e55f7bc"
     }
   }
