@@ -4,10 +4,10 @@
   "date": "2026-12-16",
   "owner": "MarketAhead A/H 09:15 增量复核 recovery",
   "status": "running",
-  "stage": "recovery_generation",
+  "stage": "recovery_validation",
   "started_at": "2026-12-16T09:39:04+08:00",
-  "heartbeat_at": "2026-12-16T09:46:00+08:00",
-  "lease_until": "2026-12-16T09:56:00+08:00",
+  "heartbeat_at": "2026-12-16T09:50:00+08:00",
+  "lease_until": "2026-12-16T10:00:00+08:00",
   "source_cutoff": "2026-12-16T09:45:00+08:00",
   "main_base_sha": "12319ef9b8a261ebb497a5b9246ce90104106d49",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -115,7 +115,11 @@
       "completed_at": "2026-12-16T09:46:00+08:00"
     },
     "recovery_generation": {
-      "started_at": "2026-12-16T09:46:00+08:00"
+      "started_at": "2026-12-16T09:46:00+08:00",
+      "completed_at": "2026-12-16T09:50:00+08:00"
+    },
+    "recovery_validation": {
+      "started_at": "2026-12-16T09:50:00+08:00"
     }
   },
   "checkpoints": {
@@ -164,6 +168,30 @@
       "status": "passed",
       "completed_at": "2026-12-16T09:46:00+08:00",
       "source_cutoff": "2026-12-16T09:45:00+08:00"
+    },
+    "recovery_candidate": {
+      "status": "passed",
+      "completed_at": "2026-12-16T09:50:00+08:00",
+      "files": [
+        "index.html",
+        "history/data/2026-12-16.json",
+        "history/manifest.json"
+      ],
+      "updated": "2026-12-16 09:48 CST"
+    },
+    "recovery_hard_validation": {
+      "status": "passed",
+      "completed_at": "2026-12-16T09:50:00+08:00",
+      "checks": [
+        "index outside A/H markers unchanged",
+        "US markers exact preserved",
+        "rankings panels exact preserved",
+        "bilingual DOM signature equal (510 tags each)",
+        "6 assets, 10 keywords, 10 major news, 3 overnight items, 5 stock cards, 4 sector tiles, 4 logic steps, 4 risks",
+        "manifest historical records exact preserved",
+        "negative announcements kept as avoids",
+        "rankings gate current and bottom5 gap disclosed"
+      ]
     }
   },
   "predecessor": {
