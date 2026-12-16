@@ -4,19 +4,23 @@
   "date": "2026-12-16",
   "owner": "MarketAhead A/H 09:15 增量复核 recovery",
   "status": "running",
-  "stage": "recovery_rankings_refresh",
+  "stage": "recovery_research",
   "started_at": "2026-12-16T09:39:04+08:00",
-  "heartbeat_at": "2026-12-16T09:39:04+08:00",
-  "lease_until": "2026-12-16T09:49:04+08:00",
+  "heartbeat_at": "2026-12-16T09:41:00+08:00",
+  "lease_until": "2026-12-16T09:51:00+08:00",
   "source_cutoff": null,
   "main_base_sha": "1cb143d74457f2e685e77ed4d91f9c70b2ada828",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rankings": {
-      "status": "stale",
+      "status": "refresh_requested",
       "snapshot_blob": "24014509d865047b6cfcd4fc7f36429cad78eec4",
       "old_expected_session_date": "2026-12-14",
-      "required_expected_session_date": "2026-12-15"
+      "required_expected_session_date": "2026-12-15",
+      "request_id": "ah-review-recovery-20261216-20261216093904",
+      "requested_at": "2026-12-16T09:40:00+08:00",
+      "expected_session_date": "2026-12-15",
+      "request_commit": "577f70c2e67c4b26ba931a8a19478f58b25c511a"
     },
     "akshare": {
       "status": "passed",
@@ -68,6 +72,12 @@
       "completed_at": "2026-12-16T09:39:04+08:00",
       "predecessor_lease_expired": true,
       "main_today_entry": false
+    },
+    "recovery_rankings_request": {
+      "status": "passed",
+      "completed_at": "2026-12-16T09:40:30+08:00",
+      "request_commit": "577f70c2e67c4b26ba931a8a19478f58b25c511a",
+      "expected_session_date": "2026-12-15"
     }
   },
   "predecessor": {
