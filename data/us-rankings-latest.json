@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-16T09:41:25+08:00",
-  "status": "partial",
+  "attemptedAt": "2026-12-16T17:30:54+08:00",
+  "status": "ok",
   "groups": {
     "industry": {
-      "status": "partial",
+      "status": "ok",
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-16T09:41:25+08:00",
+      "fetchedAt": "2026-12-16T17:30:54+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -87,18 +87,87 @@
           }
         }
       ],
-      "bottom": [],
-      "missing": [
-        "bottom5"
+      "bottom": [
+        {
+          "name": "奢侈品",
+          "nameEn": "Luxury Goods",
+          "code": "BK2276",
+          "changePct": "-3.19%",
+          "leaderName": "复朗集团",
+          "leaderTicker": "LANV",
+          "leaderChangePct": "+5.94%",
+          "breadth": {
+            "advancers": 3,
+            "decliners": 7,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "杂货店",
+          "nameEn": "Grocery Stores",
+          "code": "BK2095",
+          "changePct": "-3.34%",
+          "leaderName": "Grocery Outlet",
+          "leaderTicker": "GO",
+          "leaderChangePct": "+4.33%",
+          "breadth": {
+            "advancers": 5,
+            "decliners": 8,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "房地产开发",
+          "nameEn": "Real Estate - Development",
+          "code": "BK2511",
+          "changePct": "-3.39%",
+          "leaderName": "Lead Real Estate",
+          "leaderTicker": "LRE",
+          "leaderChangePct": "+4.83%",
+          "breadth": {
+            "advancers": 2,
+            "decliners": 11,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "汽车零件",
+          "nameEn": "Auto Parts",
+          "code": "BK2055",
+          "changePct": "-4.10%",
+          "leaderName": "禾赛",
+          "leaderTicker": "HSAI",
+          "leaderChangePct": "+8.21%",
+          "breadth": {
+            "advancers": 12,
+            "decliners": 43,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "纺织制造",
+          "nameEn": "Textile Manufacturing",
+          "code": "BK2499",
+          "changePct": "-5.74%",
+          "leaderName": "卡尔普纺织",
+          "leaderTicker": "CULP",
+          "leaderChangePct": "+2.84%",
+          "breadth": {
+            "advancers": 1,
+            "decliners": 4,
+            "unchanged": 0
+          }
+        }
       ],
-      "error": "TimeoutError: Timeout 20000ms exceeded while waiting for event \"response\""
+      "missing": [],
+      "error": null
     },
     "concept": {
       "status": "ok",
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-16T09:41:25+08:00",
+      "fetchedAt": "2026-12-16T17:30:54+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -185,9 +254,9 @@
   "publicationGate": {
     "ready": true,
     "expected_session_date": "2026-12-15",
-    "checked_at": "2026-12-16T09:41:50+08:00",
-    "request_id": "ah-review-recovery-20261216-20261216093904",
-    "groups_sha256": "b9289710773276796ac47c7a063cfbfbd24fe930f2707115ac335391a7f47dea",
+    "checked_at": "2026-12-16T17:31:10+08:00",
+    "request_id": null,
+    "groups_sha256": "e2ee8de5fc69552c2da7165a6d908538ef6e83f4f1bddd5adee839556dede28d",
     "errors": []
   }
 }
