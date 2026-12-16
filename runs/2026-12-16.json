@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "run_id": "ah-20261216-20261216082814",
+  "run_id": "ah-review-recovery-20261216-20261216093904",
   "date": "2026-12-16",
-  "owner": "发布 MarketAhead A/H 早报",
+  "owner": "MarketAhead A/H 09:15 增量复核 recovery",
   "status": "running",
-  "stage": "rankings_refresh",
-  "started_at": "2026-12-16T08:28:14+08:00",
-  "heartbeat_at": "2026-12-16T08:28:14+08:00",
-  "lease_until": "2026-12-16T08:38:14+08:00",
+  "stage": "recovery_rankings_refresh",
+  "started_at": "2026-12-16T09:39:04+08:00",
+  "heartbeat_at": "2026-12-16T09:39:04+08:00",
+  "lease_until": "2026-12-16T09:49:04+08:00",
   "source_cutoff": null,
   "main_base_sha": "1cb143d74457f2e685e77ed4d91f9c70b2ada828",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -38,6 +38,9 @@
     },
     "rankings_refresh": {
       "started_at": "2026-12-16T08:28:14+08:00"
+    },
+    "recovery": {
+      "started_at": "2026-12-16T09:39:04+08:00"
     }
   },
   "checkpoints": {
@@ -54,6 +57,27 @@
     "lease": {
       "status": "passed",
       "completed_at": "2026-12-16T08:28:14+08:00"
+    },
+    "recovery_rule_read": {
+      "status": "passed",
+      "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "completed_at": "2026-12-16T09:39:04+08:00"
+    },
+    "recovery_lease": {
+      "status": "passed",
+      "completed_at": "2026-12-16T09:39:04+08:00",
+      "predecessor_lease_expired": true,
+      "main_today_entry": false
     }
-  }
+  },
+  "predecessor": {
+    "run_id": "ah-20261216-20261216082814",
+    "owner": "发布 MarketAhead A/H 早报",
+    "status": "running",
+    "stage": "rankings_refresh",
+    "heartbeat_at": "2026-12-16T08:28:14+08:00",
+    "lease_until": "2026-12-16T08:38:14+08:00",
+    "takeover_reason": "expired lease and no 2026-12-16 A/H entry on latest main"
+  },
+  "completed_at": null
 }
