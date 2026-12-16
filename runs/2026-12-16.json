@@ -4,10 +4,10 @@
   "date": "2026-12-16",
   "owner": "MarketAhead A/H 09:15 增量复核 recovery",
   "status": "running",
-  "stage": "recovery_validation",
+  "stage": "deployment_verification",
   "started_at": "2026-12-16T09:39:04+08:00",
-  "heartbeat_at": "2026-12-16T09:50:00+08:00",
-  "lease_until": "2026-12-16T10:00:00+08:00",
+  "heartbeat_at": "2026-12-16T09:54:00+08:00",
+  "lease_until": "2026-12-16T10:04:00+08:00",
   "source_cutoff": "2026-12-16T09:45:00+08:00",
   "main_base_sha": "12319ef9b8a261ebb497a5b9246ce90104106d49",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -93,7 +93,7 @@
     }
   },
   "pending_increment": [],
-  "published_commit": null,
+  "published_commit": "d15bc5dba30033c2b0576b80f65a1126f799e7b3",
   "error": null,
   "stage_timings": {
     "rule_read": {
@@ -119,7 +119,15 @@
       "completed_at": "2026-12-16T09:50:00+08:00"
     },
     "recovery_validation": {
-      "started_at": "2026-12-16T09:50:00+08:00"
+      "started_at": "2026-12-16T09:50:00+08:00",
+      "completed_at": "2026-12-16T09:54:00+08:00"
+    },
+    "atomic_publish": {
+      "started_at": "2026-12-16T09:53:00+08:00",
+      "completed_at": "2026-12-16T09:54:00+08:00"
+    },
+    "deployment_verification": {
+      "started_at": "2026-12-16T09:54:00+08:00"
     }
   },
   "checkpoints": {
@@ -191,6 +199,18 @@
         "manifest historical records exact preserved",
         "negative announcements kept as avoids",
         "rankings gate current and bottom5 gap disclosed"
+      ]
+    },
+    "atomic_publish": {
+      "status": "passed",
+      "completed_at": "2026-12-16T09:54:00+08:00",
+      "commit": "d15bc5dba30033c2b0576b80f65a1126f799e7b3",
+      "parent": "12319ef9b8a261ebb497a5b9246ce90104106d49",
+      "force": false,
+      "files": [
+        "index.html",
+        "history/data/2026-12-16.json",
+        "history/manifest.json"
       ]
     }
   },
