@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-16T09:48:00+08:00",
+  "generatedAt": "2026-12-16T20:33:00+08:00",
   "records": [
     {
       "date": "2026-12-16",
-      "title": "美股期货续跌压制A/H风险偏好，佳发教育获光芯片投资正反馈；协鑫与倍轻松回避",
-      "summary": "截至09:42 CST，上证、深成指、创业板、科创50和恒指分别跌约0.34%、0.44%、0.64%、0.69%和1.77%，美股三大期指跌0.35%—0.49%。佳发教育因参股光通信芯片公司早盘涨3.78%，获得初步价格确认；源杰科技17.8亿元订单仅获约0.85%反馈，长鑫回购、南亚新材扩产未获正价格确认。协鑫集成遭立案、倍轻松存在资金占用与潜在ST风险，明确回避。",
-      "updated": "2026-12-16 09:48 CST",
+      "title": "美股盘前：纳指期货涨近1%，MU、ORCL、TSLA与META领涨；NVDA盘前转弱",
+      "summary": "05:20 ET纳指100、标普500和道指期货分别涨0.96%、0.55%和0.15%，10年期收益率约4.84%。更晚盘前汇总显示MU、ORCL、TSLA和META分别涨2.89%、4.73%、3.62%和2.48%，但NVDA转跌0.36%；零售销售、PMI与Fed讲话仍可能改变科技反弹。",
+      "updated": "2026-12-16 20:33 CST",
       "types": [
-        "AH"
+        "AH",
+        "US"
       ],
       "file": "history/data/2026-12-16.json",
-      "title_en": "Falling US futures weigh on A/H risk appetite; Jiafa gains on an optical-chip investment while GCL SI and Breo remain avoids",
-      "summary_en": "At 09:42 CST, the Shanghai Composite, Shenzhen Component, ChiNext, STAR 50 and Hang Seng were down about 0.34%, 0.44%, 0.64%, 0.69% and 1.77%, while the three main US futures fell 0.35%–0.49%. Jiafa Education rose 3.78% after investing in an optical-chip company, giving the catalyst initial price confirmation. Yuanjie’s RMB1.78bn order drew only about a 0.85% response, while CXMT’s buyback and Nanya’s expansion lacked positive price confirmation. GCL SI’s investigation and Breo’s fund occupation keep both explicit avoids."
+      "title_en": "US premarket: Nasdaq futures rise nearly 1% as MU, ORCL, TSLA and META lead; NVDA turns weaker",
+      "summary_en": "At 05:20 ET, Nasdaq-100, S&P 500 and Dow futures gained 0.96%, 0.55% and 0.15%, with the 10-year yield near 4.84%. A later premarket summary showed MU, ORCL, TSLA and META up 2.89%, 4.73%, 3.62% and 2.48%, while NVDA slipped 0.36%. Retail sales, PMI and Fed commentary can still reshape the technology rebound."
     },
     {
       "date": "2026-12-15",
