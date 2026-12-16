@@ -4,28 +4,92 @@
   "date": "2026-12-16",
   "owner": "MarketAhead A/H 09:15 增量复核 recovery",
   "status": "running",
-  "stage": "recovery_research",
+  "stage": "recovery_generation",
   "started_at": "2026-12-16T09:39:04+08:00",
-  "heartbeat_at": "2026-12-16T09:41:00+08:00",
-  "lease_until": "2026-12-16T09:51:00+08:00",
-  "source_cutoff": null,
-  "main_base_sha": "1cb143d74457f2e685e77ed4d91f9c70b2ada828",
+  "heartbeat_at": "2026-12-16T09:46:00+08:00",
+  "lease_until": "2026-12-16T09:56:00+08:00",
+  "source_cutoff": "2026-12-16T09:45:00+08:00",
+  "main_base_sha": "12319ef9b8a261ebb497a5b9246ce90104106d49",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rankings": {
-      "status": "refresh_requested",
-      "snapshot_blob": "24014509d865047b6cfcd4fc7f36429cad78eec4",
-      "old_expected_session_date": "2026-12-14",
-      "required_expected_session_date": "2026-12-15",
-      "request_id": "ah-review-recovery-20261216-20261216093904",
-      "requested_at": "2026-12-16T09:40:00+08:00",
+      "status": "ready",
+      "snapshot_blob": "3e4862da2ccbba8bf6889db7aa95e184e7ecdf5b",
       "expected_session_date": "2026-12-15",
-      "request_commit": "577f70c2e67c4b26ba931a8a19478f58b25c511a"
+      "request_id": "ah-review-recovery-20261216-20261216093904",
+      "request_commit": "577f70c2e67c4b26ba931a8a19478f58b25c511a",
+      "refresh_main_commit": "12319ef9b8a261ebb497a5b9246ce90104106d49",
+      "checked_at": "2026-12-16T09:41:50+08:00",
+      "publication_gate_ready": true,
+      "industry_status": "partial",
+      "industry_missing": [
+        "bottom5"
+      ],
+      "concept_status": "ok"
     },
     "akshare": {
       "status": "passed",
       "blob": "d73ba8dc7aed7c9a68e145a9c769778a6fce12c0",
       "fetched_at": "2026-12-16T03:33:28+08:00"
+    },
+    "live_market": {
+      "observed_at": "2026-12-16T09:42:00+08:00",
+      "indices": {
+        "shanghai": {
+          "change_pct": -0.34
+        },
+        "shenzhen": {
+          "change_pct": -0.44
+        },
+        "chinext": {
+          "change_pct": -0.64
+        },
+        "star50": {
+          "change_pct": -0.69
+        },
+        "hang_seng": {
+          "change_pct": -1.77
+        }
+      },
+      "futures": {
+        "nasdaq100": {
+          "change_pct": -0.487
+        },
+        "sp500": {
+          "change_pct": -0.348
+        },
+        "dow": {
+          "change_pct": -0.382
+        }
+      },
+      "candidates": {
+        "yuanjie": {
+          "change_pct": 0.851
+        },
+        "jiafa": {
+          "change_pct": 3.777
+        },
+        "gcl_si": {
+          "change_pct": -0.985
+        },
+        "nanya": {
+          "change_pct": -0.894
+        },
+        "breo": {
+          "change_pct": -0.926
+        },
+        "cxmt": {
+          "change_pct": -0.571
+        }
+      }
+    },
+    "sources": {
+      "us_close": "https://finance.cnr.cn/gundong/20261216/t20261216_527464915.shtml",
+      "a_share_announcements": "https://finance.eastmoney.com/a/202612153761644347.html",
+      "morning_news": "https://www.news.cn/fortune/20261216/7340faec9c984367b28ba2643770e4b8/c.html",
+      "us_market_reuters": "https://www.fidelity.com/news/article/top-news/202612151657RTRSNEWSCOMBINED_L4N3ZN1RW_1",
+      "yuanjie_sse": "https://www.sse.com.cn/disclosure/listedinfo/announcement/",
+      "gcl_cninfo": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=002506"
     }
   },
   "pending_increment": [],
@@ -45,6 +109,13 @@
     },
     "recovery": {
       "started_at": "2026-12-16T09:39:04+08:00"
+    },
+    "recovery_research": {
+      "started_at": "2026-12-16T09:41:00+08:00",
+      "completed_at": "2026-12-16T09:46:00+08:00"
+    },
+    "recovery_generation": {
+      "started_at": "2026-12-16T09:46:00+08:00"
     }
   },
   "checkpoints": {
@@ -78,6 +149,21 @@
       "completed_at": "2026-12-16T09:40:30+08:00",
       "request_commit": "577f70c2e67c4b26ba931a8a19478f58b25c511a",
       "expected_session_date": "2026-12-15"
+    },
+    "recovery_rankings_gate": {
+      "status": "passed",
+      "completed_at": "2026-12-16T09:42:00+08:00",
+      "snapshot_blob": "3e4862da2ccbba8bf6889db7aa95e184e7ecdf5b",
+      "main_commit": "12319ef9b8a261ebb497a5b9246ce90104106d49",
+      "expected_session_date": "2026-12-15",
+      "industry_missing": [
+        "bottom5"
+      ]
+    },
+    "recovery_research": {
+      "status": "passed",
+      "completed_at": "2026-12-16T09:46:00+08:00",
+      "source_cutoff": "2026-12-16T09:45:00+08:00"
     }
   },
   "predecessor": {
