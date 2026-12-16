@@ -3,11 +3,11 @@
   "run_id": "ah-review-recovery-20261216-20261216093904",
   "date": "2026-12-16",
   "owner": "MarketAhead A/H 09:15 增量复核 recovery",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-16T09:39:04+08:00",
-  "heartbeat_at": "2026-12-16T09:54:00+08:00",
-  "lease_until": "2026-12-16T10:04:00+08:00",
+  "heartbeat_at": "2026-12-16T09:56:30+08:00",
+  "lease_until": "2026-12-16T09:56:30+08:00",
   "source_cutoff": "2026-12-16T09:45:00+08:00",
   "main_base_sha": "12319ef9b8a261ebb497a5b9246ce90104106d49",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -127,7 +127,8 @@
       "completed_at": "2026-12-16T09:54:00+08:00"
     },
     "deployment_verification": {
-      "started_at": "2026-12-16T09:54:00+08:00"
+      "started_at": "2026-12-16T09:54:00+08:00",
+      "completed_at": "2026-12-16T09:56:30+08:00"
     }
   },
   "checkpoints": {
@@ -212,6 +213,56 @@
         "history/data/2026-12-16.json",
         "history/manifest.json"
       ]
+    },
+    "remote_readback": {
+      "status": "passed",
+      "completed_at": "2026-12-16T09:55:00+08:00",
+      "main_head": "d15bc5dba30033c2b0576b80f65a1126f799e7b3",
+      "files": {
+        "index.html": "247ef0c4f723bb1f0131d6324b0987574a6f6ad0",
+        "history/data/2026-12-16.json": "ea32afdd5721f17e1261f6fdedee320fb3fe1513",
+        "history/manifest.json": "f85cd91d5b9fac2bd821a8239849b4fe1731d0f8"
+      },
+      "exact_match": true
+    },
+    "vercel_deployment": {
+      "status": "passed",
+      "completed_at": "2026-12-16T09:55:00+08:00",
+      "deployment_id": "dpl_4nFKU55K8x1DUWrPrHdZ384TJEMF",
+      "state": "READY",
+      "target": "production",
+      "git_commit": "d15bc5dba30033c2b0576b80f65a1126f799e7b3"
+    },
+    "production_machine_acceptance": {
+      "status": "passed",
+      "completed_at": "2026-12-16T09:56:00+08:00",
+      "urls": [
+        "https://premarketor.com/",
+        "https://premarketor.com/history/?date=2026-12-16",
+        "https://premarketor.com/history/data/2026-12-16.json",
+        "https://premarketor.com/history/manifest.json"
+      ],
+      "http_200": true,
+      "homepage_exact": true,
+      "day_json_exact": true,
+      "manifest_exact": true,
+      "history_shell_loaded": true,
+      "bilingual_nonempty": true,
+      "counts": {
+        "assets_each": 6,
+        "keywords_each": 10,
+        "major_news_each": 10,
+        "overnight_each": 3,
+        "stock_cards_each": 5,
+        "sector_tiles_each": 4,
+        "logic_steps_each": 4,
+        "risks_each": 4
+      },
+      "browser_auxiliary_check": "homepage visibly loaded 2026-12-16 09:48 CST A/H content"
+    },
+    "final": {
+      "status": "passed",
+      "completed_at": "2026-12-16T09:56:30+08:00"
     }
   },
   "predecessor": {
@@ -223,5 +274,5 @@
     "lease_until": "2026-12-16T08:38:14+08:00",
     "takeover_reason": "expired lease and no 2026-12-16 A/H entry on latest main"
   },
-  "completed_at": null
+  "completed_at": "2026-12-16T09:56:30+08:00"
 }
