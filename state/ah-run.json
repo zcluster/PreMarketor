@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "run_id": "ah-20261216-20261216082814",
+  "date": "2026-12-16",
+  "owner": "发布 MarketAhead A/H 早报",
+  "status": "running",
+  "stage": "research_and_rankings",
+  "started_at": "2026-12-16T08:28:14+08:00",
+  "heartbeat_at": "2026-12-16T08:32:50+08:00",
+  "lease_until": "2026-12-16T08:42:50+08:00",
+  "source_cutoff": null,
+  "main_base_sha": "1cb143d74457f2e685e77ed4d91f9c70b2ada828",
+  "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+  "evidence": {
+    "rankings": {
+      "status": "stale",
+      "snapshot_blob": "24014509d865047b6cfcd4fc7f36429cad78eec4",
+      "old_expected_session_date": "2026-12-14",
+      "required_expected_session_date": "2026-12-15"
+    },
+    "akshare": {
+      "status": "passed",
+      "blob": "d73ba8dc7aed7c9a68e145a9c769778a6fce12c0",
+      "fetched_at": "2026-12-16T03:33:28+08:00"
+    }
+  },
+  "pending_increment": [],
+  "published_commit": null,
+  "error": null,
+  "stage_timings": {
+    "rule_read": {
+      "started_at": "2026-12-16T08:26:50+08:00",
+      "completed_at": "2026-12-16T08:27:10+08:00"
+    },
+    "main_read": {
+      "started_at": "2026-12-16T08:27:10+08:00",
+      "completed_at": "2026-12-16T08:28:14+08:00"
+    },
+    "rankings_refresh": {
+      "started_at": "2026-12-16T08:28:14+08:00"
+    },
+    "research": {
+      "started_at": "2026-12-16T08:29:05+08:00"
+    }
+  },
+  "checkpoints": {
+    "rule_read": {
+      "status": "passed",
+      "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "completed_at": "2026-12-16T08:27:10+08:00"
+    },
+    "main_read": {
+      "status": "passed",
+      "head": "1cb143d74457f2e685e77ed4d91f9c70b2ada828",
+      "completed_at": "2026-12-16T08:28:14+08:00"
+    },
+    "lease": {
+      "status": "passed",
+      "completed_at": "2026-12-16T08:28:14+08:00"
+    },
+    "rankings_refresh": {
+      "status": "waiting",
+      "request_commit": "5eb770a4937c969f2c181feb3f983c625a529e8c",
+      "required_expected_session_date": "2026-12-15",
+      "checked_at": "2026-12-16T08:32:50+08:00"
+    }
+  }
+}
