@@ -4,10 +4,10 @@
   "date": "2026-12-17",
   "owner": "MarketAhead A/H 09:15 incremental review",
   "status": "running",
-  "stage": "main_update",
+  "stage": "deployment_verification",
   "started_at": "2026-12-17T09:50:00+08:00",
-  "heartbeat_at": "2026-12-17T10:08:00+08:00",
-  "lease_until": "2026-12-17T10:18:00+08:00",
+  "heartbeat_at": "2026-12-17T10:10:00+08:00",
+  "lease_until": "2026-12-17T10:20:00+08:00",
   "source_cutoff": "2026-12-17T08:40:13+08:00",
   "main_base_sha": "512b4ed4776c1ba25ded3d57ce9b800895887803",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -55,7 +55,7 @@
       "action": "update index and candidate confirmation"
     }
   ],
-  "published_commit": "76ea8a3e1ae306c2a9505171d145b25939949cd6",
+  "published_commit": "7c6e153605cb0bf6dda740d187cf26876f8a1546",
   "error": null,
   "stage_timings": {
     "rule_read": {
@@ -87,7 +87,11 @@
       "completed_at": "2026-12-17T10:08:00+08:00"
     },
     "main_update": {
-      "started_at": "2026-12-17T10:08:00+08:00"
+      "started_at": "2026-12-17T10:08:00+08:00",
+      "completed_at": "2026-12-17T10:10:00+08:00"
+    },
+    "deployment_verification": {
+      "started_at": "2026-12-17T10:10:00+08:00"
     }
   },
   "checkpoints": {
@@ -145,6 +149,11 @@
       "commit": "7c6e153605cb0bf6dda740d187cf26876f8a1546",
       "parent": "512b4ed4776c1ba25ded3d57ce9b800895887803",
       "completed_at": "2026-12-17T10:08:00+08:00"
+    },
+    "main_update": {
+      "status": "passed",
+      "commit": "7c6e153605cb0bf6dda740d187cf26876f8a1546",
+      "completed_at": "2026-12-17T10:10:00+08:00"
     }
   },
   "candidate_commit": "7c6e153605cb0bf6dda740d187cf26876f8a1546"
