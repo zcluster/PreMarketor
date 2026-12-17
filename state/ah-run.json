@@ -4,19 +4,21 @@
   "date": "2026-12-17",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "rankings_refresh",
+  "stage": "generation",
   "started_at": "2026-12-17T08:34:42+08:00",
-  "heartbeat_at": "2026-12-17T08:34:42+08:00",
-  "lease_until": "2026-12-17T08:44:42+08:00",
+  "heartbeat_at": "2026-12-17T08:36:30+08:00",
+  "lease_until": "2026-12-17T08:46:30+08:00",
   "source_cutoff": null,
   "main_base_sha": "bc26fb41b525b8665b6d151985ae7549b9f3af33",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rankings": {
-      "status": "stale",
-      "snapshot_blob": "cc20fc9869b5a9a8037c594b4bb0127e088b0c1a",
-      "old_expected_session_date": "2026-12-15",
-      "required_expected_session_date": "2026-12-16"
+      "status": "passed",
+      "snapshot_blob": "fb4ee4d52a5f114cc49da9d161fa09c6a6b6b251",
+      "expected_session_date": "2026-12-16",
+      "request_id": "ah-20261217-20261217083442",
+      "attempted_at": "2026-12-17T08:35:54+08:00",
+      "request_commit": "7e435c3a661b740438415ffb5717d880884e0723"
     },
     "akshare": {
       "status": "passed",
@@ -37,7 +39,14 @@
       "completed_at": "2026-12-17T08:34:42+08:00"
     },
     "rankings_refresh": {
-      "started_at": "2026-12-17T08:34:42+08:00"
+      "started_at": "2026-12-17T08:34:42+08:00",
+      "completed_at": "2026-12-17T08:36:30+08:00"
+    },
+    "research": {
+      "started_at": "2026-12-17T08:35:05+08:00"
+    },
+    "generation": {
+      "started_at": "2026-12-17T08:36:30+08:00"
     }
   },
   "checkpoints": {
@@ -54,6 +63,10 @@
     "lease": {
       "status": "passed",
       "completed_at": "2026-12-17T08:34:42+08:00"
+    },
+    "rankings_refresh": {
+      "status": "passed",
+      "completed_at": "2026-12-17T08:36:30+08:00"
     }
   }
 }
