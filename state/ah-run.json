@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "run_id": "ah-20261217-20261217083442",
+  "run_id": "ah-review-20261217-0950",
   "date": "2026-12-17",
-  "owner": "发布 MarketAhead A/H 早报",
-  "status": "published",
-  "stage": "published",
-  "started_at": "2026-12-17T08:34:42+08:00",
-  "heartbeat_at": "2026-12-17T08:44:49+08:00",
-  "lease_until": "2026-12-17T08:44:49+08:00",
+  "owner": "MarketAhead A/H 09:15 incremental review",
+  "status": "running",
+  "stage": "generation",
+  "started_at": "2026-12-17T09:50:00+08:00",
+  "heartbeat_at": "2026-12-17T09:50:00+08:00",
+  "lease_until": "2026-12-17T10:00:00+08:00",
   "source_cutoff": "2026-12-17T08:40:13+08:00",
-  "main_base_sha": "b46763469a6bdb51c7265c75989fcd3b6eee09e9",
+  "main_base_sha": "76ea8a3e1ae306c2a9505171d145b25939949cd6",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rankings": {
@@ -32,128 +32,67 @@
       "archive": "https://premarketor.com/history/?date=2026-12-17"
     }
   },
-  "pending_increment": [],
+  "pending_increment": [
+    {
+      "event": "行云科技约4.7亿元算力服务器合同",
+      "first_available_at": "2026-12-16T19:15:06+08:00",
+      "material": true,
+      "source": "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900018896&stockCode=300209",
+      "action": "replace omitted headline and add conditional-watch card"
+    },
+    {
+      "event": "建研院要约收购复牌后跌停反馈",
+      "first_available_at": "2026-12-17T09:30:00+08:00",
+      "material": true,
+      "source": "https://www.sse.com.cn/disclosure/listedinfo/announcement/",
+      "action": "add avoid card and risk update"
+    },
+    {
+      "event": "开盘反馈",
+      "first_available_at": "2026-12-17T09:44:00+08:00",
+      "material": true,
+      "source": "https://push2.eastmoney.com/",
+      "action": "update index and candidate confirmation"
+    }
+  ],
   "published_commit": "76ea8a3e1ae306c2a9505171d145b25939949cd6",
   "error": null,
   "stage_timings": {
     "rule_read": {
-      "started_at": "2026-12-17T08:33:32+08:00",
-      "completed_at": "2026-12-17T08:34:00+08:00"
+      "started_at": "2026-12-17T09:40:40+08:00",
+      "completed_at": "2026-12-17T09:41:20+08:00"
     },
     "main_read": {
-      "started_at": "2026-12-17T08:34:00+08:00",
-      "completed_at": "2026-12-17T08:34:42+08:00"
-    },
-    "rankings_refresh": {
-      "started_at": "2026-12-17T08:34:42+08:00",
-      "completed_at": "2026-12-17T08:36:30+08:00"
+      "started_at": "2026-12-17T09:41:20+08:00",
+      "completed_at": "2026-12-17T09:43:00+08:00"
     },
     "research": {
-      "started_at": "2026-12-17T08:35:05+08:00",
-      "completed_at": "2026-12-17T08:40:13+08:00"
+      "started_at": "2026-12-17T09:43:00+08:00",
+      "completed_at": "2026-12-17T09:50:00+08:00"
     },
     "generation": {
-      "started_at": "2026-12-17T08:36:30+08:00",
-      "completed_at": "2026-12-17T08:40:13+08:00"
-    },
-    "translation": {
-      "started_at": "2026-12-17T08:38:00+08:00",
-      "completed_at": "2026-12-17T08:40:13+08:00"
-    },
-    "hard_validation": {
-      "started_at": "2026-12-17T08:40:13+08:00",
-      "completed_at": "2026-12-17T08:41:25+08:00"
-    },
-    "candidate_commit": {
-      "started_at": "2026-12-17T08:41:25+08:00",
-      "completed_at": "2026-12-17T08:42:25+08:00"
-    },
-    "main_update": {
-      "started_at": "2026-12-17T08:42:25+08:00",
-      "completed_at": "2026-12-17T08:43:05+08:00"
-    },
-    "deployment_verification": {
-      "started_at": "2026-12-17T08:43:05+08:00",
-      "completed_at": "2026-12-17T08:44:49+08:00"
-    },
-    "total_seconds": 677
+      "started_at": "2026-12-17T09:50:00+08:00"
+    }
   },
   "checkpoints": {
     "rule_read": {
       "status": "passed",
       "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-      "completed_at": "2026-12-17T08:34:00+08:00"
+      "completed_at": "2026-12-17T09:41:20+08:00"
     },
     "main_read": {
       "status": "passed",
-      "head": "bc26fb41b525b8665b6d151985ae7549b9f3af33",
-      "completed_at": "2026-12-17T08:34:42+08:00"
+      "head": "76ea8a3e1ae306c2a9505171d145b25939949cd6",
+      "completed_at": "2026-12-17T09:43:00+08:00"
     },
     "lease": {
-      "status": "passed",
-      "completed_at": "2026-12-17T08:34:42+08:00"
+      "status": "pending"
     },
-    "rankings_refresh": {
+    "incremental_diff": {
       "status": "passed",
-      "completed_at": "2026-12-17T08:36:30+08:00"
-    },
-    "generation": {
-      "status": "passed",
-      "completed_at": "2026-12-17T08:40:13+08:00",
-      "news_count": 11,
-      "stock_cards": 3
-    },
-    "translation": {
-      "status": "passed",
-      "completed_at": "2026-12-17T08:40:13+08:00"
-    },
-    "hard_validation": {
-      "status": "passed",
-      "completed_at": "2026-12-17T08:41:25+08:00",
-      "checks": {
-        "news_count": 11,
-        "stock_cards": 3,
-        "bilingual": true,
-        "rankings_gate": true,
-        "us_markers_byte_protected": true,
-        "archive_non_empty": true,
-        "manifest_top": true
-      }
-    },
-    "rules_reread": {
-      "status": "passed",
-      "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-      "completed_at": "2026-12-17T08:41:25+08:00"
-    },
-    "candidate_commit": {
-      "status": "passed",
-      "commit": "76ea8a3e1ae306c2a9505171d145b25939949cd6",
-      "parent": "b46763469a6bdb51c7265c75989fcd3b6eee09e9",
-      "completed_at": "2026-12-17T08:42:25+08:00"
-    },
-    "main_update": {
-      "status": "passed",
-      "commit": "76ea8a3e1ae306c2a9505171d145b25939949cd6",
-      "completed_at": "2026-12-17T08:43:05+08:00"
-    },
-    "deployment_verification": {
-      "status": "passed",
-      "completed_at": "2026-12-17T08:44:49+08:00",
-      "production": {
-        "homepage_http": 200,
-        "history_http": 200,
-        "archive_json_http": 200,
-        "manifest_http": 200,
-        "homepage_cards": 3,
-        "bilingual": true,
-        "rankings_current": true,
-        "us_preserved": true
-      }
-    },
-    "terminal": {
-      "status": "published",
-      "completed_at": "2026-12-17T08:44:49+08:00"
+      "completed_at": "2026-12-17T09:50:00+08:00",
+      "material_items": 3
     }
   },
-  "candidate_commit": "76ea8a3e1ae306c2a9505171d145b25939949cd6"
+  "candidate_commit": null
 }
