@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-16T17:30:54+08:00",
+  "attemptedAt": "2026-12-17T08:35:54+08:00",
   "status": "ok",
   "groups": {
     "industry": {
@@ -9,7 +9,7 @@
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-16T17:30:54+08:00",
+      "fetchedAt": "2026-12-17T08:35:54+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -17,144 +17,144 @@
       },
       "top": [
         {
-          "name": "专业REITs",
-          "nameEn": "REIT - Specialty",
-          "code": "BK2482",
-          "changePct": "+2.12%",
-          "leaderName": "Power REIT",
-          "leaderTicker": "PW",
-          "leaderChangePct": "+14.51%",
+          "name": "计算机硬件",
+          "nameEn": "Computer Hardware",
+          "code": "BK2492",
+          "changePct": "+8.71%",
+          "leaderName": "Everpure",
+          "leaderTicker": "P",
+          "leaderChangePct": "+11.88%",
           "breadth": {
-            "advancers": 10,
-            "decliners": 12,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "博彩",
-          "nameEn": "Gambling",
-          "code": "BK2094",
-          "changePct": "+2.09%",
-          "leaderName": "Flutter Entertainment",
-          "leaderTicker": "FLUT",
-          "leaderChangePct": "+5.14%",
-          "breadth": {
-            "advancers": 6,
-            "decliners": 8,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "独立电力生产商",
-          "nameEn": "Utilities - Independent Power Producers",
-          "code": "BK2462",
-          "changePct": "+1.93%",
-          "leaderName": "Digi Power X",
-          "leaderTicker": "DGXX",
-          "leaderChangePct": "+2.93%",
-          "breadth": {
-            "advancers": 7,
-            "decliners": 2,
+            "advancers": 21,
+            "decliners": 23,
             "unchanged": 1
           }
         },
         {
-          "name": "应用软件",
-          "nameEn": "Software - Application",
-          "code": "BK2470",
-          "changePct": "+1.68%",
-          "leaderName": "Blaize Holdings",
-          "leaderTicker": "BZAI",
-          "leaderChangePct": "+155.97%",
+          "name": "电子元件",
+          "nameEn": "Electronic Components",
+          "code": "BK2072",
+          "changePct": "+6.36%",
+          "leaderName": "捷普科技",
+          "leaderTicker": "JBL",
+          "leaderChangePct": "+20.99%",
           "breadth": {
-            "advancers": 67,
-            "decliners": 158,
-            "unchanged": 13
+            "advancers": 31,
+            "decliners": 11,
+            "unchanged": 1
           }
         },
         {
-          "name": "基础设施运营",
-          "nameEn": "Infrastructure Operations",
-          "code": "BK2477",
-          "changePct": "+0.88%",
-          "leaderName": "Mobile Infrastructure",
-          "leaderTicker": "BEEP",
-          "leaderChangePct": "+0.88%",
+          "name": "电气设备及零件",
+          "nameEn": "Electrical Equipment & Parts",
+          "code": "BK2493",
+          "changePct": "+5.91%",
+          "leaderName": "Fluence Energy",
+          "leaderTicker": "FLNC",
+          "leaderChangePct": "+16.14%",
           "breadth": {
-            "advancers": 1,
+            "advancers": 33,
+            "decliners": 22,
+            "unchanged": 2
+          }
+        },
+        {
+          "name": "半导体设备与材料",
+          "nameEn": "Semiconductor Equipment & Materials",
+          "code": "BK2016",
+          "changePct": "+5.84%",
+          "leaderName": "Ichor Holdings",
+          "leaderTicker": "ICHR",
+          "leaderChangePct": "+18.51%",
+          "breadth": {
+            "advancers": 31,
             "decliners": 0,
             "unchanged": 0
+          }
+        },
+        {
+          "name": "半导体",
+          "nameEn": "Semiconductors",
+          "code": "BK2015",
+          "changePct": "+5.38%",
+          "leaderName": "Cerebras Systems",
+          "leaderTicker": "CBRS",
+          "leaderChangePct": "+17.11%",
+          "breadth": {
+            "advancers": 61,
+            "decliners": 5,
+            "unchanged": 2
           }
         }
       ],
       "bottom": [
         {
-          "name": "奢侈品",
-          "nameEn": "Luxury Goods",
-          "code": "BK2276",
-          "changePct": "-3.19%",
-          "leaderName": "复朗集团",
-          "leaderTicker": "LANV",
-          "leaderChangePct": "+5.94%",
-          "breadth": {
-            "advancers": 3,
-            "decliners": 7,
-            "unchanged": 1
-          }
-        },
-        {
-          "name": "杂货店",
-          "nameEn": "Grocery Stores",
-          "code": "BK2095",
-          "changePct": "-3.34%",
-          "leaderName": "Grocery Outlet",
-          "leaderTicker": "GO",
-          "leaderChangePct": "+4.33%",
-          "breadth": {
-            "advancers": 5,
-            "decliners": 8,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "房地产开发",
-          "nameEn": "Real Estate - Development",
-          "code": "BK2511",
-          "changePct": "-3.39%",
-          "leaderName": "Lead Real Estate",
-          "leaderTicker": "LRE",
-          "leaderChangePct": "+4.83%",
-          "breadth": {
-            "advancers": 2,
-            "decliners": 11,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "汽车零件",
-          "nameEn": "Auto Parts",
-          "code": "BK2055",
-          "changePct": "-4.10%",
-          "leaderName": "禾赛",
-          "leaderTicker": "HSAI",
-          "leaderChangePct": "+8.21%",
-          "breadth": {
-            "advancers": 12,
-            "decliners": 43,
-            "unchanged": 1
-          }
-        },
-        {
-          "name": "纺织制造",
-          "nameEn": "Textile Manufacturing",
-          "code": "BK2499",
-          "changePct": "-5.74%",
-          "leaderName": "卡尔普纺织",
-          "leaderTicker": "CULP",
-          "leaderChangePct": "+2.84%",
+          "name": "医药零售",
+          "nameEn": "Pharmaceutical Retailers",
+          "code": "BK2092",
+          "changePct": "-2.65%",
+          "leaderName": "Ridgetech",
+          "leaderTicker": "RDGT",
+          "leaderChangePct": "+3.79%",
           "breadth": {
             "advancers": 1,
             "decliners": 4,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "白银",
+          "nameEn": "Silver",
+          "code": "BK2093",
+          "changePct": "-2.84%",
+          "leaderName": "Endeavour Silver",
+          "leaderTicker": "EXK",
+          "leaderChangePct": "+16.27%",
+          "breadth": {
+            "advancers": 3,
+            "decliners": 4,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "酒店与旅馆REITs",
+          "nameEn": "REIT - Hotel & Motel",
+          "code": "BK2475",
+          "changePct": "-2.85%",
+          "leaderName": "InnSuites Hospitality Trust",
+          "leaderTicker": "IHT",
+          "leaderChangePct": "-0.89%",
+          "breadth": {
+            "advancers": 0,
+            "decliners": 14,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "度假村与赌场",
+          "nameEn": "Resorts & Casinos",
+          "code": "BK2046",
+          "changePct": "-3.15%",
+          "leaderName": "新濠影汇",
+          "leaderTicker": "MSC",
+          "leaderChangePct": "+1.48%",
+          "breadth": {
+            "advancers": 1,
+            "decliners": 16,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "商业设备和用品",
+          "nameEn": "Business Equipment & Supplies",
+          "code": "BK2509",
+          "changePct": "-3.49%",
+          "leaderName": "ACCO Brands",
+          "leaderTicker": "ACCO",
+          "leaderChangePct": "-0.22%",
+          "breadth": {
+            "advancers": 0,
+            "decliners": 6,
             "unchanged": 0
           }
         }
@@ -167,7 +167,7 @@
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-16T17:30:54+08:00",
+      "fetchedAt": "2026-12-17T08:35:54+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -176,72 +176,72 @@
       },
       "top": [
         {
-          "name": "激光雷达概念",
-          "nameEn": "Lidar Technology",
-          "code": "BK2539",
-          "changePct": "+2.07%",
-          "leaderName": "禾赛",
-          "leaderTicker": "HSAI",
-          "leaderChangePct": "+8.21%",
-          "breadth": {
-            "advancers": 1,
-            "decliners": 6,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "网络安全概念",
-          "nameEn": "Cybersecurity",
-          "code": "BK2570",
-          "changePct": "+1.89%",
-          "leaderName": "Cloudflare",
-          "leaderTicker": "NET",
-          "leaderChangePct": "+10.27%",
-          "breadth": {
-            "advancers": 14,
-            "decliners": 11,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "体育博彩",
-          "nameEn": "Sports Betting",
-          "code": "BK23588",
-          "changePct": "+1.55%",
-          "leaderName": "Flutter Entertainment",
-          "leaderTicker": "FLUT",
-          "leaderChangePct": "+5.14%",
-          "breadth": {
-            "advancers": 4,
-            "decliners": 3,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "白银概念",
-          "nameEn": "Silver Concept",
-          "code": "BK24035",
-          "changePct": "+1.16%",
-          "leaderName": "Wheaton Precious Metals",
-          "leaderTicker": "WPM",
-          "leaderChangePct": "+1.96%",
+          "name": "存储概念",
+          "nameEn": "Data storage stock",
+          "code": "BK23925",
+          "changePct": "+9.01%",
+          "leaderName": "闪迪",
+          "leaderTicker": "SNDK",
+          "leaderChangePct": "+11.87%",
           "breadth": {
             "advancers": 7,
+            "decliners": 0,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "功率半导体",
+          "nameEn": "Power semiconductor",
+          "code": "BK24212",
+          "changePct": "+5.77%",
+          "leaderName": "意法半导体",
+          "leaderTicker": "STM",
+          "leaderChangePct": "+9.71%",
+          "breadth": {
+            "advancers": 24,
             "decliners": 1,
             "unchanged": 0
           }
         },
         {
-          "name": "英伟达持仓概念",
-          "nameEn": "NVIDIA Portfolio",
-          "code": "BK20882",
-          "changePct": "+1.12%",
-          "leaderName": "CoreWeave",
-          "leaderTicker": "CRWV",
-          "leaderChangePct": "+4.27%",
+          "name": "储能概念股",
+          "nameEn": "Energy Storage Concept",
+          "code": "BK23939",
+          "changePct": "+5.68%",
+          "leaderName": "Fluence Energy",
+          "leaderTicker": "FLNC",
+          "leaderChangePct": "+16.14%",
           "breadth": {
-            "advancers": 3,
-            "decliners": 5,
+            "advancers": 6,
+            "decliners": 1,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "光伏太阳能",
+          "nameEn": "Solar Power",
+          "code": "BK2450",
+          "changePct": "+5.11%",
+          "leaderName": "阿特斯太阳能",
+          "leaderTicker": "CSIQ",
+          "leaderChangePct": "+8.51%",
+          "breadth": {
+            "advancers": 11,
+            "decliners": 1,
+            "unchanged": 3
+          }
+        },
+        {
+          "name": "OLED概念",
+          "nameEn": "OLED Technology",
+          "code": "BK2448",
+          "changePct": "+5.01%",
+          "leaderName": "MagnaChip Semiconductor",
+          "leaderTicker": "MX",
+          "leaderChangePct": "+6.67%",
+          "breadth": {
+            "advancers": 4,
+            "decliners": 0,
             "unchanged": 0
           }
         }
@@ -253,10 +253,10 @@
   },
   "publicationGate": {
     "ready": true,
-    "expected_session_date": "2026-12-15",
-    "checked_at": "2026-12-16T17:31:10+08:00",
-    "request_id": null,
-    "groups_sha256": "e2ee8de5fc69552c2da7165a6d908538ef6e83f4f1bddd5adee839556dede28d",
+    "expected_session_date": "2026-12-16",
+    "checked_at": "2026-12-17T08:36:10+08:00",
+    "request_id": "ah-20261217-20261217083442",
+    "groups_sha256": "afdd6f2e3c849c2fb4c4c6a6ed66ca73baf7c98aaf92a4028b5144664e20c225",
     "errors": []
   }
 }
