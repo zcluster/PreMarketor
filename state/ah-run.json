@@ -3,12 +3,12 @@
   "run_id": "ah-review-20261217-0950",
   "date": "2026-12-17",
   "owner": "MarketAhead A/H 09:15 incremental review",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-17T09:50:00+08:00",
-  "heartbeat_at": "2026-12-17T10:10:00+08:00",
-  "lease_until": "2026-12-17T10:20:00+08:00",
-  "source_cutoff": "2026-12-17T08:40:13+08:00",
+  "heartbeat_at": "2026-12-17T10:15:00+08:00",
+  "lease_until": "2026-12-17T10:15:00+08:00",
+  "source_cutoff": "2026-12-17T09:50:00+08:00",
   "main_base_sha": "512b4ed4776c1ba25ded3d57ce9b800895887803",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -27,34 +27,26 @@
     },
     "production": {
       "status": "passed",
-      "verified_at": "2026-12-17T08:44:49+08:00",
+      "verified_at": "2026-12-17T10:15:00+08:00",
+      "deployment": "dpl_2eH5tDkciUAZrk5ME85LAQvP6qsS",
       "homepage": "https://premarketor.com/",
-      "archive": "https://premarketor.com/history/?date=2026-12-17"
+      "archive": "https://premarketor.com/history/?date=2026-12-17",
+      "archive_json": "https://premarketor.com/history/data/2026-12-17.json"
+    },
+    "incremental_review": {
+      "status": "passed",
+      "first_run_cutoff": "2026-12-17T08:40:13+08:00",
+      "review_cutoff": "2026-12-17T09:50:00+08:00",
+      "material_items": 3,
+      "published_items": 3,
+      "opening_quote_at": "2026-12-17T09:44:00+08:00",
+      "rankings_status": "partial",
+      "rankings_missing": [
+        "industry.bottom5"
+      ]
     }
   },
-  "pending_increment": [
-    {
-      "event": "行云科技约4.7亿元算力服务器合同",
-      "first_available_at": "2026-12-16T19:15:06+08:00",
-      "material": true,
-      "source": "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900018896&stockCode=300209",
-      "action": "replace omitted headline and add conditional-watch card"
-    },
-    {
-      "event": "建研院要约收购复牌后跌停反馈",
-      "first_available_at": "2026-12-17T09:30:00+08:00",
-      "material": true,
-      "source": "https://www.sse.com.cn/disclosure/listedinfo/announcement/",
-      "action": "add avoid card and risk update"
-    },
-    {
-      "event": "开盘反馈",
-      "first_available_at": "2026-12-17T09:44:00+08:00",
-      "material": true,
-      "source": "https://push2.eastmoney.com/",
-      "action": "update index and candidate confirmation"
-    }
-  ],
+  "pending_increment": [],
   "published_commit": "7c6e153605cb0bf6dda740d187cf26876f8a1546",
   "error": null,
   "stage_timings": {
@@ -91,8 +83,10 @@
       "completed_at": "2026-12-17T10:10:00+08:00"
     },
     "deployment_verification": {
-      "started_at": "2026-12-17T10:10:00+08:00"
-    }
+      "started_at": "2026-12-17T10:10:00+08:00",
+      "completed_at": "2026-12-17T10:15:00+08:00"
+    },
+    "total_seconds": 2060
   },
   "checkpoints": {
     "rule_read": {
@@ -154,6 +148,28 @@
       "status": "passed",
       "commit": "7c6e153605cb0bf6dda740d187cf26876f8a1546",
       "completed_at": "2026-12-17T10:10:00+08:00"
+    },
+    "deployment_verification": {
+      "status": "passed",
+      "completed_at": "2026-12-17T10:15:00+08:00",
+      "production": {
+        "homepage_http": 200,
+        "history_http": 200,
+        "archive_json_http": 200,
+        "manifest_http": 200,
+        "homepage_cards": 5,
+        "archive_cards": 5,
+        "news_count": 12,
+        "bilingual": true,
+        "rankings_current": true,
+        "rankings_partial_disclosed": true,
+        "us_preserved": true,
+        "remote_readback_exact": true
+      }
+    },
+    "terminal": {
+      "status": "published",
+      "completed_at": "2026-12-17T10:15:00+08:00"
     }
   },
   "candidate_commit": "7c6e153605cb0bf6dda740d187cf26876f8a1546"
