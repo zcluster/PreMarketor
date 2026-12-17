@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17T08:40:13+08:00",
+  "generatedAt": "2026-12-17T09:50:00+08:00",
   "records": [
     {
       "date": "2026-12-17",
-      "title": "美股芯片反弹改善A/H情绪，但本地广度偏弱；兆易创新、厦钨新能条件关注，协鑫集成回避",
-      "summary": "隔夜标普500、纳指和道指分别涨1.17%、1.48%和0.43%，存储概念+9.01%、半导体+5.38%；但12月16日A股仅1513家上涨、3943家下跌。兆易创新与厦钨新能因增持/回购及正面价格反馈列为条件关注，协鑫集成因信披立案且跌9.95%明确回避。",
-      "updated": "2026-12-17 08:40 CST",
+      "title": "开盘分化验证科技映射：兆易、厦钨、行云走强；建研院与协鑫集成跌停回避",
+      "summary": "09:44 CST上证、深成指和创业板分别涨0.16%、0.67%和0.96%，恒指跌0.82%、恒生科技跌0.26%。兆易创新、厦钨新能和行云科技获正反馈；建研院复牌跌10.02%、协鑫集成跌9.94%，维持回避。",
+      "updated": "2026-12-17 09:50 CST",
       "types": [
         "AH"
       ],
       "file": "history/data/2026-12-17.json",
-      "title_en": "US chip rebound supports A/H sentiment, but weak local breadth calls for selectivity; GigaDevice and XTC New Energy on conditional watch, GCL SI avoid",
-      "summary_en": "The S&P 500, Nasdaq and Dow rose 1.17%, 1.48% and 0.43%, while storage gained 9.01% and semiconductors 5.38%. Yet only 1,513 A shares advanced versus 3,943 decliners on Dec. 16. GigaDevice and XTC New Energy are conditional watches on share-purchase/buyback evidence and positive feedback; GCL System Integration is an explicit avoid after a disclosure investigation and a 9.95% drop."
+      "title_en": "Opening divergence validates mainland technology: GigaDevice, XTC and Xingyun rise; Jiangsu Institute and GCL SI hit limit-down",
+      "summary_en": "At 09:44 CST, Shanghai, Shenzhen and ChiNext rose 0.16%, 0.67% and 0.96%, while Hang Seng fell 0.82% and Hang Seng Tech 0.26%. GigaDevice, XTC and Xingyun showed positive feedback; Jiangsu Institute fell 10.02% after resuming and GCL SI 9.94%, both explicit avoids."
     },
     {
       "date": "2026-12-16",
