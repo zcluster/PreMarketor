@@ -3,11 +3,11 @@
   "run_id": "ah-20261217-20261217083442",
   "date": "2026-12-17",
   "owner": "发布 MarketAhead A/H 早报",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "published",
   "started_at": "2026-12-17T08:34:42+08:00",
-  "heartbeat_at": "2026-12-17T08:43:05+08:00",
-  "lease_until": "2026-12-17T08:53:05+08:00",
+  "heartbeat_at": "2026-12-17T08:44:49+08:00",
+  "lease_until": "2026-12-17T08:44:49+08:00",
   "source_cutoff": "2026-12-17T08:40:13+08:00",
   "main_base_sha": "b46763469a6bdb51c7265c75989fcd3b6eee09e9",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -24,6 +24,12 @@
       "status": "passed",
       "blob": "6854fd8721248d907f5f5c1e97941cc513be6f69",
       "fetched_at": "2026-12-16T19:45:00+08:00"
+    },
+    "production": {
+      "status": "passed",
+      "verified_at": "2026-12-17T08:44:49+08:00",
+      "homepage": "https://premarketor.com/",
+      "archive": "https://premarketor.com/history/?date=2026-12-17"
     }
   },
   "pending_increment": [],
@@ -67,8 +73,10 @@
       "completed_at": "2026-12-17T08:43:05+08:00"
     },
     "deployment_verification": {
-      "started_at": "2026-12-17T08:43:05+08:00"
-    }
+      "started_at": "2026-12-17T08:43:05+08:00",
+      "completed_at": "2026-12-17T08:44:49+08:00"
+    },
+    "total_seconds": 677
   },
   "checkpoints": {
     "rule_read": {
@@ -127,6 +135,24 @@
       "status": "passed",
       "commit": "76ea8a3e1ae306c2a9505171d145b25939949cd6",
       "completed_at": "2026-12-17T08:43:05+08:00"
+    },
+    "deployment_verification": {
+      "status": "passed",
+      "completed_at": "2026-12-17T08:44:49+08:00",
+      "production": {
+        "homepage_http": 200,
+        "history_http": 200,
+        "archive_json_http": 200,
+        "manifest_http": 200,
+        "homepage_cards": 3,
+        "bilingual": true,
+        "rankings_current": true,
+        "us_preserved": true
+      }
+    },
+    "terminal": {
+      "status": "published",
+      "completed_at": "2026-12-17T08:44:49+08:00"
     }
   },
   "candidate_commit": "76ea8a3e1ae306c2a9505171d145b25939949cd6"
