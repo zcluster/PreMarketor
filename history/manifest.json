@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-17T09:50:00+08:00",
+  "generatedAt": "2026-12-17T20:27:00+08:00",
   "records": [
     {
       "date": "2026-12-17",
-      "title": "开盘分化验证科技映射：兆易、厦钨、行云走强；建研院与协鑫集成跌停回避",
-      "summary": "09:44 CST上证、深成指和创业板分别涨0.16%、0.67%和0.96%，恒指跌0.82%、恒生科技跌0.26%。兆易创新、厦钨新能和行云科技获正反馈；建研院复牌跌10.02%、协鑫集成跌9.94%，维持回避。",
-      "updated": "2026-12-17 09:50 CST",
+      "title": "美股盘前：芯片反弹推动纳指期货涨1.76%，AMD、INTC与MU走强；美光财报待考",
+      "summary": "06:35 ET道指、标普500和纳指100期货分别涨0.45%、1.13%和1.76%，芯片反弹领涨；AMD、INTC、MU与AVGO分别涨3.4%、3.0%、2.7%和1.74%。MU盘后财报及80%的1月加息定价决定反弹能否延续。",
+      "updated": "2026-12-17 20:27 CST",
       "types": [
-        "AH"
+        "AH",
+        "US"
       ],
       "file": "history/data/2026-12-17.json",
-      "title_en": "Opening divergence validates mainland technology: GigaDevice, XTC and Xingyun rise; Jiangsu Institute and GCL SI hit limit-down",
-      "summary_en": "At 09:44 CST, Shanghai, Shenzhen and ChiNext rose 0.16%, 0.67% and 0.96%, while Hang Seng fell 0.82% and Hang Seng Tech 0.26%. GigaDevice, XTC and Xingyun showed positive feedback; Jiangsu Institute fell 10.02% after resuming and GCL SI 9.94%, both explicit avoids."
+      "title_en": "US premarket: Chip rebound lifts Nasdaq futures 1.76% as AMD, INTC and MU strengthen; Micron earnings loom",
+      "summary_en": "At 06:35 ET, Dow, S&P 500 and Nasdaq-100 futures rose 0.45%, 1.13% and 1.76%, led by a chip rebound; AMD, INTC, MU and AVGO gained 3.4%, 3.0%, 2.7% and 1.74%. Micron's after-hours report and an 80% priced chance of a January rate hike will test whether the rebound can last."
     },
     {
       "date": "2026-12-16",
@@ -951,5 +952,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-15 09:28 CST"
+  "updated": "2026-12-17 20:27 CST"
 }
