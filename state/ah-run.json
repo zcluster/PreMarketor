@@ -4,10 +4,10 @@
   "date": "2026-12-17",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "stage": "candidate_commit",
+  "stage": "main_update",
   "started_at": "2026-12-17T08:34:42+08:00",
-  "heartbeat_at": "2026-12-17T08:41:25+08:00",
-  "lease_until": "2026-12-17T08:51:25+08:00",
+  "heartbeat_at": "2026-12-17T08:42:25+08:00",
+  "lease_until": "2026-12-17T08:52:25+08:00",
   "source_cutoff": "2026-12-17T08:40:13+08:00",
   "main_base_sha": "b46763469a6bdb51c7265c75989fcd3b6eee09e9",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -59,7 +59,11 @@
       "completed_at": "2026-12-17T08:41:25+08:00"
     },
     "candidate_commit": {
-      "started_at": "2026-12-17T08:41:25+08:00"
+      "started_at": "2026-12-17T08:41:25+08:00",
+      "completed_at": "2026-12-17T08:42:25+08:00"
+    },
+    "main_update": {
+      "started_at": "2026-12-17T08:42:25+08:00"
     }
   },
   "checkpoints": {
@@ -108,6 +112,13 @@
       "status": "passed",
       "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
       "completed_at": "2026-12-17T08:41:25+08:00"
+    },
+    "candidate_commit": {
+      "status": "passed",
+      "commit": "76ea8a3e1ae306c2a9505171d145b25939949cd6",
+      "parent": "b46763469a6bdb51c7265c75989fcd3b6eee09e9",
+      "completed_at": "2026-12-17T08:42:25+08:00"
     }
-  }
+  },
+  "candidate_commit": "76ea8a3e1ae306c2a9505171d145b25939949cd6"
 }
