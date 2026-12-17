@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-15T20:33:00+08:00",
+  "generatedAt": "2026-12-16T20:33:00+08:00",
   "records": [
+    {
+      "date": "2026-12-16",
+      "title": "美股盘前：纳指期货涨近1%，MU、ORCL、TSLA与META领涨；NVDA盘前转弱",
+      "summary": "05:20 ET纳指100、标普500和道指期货分别涨0.96%、0.55%和0.15%，10年期收益率约4.84%。更晚盘前汇总显示MU、ORCL、TSLA和META分别涨2.89%、4.73%、3.62%和2.48%，但NVDA转跌0.36%；零售销售、PMI与Fed讲话仍可能改变科技反弹。",
+      "updated": "2026-12-16 20:33 CST",
+      "types": [
+        "AH",
+        "US"
+      ],
+      "file": "history/data/2026-12-16.json",
+      "title_en": "US premarket: Nasdaq futures rise nearly 1% as MU, ORCL, TSLA and META lead; NVDA turns weaker",
+      "summary_en": "At 05:20 ET, Nasdaq-100, S&P 500 and Dow futures gained 0.96%, 0.55% and 0.15%, with the 10-year yield near 4.84%. A later premarket summary showed MU, ORCL, TSLA and META up 2.89%, 4.73%, 3.62% and 2.48%, while NVDA slipped 0.36%. Retail sales, PMI and Fed commentary can still reshape the technology rebound."
+    },
     {
       "date": "2026-12-15",
       "title": "美股盘前：Oracle强劲财报推动期指普涨，NET、MU与AVGO同步获正反馈",
