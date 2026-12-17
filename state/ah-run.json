@@ -4,10 +4,10 @@
   "date": "2026-12-17",
   "owner": "MarketAhead A/H 09:15 incremental review",
   "status": "running",
-  "stage": "candidate_commit",
+  "stage": "main_update",
   "started_at": "2026-12-17T09:50:00+08:00",
-  "heartbeat_at": "2026-12-17T10:03:00+08:00",
-  "lease_until": "2026-12-17T10:13:00+08:00",
+  "heartbeat_at": "2026-12-17T10:08:00+08:00",
+  "lease_until": "2026-12-17T10:18:00+08:00",
   "source_cutoff": "2026-12-17T08:40:13+08:00",
   "main_base_sha": "512b4ed4776c1ba25ded3d57ce9b800895887803",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -83,7 +83,11 @@
       "completed_at": "2026-12-17T10:03:00+08:00"
     },
     "candidate_commit": {
-      "started_at": "2026-12-17T10:03:00+08:00"
+      "started_at": "2026-12-17T10:03:00+08:00",
+      "completed_at": "2026-12-17T10:08:00+08:00"
+    },
+    "main_update": {
+      "started_at": "2026-12-17T10:08:00+08:00"
     }
   },
   "checkpoints": {
@@ -135,7 +139,13 @@
       "status": "passed",
       "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
       "completed_at": "2026-12-17T10:02:00+08:00"
+    },
+    "candidate_commit": {
+      "status": "passed",
+      "commit": "7c6e153605cb0bf6dda740d187cf26876f8a1546",
+      "parent": "512b4ed4776c1ba25ded3d57ce9b800895887803",
+      "completed_at": "2026-12-17T10:08:00+08:00"
     }
   },
-  "candidate_commit": null
+  "candidate_commit": "7c6e153605cb0bf6dda740d187cf26876f8a1546"
 }
