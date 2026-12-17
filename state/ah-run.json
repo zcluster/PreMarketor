@@ -1,91 +1,59 @@
 {
   "schemaVersion": 1,
-  "run_id": "ah-20261216-20261216082814",
-  "date": "2026-12-16",
+  "run_id": "ah-20261217-20261217083442",
+  "date": "2026-12-17",
   "owner": "发布 MarketAhead A/H 早报",
-  "status": "blocked",
+  "status": "running",
   "stage": "rankings_refresh",
-  "started_at": "2026-12-16T08:28:14+08:00",
-  "heartbeat_at": "2026-12-16T08:37:22+08:00",
-  "lease_until": "2026-12-16T08:37:22+08:00",
+  "started_at": "2026-12-17T08:34:42+08:00",
+  "heartbeat_at": "2026-12-17T08:34:42+08:00",
+  "lease_until": "2026-12-17T08:44:42+08:00",
   "source_cutoff": null,
-  "main_base_sha": "1cb143d74457f2e685e77ed4d91f9c70b2ada828",
+  "main_base_sha": "bc26fb41b525b8665b6d151985ae7549b9f3af33",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rankings": {
-      "status": "blocked",
-      "snapshot_blob": "24014509d865047b6cfcd4fc7f36429cad78eec4",
-      "attempted_at": "2026-12-15T23:26:54+08:00",
-      "old_expected_session_date": "2026-12-14",
-      "required_expected_session_date": "2026-12-15",
-      "publication_gate_request_id": null,
-      "request_commit": "5eb770a4937c969f2c181feb3f983c625a529e8c",
-      "request_branch": "codex/us-rankings-refresh",
-      "request_written_at": "2026-12-16T08:29:42+08:00",
-      "workflow_state": "active",
-      "matching_workflow_run": false,
-      "latest_observed_request_run_sha": "e670af6db1d900750e81bbd9bd16f231a3b3427a"
+      "status": "stale",
+      "snapshot_blob": "cc20fc9869b5a9a8037c594b4bb0127e088b0c1a",
+      "old_expected_session_date": "2026-12-15",
+      "required_expected_session_date": "2026-12-16"
     },
     "akshare": {
       "status": "passed",
-      "blob": "d73ba8dc7aed7c9a68e145a9c769778a6fce12c0",
-      "fetched_at": "2026-12-16T03:33:28+08:00"
+      "blob": "6854fd8721248d907f5f5c1e97941cc513be6f69",
+      "fetched_at": "2026-12-16T19:45:00+08:00"
     }
   },
-  "pending_increment": [
-    {
-      "type": "research",
-      "status": "available_for_09_15_recovery",
-      "cutoff": "2026-12-16T08:37:22+08:00",
-      "summary": "Fresh overnight US close, domestic policy, industry and company-announcement evidence collected; no content commit created because the rankings hard gate failed."
-    }
-  ],
+  "pending_increment": [],
   "published_commit": null,
-  "error": {
-    "stage": "rankings_refresh",
-    "code": "rankings_not_ready",
-    "message": "The on-demand request was written atomically, but no matching GitHub Actions run appeared within 8 minutes. main data/us-rankings-latest.json remained at expected_session_date 2026-12-14 with request_id null, so the required 2026-12-15 US cash-session rows were not ready.",
-    "recoverable_stage": "09:15 review: verify the refresh workflow trigger and reuse a matching current snapshot if it arrives",
-    "occurred_at": "2026-12-16T08:37:22+08:00"
-  },
+  "error": null,
   "stage_timings": {
     "rule_read": {
-      "started_at": "2026-12-16T08:26:50+08:00",
-      "completed_at": "2026-12-16T08:27:10+08:00"
+      "started_at": "2026-12-17T08:33:32+08:00",
+      "completed_at": "2026-12-17T08:34:00+08:00"
     },
     "main_read": {
-      "started_at": "2026-12-16T08:27:10+08:00",
-      "completed_at": "2026-12-16T08:28:14+08:00"
+      "started_at": "2026-12-17T08:34:00+08:00",
+      "completed_at": "2026-12-17T08:34:42+08:00"
     },
     "rankings_refresh": {
-      "started_at": "2026-12-16T08:28:14+08:00",
-      "completed_at": "2026-12-16T08:37:22+08:00"
-    },
-    "research": {
-      "started_at": "2026-12-16T08:29:05+08:00",
-      "completed_at": "2026-12-16T08:37:22+08:00"
+      "started_at": "2026-12-17T08:34:42+08:00"
     }
   },
   "checkpoints": {
     "rule_read": {
       "status": "passed",
       "blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-      "completed_at": "2026-12-16T08:27:10+08:00"
+      "completed_at": "2026-12-17T08:34:00+08:00"
     },
     "main_read": {
       "status": "passed",
-      "head": "1cb143d74457f2e685e77ed4d91f9c70b2ada828",
-      "completed_at": "2026-12-16T08:28:14+08:00"
+      "head": "bc26fb41b525b8665b6d151985ae7549b9f3af33",
+      "completed_at": "2026-12-17T08:34:42+08:00"
     },
     "lease": {
       "status": "passed",
-      "completed_at": "2026-12-16T08:28:14+08:00"
-    },
-    "rankings_refresh": {
-      "status": "blocked",
-      "checked_at": "2026-12-16T08:37:22+08:00",
-      "wait_seconds": 497,
-      "reason": "No matching action run; snapshot gate remained stale"
+      "completed_at": "2026-12-17T08:34:42+08:00"
     }
   }
 }
