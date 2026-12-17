@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-16T20:33:00+08:00",
+  "generatedAt": "2026-12-17T08:40:13+08:00",
   "records": [
+    {
+      "date": "2026-12-17",
+      "title": "美股芯片反弹改善A/H情绪，但本地广度偏弱；兆易创新、厦钨新能条件关注，协鑫集成回避",
+      "summary": "隔夜标普500、纳指和道指分别涨1.17%、1.48%和0.43%，存储概念+9.01%、半导体+5.38%；但12月16日A股仅1513家上涨、3943家下跌。兆易创新与厦钨新能因增持/回购及正面价格反馈列为条件关注，协鑫集成因信披立案且跌9.95%明确回避。",
+      "updated": "2026-12-17 08:40 CST",
+      "types": [
+        "AH"
+      ],
+      "file": "history/data/2026-12-17.json",
+      "title_en": "US chip rebound supports A/H sentiment, but weak local breadth calls for selectivity; GigaDevice and XTC New Energy on conditional watch, GCL SI avoid",
+      "summary_en": "The S&P 500, Nasdaq and Dow rose 1.17%, 1.48% and 0.43%, while storage gained 9.01% and semiconductors 5.38%. Yet only 1,513 A shares advanced versus 3,943 decliners on Dec. 16. GigaDevice and XTC New Energy are conditional watches on share-purchase/buyback evidence and positive feedback; GCL System Integration is an explicit avoid after a disclosure investigation and a 9.95% drop."
+    },
     {
       "date": "2026-12-16",
       "title": "美股盘前：纳指期货涨近1%，MU、ORCL、TSLA与META领涨；NVDA盘前转弱",
