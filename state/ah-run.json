@@ -4,10 +4,10 @@
   "date": "2026-12-17",
   "owner": "MarketAhead A/H 09:15 incremental review",
   "status": "running",
-  "stage": "generation",
+  "stage": "hard_validation",
   "started_at": "2026-12-17T09:50:00+08:00",
-  "heartbeat_at": "2026-12-17T09:50:00+08:00",
-  "lease_until": "2026-12-17T10:00:00+08:00",
+  "heartbeat_at": "2026-12-17T09:56:00+08:00",
+  "lease_until": "2026-12-17T10:06:00+08:00",
   "source_cutoff": "2026-12-17T08:40:13+08:00",
   "main_base_sha": "76ea8a3e1ae306c2a9505171d145b25939949cd6",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -71,7 +71,15 @@
       "completed_at": "2026-12-17T09:50:00+08:00"
     },
     "generation": {
-      "started_at": "2026-12-17T09:50:00+08:00"
+      "started_at": "2026-12-17T09:50:00+08:00",
+      "completed_at": "2026-12-17T09:56:00+08:00"
+    },
+    "translation": {
+      "started_at": "2026-12-17T09:53:00+08:00",
+      "completed_at": "2026-12-17T09:56:00+08:00"
+    },
+    "hard_validation": {
+      "started_at": "2026-12-17T09:56:00+08:00"
     }
   },
   "checkpoints": {
@@ -86,12 +94,23 @@
       "completed_at": "2026-12-17T09:43:00+08:00"
     },
     "lease": {
-      "status": "pending"
+      "status": "passed",
+      "completed_at": "2026-12-17T09:50:00+08:00"
     },
     "incremental_diff": {
       "status": "passed",
       "completed_at": "2026-12-17T09:50:00+08:00",
       "material_items": 3
+    },
+    "generation": {
+      "status": "passed",
+      "completed_at": "2026-12-17T09:56:00+08:00",
+      "news_count": 12,
+      "stock_cards": 5
+    },
+    "translation": {
+      "status": "passed",
+      "completed_at": "2026-12-17T09:56:00+08:00"
     }
   },
   "candidate_commit": null
