@@ -1,13 +1,13 @@
 {
   "run_id": "ah-20261218-20261218083500",
   "owner": "发布 MarketAhead A/H 早报",
-  "status": "running",
-  "lease_until": "2026-12-18T09:07:00+08:00",
-  "heartbeat_at": "2026-12-18T08:57:00+08:00",
+  "status": "published",
+  "lease_until": "2026-12-18T08:59:00+08:00",
+  "heartbeat_at": "2026-12-18T08:59:00+08:00",
   "source_cutoff": "2026-12-18T08:35:00+08:00",
   "main_base_sha": "c023dbb9085da94824bfda40e911f4b797a9bbc8",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "stage": "deployment_verification",
+  "stage": "published",
   "evidence": {
     "rules": {
       "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -221,6 +221,36 @@
         "EPSM": "+13.60%",
         "PTIV": "+32.82%"
       }
+    },
+    "production": {
+      "verified_at": "2026-12-18T08:59:00+08:00",
+      "urls": {
+        "home": "https://premarketor.com/",
+        "history": "https://premarketor.com/history/?date=2026-12-18",
+        "json": "https://premarketor.com/history/data/2026-12-18.json",
+        "manifest": "https://premarketor.com/history/manifest.json"
+      },
+      "http_statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "exact_home": true,
+      "exact_archive_json": true,
+      "exact_manifest": true,
+      "remote_files": [
+        "index.html",
+        "history/data/2026-12-18.json",
+        "history/manifest.json"
+      ],
+      "checks": {
+        "bilingual": true,
+        "news": 11,
+        "cards": 5,
+        "rankings_rows": 15,
+        "us_markers_unchanged": true
+      }
     }
   },
   "pending_increment": [],
@@ -277,6 +307,22 @@
       "requests": 3,
       "retries": 0,
       "cache_hits": 0
+    },
+    "deployment_verification": {
+      "started_at": "2026-12-18T08:57:00+08:00",
+      "completed_at": "2026-12-18T08:59:00+08:00",
+      "requests": 9,
+      "retries": 0,
+      "cache_hits": 0
+    },
+    "total": {
+      "started_at": "2026-12-18T08:34:50+08:00",
+      "completed_at": "2026-12-18T08:59:00+08:00",
+      "wall_seconds": 1450,
+      "requests": 39,
+      "retries": 0,
+      "cache_hits": 16
     }
-  }
+  },
+  "error": null
 }
