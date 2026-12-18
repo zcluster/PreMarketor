@@ -2,12 +2,12 @@
   "run_id": "ah-20261218-20261218083500",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "lease_until": "2026-12-18T08:45:00+08:00",
-  "heartbeat_at": "2026-12-18T08:35:00+08:00",
+  "lease_until": "2026-12-18T08:50:00+08:00",
+  "heartbeat_at": "2026-12-18T08:40:00+08:00",
   "source_cutoff": "2026-12-18T08:35:00+08:00",
   "main_base_sha": "500733dd2d73605fc602c4850cb390ae0fe262c7",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "stage": "baseline_read",
+  "stage": "generation",
   "evidence": {
     "rules": {
       "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -17,9 +17,47 @@
       "main_sha": "500733dd2d73605fc602c4850cb390ae0fe262c7",
       "read_at": "2026-12-18T08:35:00+08:00"
     },
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261217_1410678.html",
+        "published": "2026-12-17",
+        "role": "domestic_policy"
+      },
+      {
+        "url": "https://www.safe.gov.cn/internet_app/search?COLLCC=2243208118&order=releasetime&p=1",
+        "published": "2026-12-17",
+        "role": "domestic_policy"
+      },
+      {
+        "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/?productId=605358",
+        "published": "2026-12-18",
+        "role": "company_announcement"
+      },
+      {
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
+        "published": "2026-12-17",
+        "role": "overnight_markets"
+      },
+      {
+        "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
+        "published": "2026-12-17",
+        "role": "geopolitics_energy"
+      }
+    ],
     "coverage_reconciliation": [],
-    "major_theme_decisions": []
+    "major_theme_decisions": [],
+    "rankings": {
+      "snapshot_sha": "b2be3de34445db6a820be55e3d4482c983ea2419",
+      "stale_expected_session_date": "2026-12-16",
+      "required_session_date": "2026-12-17",
+      "request_commit": "edc10eee90256614bcb3ab7084ba71fa8d1f7385",
+      "requested_at": "2026-12-18T08:36:00+08:00"
+    },
+    "akshare": {
+      "sha": "1799efd9722b0ad9ca6df7eeab0b5eb4e8c49292",
+      "fetched_at": "2026-12-17T13:53:56+08:00",
+      "market_phase": "intraday_snapshot"
+    }
   },
   "pending_increment": [],
   "published_commit": null,
@@ -29,6 +67,12 @@
       "started_at": "2026-12-18T08:34:50+08:00",
       "completed_at": "2026-12-18T08:35:00+08:00",
       "requests": 9,
+      "retries": 0,
+      "cache_hits": 0
+    },
+    "external_research": {
+      "started_at": "2026-12-18T08:36:00+08:00",
+      "requests": 6,
       "retries": 0,
       "cache_hits": 0
     }
