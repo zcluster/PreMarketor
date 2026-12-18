@@ -2,12 +2,12 @@
   "run_id": "ah-20261218-20261218083500",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "lease_until": "2026-12-18T08:50:00+08:00",
-  "heartbeat_at": "2026-12-18T08:40:00+08:00",
+  "lease_until": "2026-12-18T08:57:00+08:00",
+  "heartbeat_at": "2026-12-18T08:47:00+08:00",
   "source_cutoff": "2026-12-18T08:35:00+08:00",
   "main_base_sha": "500733dd2d73605fc602c4850cb390ae0fe262c7",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "stage": "generation",
+  "stage": "hard_validation",
   "evidence": {
     "rules": {
       "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -44,19 +44,175 @@
         "role": "geopolitics_energy"
       }
     ],
-    "coverage_reconciliation": [],
-    "major_theme_decisions": [],
+    "coverage_reconciliation": [
+      {
+        "event": "核电零碳电力证书",
+        "first_available": "2026-12-17",
+        "discovery": "国家发改委首页/财经早报",
+        "primary": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261217_1410678.html",
+        "impact": "核电运营/碳足迹",
+        "importance": "high",
+        "included": true
+      },
+      {
+        "event": "核技术应用产业发展指导意见",
+        "first_available": "2026-12-17",
+        "discovery": "中国证券报/四大报摘要",
+        "primary": "https://www.caea.gov.cn/n6760339/n6760347/c10827940/content.html",
+        "impact": "核技术设备/材料/半导体",
+        "importance": "high",
+        "included": true
+      },
+      {
+        "event": "华秦科技1.56亿元合同",
+        "first_available": "2026-12-17 after close",
+        "discovery": "中财网晚间公告",
+        "primary": "https://www.sse.com.cn/disclosure/listedinfo/announcement/?productId=605358",
+        "impact": "航空发动机材料",
+        "importance": "high",
+        "included": true
+      },
+      {
+        "event": "博迈科18-23亿元FPSO合同",
+        "first_available": "2026-12-17 17:08 CST",
+        "discovery": "中财网/中证网",
+        "primary": "https://www.sse.com.cn/disclosure/listedinfo/announcement/?productId=605358",
+        "impact": "海工油服",
+        "importance": "high",
+        "included": true
+      },
+      {
+        "event": "中国电建增持贷款支持",
+        "first_available": "2026-12-17 21:32 CST",
+        "discovery": "中财网晚间公告",
+        "primary": "SSE company filing mirrored in discovery source",
+        "impact": "基建/股东增持",
+        "importance": "medium",
+        "included": true
+      },
+      {
+        "event": "AI KV Cache存储需求",
+        "first_available": "2026-12-17 22:32 CST",
+        "discovery": "中国证券报中证快报",
+        "primary": "Samsung AISFC technical statement via CSJ",
+        "impact": "存储/服务器",
+        "importance": "high",
+        "included": true
+      },
+      {
+        "event": "海兰信警示函",
+        "first_available": "2026-12-17",
+        "discovery": "财联社A股公告速递",
+        "primary": "https://www.csrc.gov.cn/beijing/c105547/c7678099/content.shtml",
+        "impact": "海洋信息/治理风险",
+        "importance": "medium",
+        "included": true
+      }
+    ],
+    "major_theme_decisions": [
+      {
+        "theme": "半导体/CPU/IDC",
+        "ranking_rows": [
+          "半导体 +9.06%",
+          "计算机硬件 +7.98%",
+          "半导体设备与材料 +6.48%",
+          "CPU概念 +11.41%",
+          "IDC概念 +11.05%"
+        ],
+        "candidate": "中兴通讯 000063/00763",
+        "decision": "conditional_watch",
+        "reason": "direct computing and telecom exposure plus R&D financing; 5% discounted H-share issue and Micron post-close decline require confirmation",
+        "quote_gap": "A/H current quote unavailable",
+        "confirm": "both markets absorb dilution and rise on volume",
+        "invalidate": "high-volume weakness"
+      },
+      {
+        "theme": "基础设施/电气设备",
+        "ranking_rows": [
+          "基础设施运营 +6.43%",
+          "电气设备及零件 +5.74%"
+        ],
+        "candidate": "中国电建 601669",
+        "decision": "conditional_watch",
+        "reason": "shareholder purchase financing improves executability but actual purchases pending",
+        "quote_gap": "current quote unavailable",
+        "confirm": "actual purchase progress and sector strength",
+        "invalidate": "plan delay or failed rally"
+      },
+      {
+        "theme": "SOL/ETH储备",
+        "ranking_rows": [
+          "SOL储备 +10.39%",
+          "以太坊储备 +9.63%"
+        ],
+        "candidate": null,
+        "decision": "no_candidate",
+        "reason": "no reliable direct A/H listed treasury exposure verified; do not use pure sentiment proxy",
+        "quote_gap": "not applicable",
+        "confirm": "verified direct balance-sheet exposure",
+        "invalidate": "theme reverses"
+      },
+      {
+        "theme": "激光雷达",
+        "ranking_rows": [
+          "激光雷达 +9.37%"
+        ],
+        "candidate": "速腾聚创 02498",
+        "decision": "conditional_watch",
+        "reason": "official interim report confirms direct LiDAR business; HK quote unavailable",
+        "quote_gap": "current quote unavailable",
+        "confirm": "volume-backed HK strength",
+        "invalidate": "HK sector divergence"
+      },
+      {
+        "theme": "油价/海工",
+        "ranking_rows": [
+          "news: oil about +4%"
+        ],
+        "candidate": "博迈科 603727",
+        "decision": "conditional_watch",
+        "reason": "large FPSO contract but award and start notice conditions outstanding",
+        "quote_gap": "current quote unavailable",
+        "confirm": "formal effectiveness and volume",
+        "invalidate": "no start notice or oil reversal"
+      }
+    ],
     "rankings": {
-      "snapshot_sha": "b2be3de34445db6a820be55e3d4482c983ea2419",
-      "stale_expected_session_date": "2026-12-16",
+      "snapshot_sha": "7ce575d02ab7e530bb04e12d3fd48170983affcf",
+      "attempted_at": "2026-12-18T08:38:27+08:00",
       "required_session_date": "2026-12-17",
-      "request_commit": "edc10eee90256614bcb3ab7084ba71fa8d1f7385",
-      "requested_at": "2026-12-18T08:36:00+08:00"
+      "request_id": "ah-20261218-20261218083500",
+      "gate_ready": true,
+      "industry_rows": 5,
+      "industry_bottom_missing": "source timeout",
+      "concept_rows": 5
     },
     "akshare": {
       "sha": "1799efd9722b0ad9ca6df7eeab0b5eb4e8c49292",
       "fetched_at": "2026-12-17T13:53:56+08:00",
       "market_phase": "intraday_snapshot"
+    },
+    "runtime_us": {
+      "captured_at": "2026-12-18T08:43:00+08:00",
+      "proxy_latest_trades": {
+        "QQQ": "+4.45% @ 08:24 CST",
+        "SPY": "+3.28% @ 08:25 CST",
+        "DIA": "+2.26% @ 08:19 CST"
+      },
+      "delay": "minutes unavailable; feed does not isolate after-hours return",
+      "representatives": {
+        "WOLF": "+36.60%",
+        "BGIN": "+24.53%",
+        "ASYS": "+17.77%",
+        "BEEP": "+5.85%",
+        "XPON": "+62.00%",
+        "ARM": "+12.78%",
+        "NVDA": "+11.90%",
+        "UPXI": "+19.85%",
+        "PPCB": "+20.39%",
+        "MVIS": "+13.08%"
+      },
+      "conclusion": "confirmation"
     }
   },
   "pending_increment": [],
@@ -74,7 +230,15 @@
       "started_at": "2026-12-18T08:36:00+08:00",
       "requests": 6,
       "retries": 0,
-      "cache_hits": 0
+      "cache_hits": 0,
+      "completed_at": "2026-12-18T08:43:00+08:00"
+    },
+    "generation_translation": {
+      "started_at": "2026-12-18T08:43:00+08:00",
+      "completed_at": "2026-12-18T08:47:00+08:00",
+      "requests": 0,
+      "retries": 0,
+      "cache_hits": 10
     }
   }
 }
