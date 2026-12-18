@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-17T20:27:00+08:00",
+  "generatedAt": "2026-12-18T08:50:00+08:00",
   "records": [
+    {
+      "date": "2026-12-18",
+      "title": "芯片与IDC强势映射提振科技风险偏好，油价上行与融资稀释约束追高",
+      "summary": "隔夜纳指上涨逾4%，半导体、CPU与IDC板块领涨；国内核电与核技术政策、华秦科技和博迈科合同构成结构线索。运行时代理仍偏强，但油价上涨、合同生效条件及融资稀释要求以开盘量价确认。",
+      "updated": "2026-12-18 08:50 CST",
+      "types": [
+        "AH"
+      ],
+      "file": "history/data/2026-12-18.json",
+      "title_en": "Chip and data-center strength lifts tech appetite, while higher oil and dilution risks cap chasing",
+      "summary_en": "The Nasdaq rose more than 4% as semiconductors, CPUs and data centers led. Domestic nuclear-policy support and new contracts at Hua Qin Technology and Bomesc Offshore Engineering provide selective A/H catalysts, but higher oil, contract conditions and dilution risks require price confirmation."
+    },
     {
       "date": "2026-12-17",
       "title": "美股盘前：芯片反弹推动纳指期货涨1.76%，AMD、INTC与MU走强；美光财报待考",
