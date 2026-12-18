@@ -2,12 +2,12 @@
   "run_id": "ah-20261218-20261218083500",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "lease_until": "2026-12-18T08:57:00+08:00",
-  "heartbeat_at": "2026-12-18T08:47:00+08:00",
+  "lease_until": "2026-12-18T09:02:00+08:00",
+  "heartbeat_at": "2026-12-18T08:52:00+08:00",
   "source_cutoff": "2026-12-18T08:35:00+08:00",
-  "main_base_sha": "500733dd2d73605fc602c4850cb390ae0fe262c7",
+  "main_base_sha": "c023dbb9085da94824bfda40e911f4b797a9bbc8",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "stage": "hard_validation",
+  "stage": "candidate_commit",
   "evidence": {
     "rules": {
       "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -178,14 +178,15 @@
       }
     ],
     "rankings": {
-      "snapshot_sha": "7ce575d02ab7e530bb04e12d3fd48170983affcf",
-      "attempted_at": "2026-12-18T08:38:27+08:00",
+      "snapshot_sha": "2d17f81383fca0cb797a3bc1c45a7e12ba7ef38c",
+      "attempted_at": "2026-12-18T08:39:51+08:00",
       "required_session_date": "2026-12-17",
-      "request_id": "ah-20261218-20261218083500",
+      "request_id": null,
       "gate_ready": true,
-      "industry_rows": 5,
-      "industry_bottom_missing": "source timeout",
-      "concept_rows": 5
+      "source": "eligible concurrent scheduled snapshot",
+      "industry_rows": 10,
+      "concept_rows": 5,
+      "status": "ok"
     },
     "akshare": {
       "sha": "1799efd9722b0ad9ca6df7eeab0b5eb4e8c49292",
@@ -212,7 +213,14 @@
         "PPCB": "+20.39%",
         "MVIS": "+13.08%"
       },
-      "conclusion": "confirmation"
+      "conclusion": "top groups confirmation; bottom sectors versus positive leaders divergence",
+      "bottom_representatives": {
+        "ZTG": "+11.62%",
+        "DFH": "+11.28%",
+        "CLW": "+5.98%",
+        "EPSM": "+13.60%",
+        "PTIV": "+32.82%"
+      }
     }
   },
   "pending_increment": [],
@@ -239,6 +247,22 @@
       "requests": 0,
       "retries": 0,
       "cache_hits": 10
+    },
+    "hard_validation": {
+      "started_at": "2026-12-18T08:47:00+08:00",
+      "completed_at": "2026-12-18T08:52:00+08:00",
+      "requests": 7,
+      "retries": 0,
+      "cache_hits": 6,
+      "results": {
+        "marker_only": true,
+        "us_markers_unchanged": true,
+        "bilingual_dom_parity": true,
+        "news_count": 11,
+        "stock_cards": 5,
+        "ranking_rows": 15,
+        "archive_render": true
+      }
     }
   }
 }
