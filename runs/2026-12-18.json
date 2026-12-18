@@ -1,13 +1,13 @@
 {
-  "run_id": "ah-20261218-20261218083500",
-  "owner": "发布 MarketAhead A/H 早报",
-  "status": "published",
-  "lease_until": "2026-12-18T08:59:00+08:00",
-  "heartbeat_at": "2026-12-18T08:59:00+08:00",
+  "run_id": "ah-review-20261218-094700",
+  "owner": "MarketAhead A/H 09:15增量复核",
+  "status": "running",
+  "lease_until": "2026-12-18T09:57:00+08:00",
+  "heartbeat_at": "2026-12-18T09:47:00+08:00",
   "source_cutoff": "2026-12-18T08:35:00+08:00",
-  "main_base_sha": "c023dbb9085da94824bfda40e911f4b797a9bbc8",
+  "main_base_sha": "17e3f0edaf1feef0bf754c6a7ebff4dd963502fd",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "stage": "published",
+  "stage": "incremental_research",
   "evidence": {
     "rules": {
       "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -251,11 +251,39 @@
         "rankings_rows": 15,
         "us_markers_unchanged": true
       }
+    },
+    "incremental_review": {
+      "started_at": "2026-12-18T09:47:00+08:00",
+      "source_cutoff": "2026-12-18T08:35:00+08:00",
+      "open_snapshot": {
+        "captured_at": "2026-12-18T09:46:00+08:00",
+        "indices": {
+          "上证指数": "+0.68%",
+          "深证成指": "+0.94%",
+          "恒生指数": "+1.24%"
+        },
+        "candidates": {
+          "华秦科技 688281": "+1.69%",
+          "博迈科 603727": "+5.32%",
+          "中国电建 601669": "+0.22%",
+          "中兴通讯 000063": "+1.49%",
+          "中兴通讯 00763": "+2.28%",
+          "速腾聚创 02498": "+3.60%"
+        },
+        "source": "Eastmoney public quote API"
+      }
     }
   },
-  "pending_increment": [],
+  "pending_increment": [
+    {
+      "event": "09:46 CST开盘量价确认",
+      "first_available": "2026-12-18T09:46:00+08:00",
+      "materiality": "candidate",
+      "reason": "博迈科+5.32%、速腾聚创+3.60%、中兴A/H同步上涨，且沪深港三大指数均为正；需完成来源与正文一致性复核后判断是否发布"
+    }
+  ],
   "published_commit": "17e3f0edaf1feef0bf754c6a7ebff4dd963502fd",
-  "candidate_commit": "17e3f0edaf1feef0bf754c6a7ebff4dd963502fd",
+  "candidate_commit": null,
   "stage_timings": {
     "rules_and_baseline": {
       "started_at": "2026-12-18T08:34:50+08:00",
@@ -315,13 +343,11 @@
       "retries": 0,
       "cache_hits": 0
     },
-    "total": {
-      "started_at": "2026-12-18T08:34:50+08:00",
-      "completed_at": "2026-12-18T08:59:00+08:00",
-      "wall_seconds": 1450,
-      "requests": 39,
+    "incremental_review": {
+      "started_at": "2026-12-18T09:47:00+08:00",
+      "requests": 5,
       "retries": 0,
-      "cache_hits": 16
+      "cache_hits": 4
     }
   },
   "error": null
