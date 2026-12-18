@@ -2,12 +2,12 @@
   "run_id": "ah-20261218-20261218083500",
   "owner": "发布 MarketAhead A/H 早报",
   "status": "running",
-  "lease_until": "2026-12-18T09:02:00+08:00",
-  "heartbeat_at": "2026-12-18T08:52:00+08:00",
+  "lease_until": "2026-12-18T09:05:00+08:00",
+  "heartbeat_at": "2026-12-18T08:55:00+08:00",
   "source_cutoff": "2026-12-18T08:35:00+08:00",
   "main_base_sha": "c023dbb9085da94824bfda40e911f4b797a9bbc8",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "stage": "candidate_commit",
+  "stage": "main_ref_update",
   "evidence": {
     "rules": {
       "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -225,7 +225,7 @@
   },
   "pending_increment": [],
   "published_commit": null,
-  "candidate_commit": null,
+  "candidate_commit": "17e3f0edaf1feef0bf754c6a7ebff4dd963502fd",
   "stage_timings": {
     "rules_and_baseline": {
       "started_at": "2026-12-18T08:34:50+08:00",
@@ -263,6 +263,13 @@
         "ranking_rows": 15,
         "archive_render": true
       }
+    },
+    "candidate_commit": {
+      "started_at": "2026-12-18T08:52:00+08:00",
+      "completed_at": "2026-12-18T08:55:00+08:00",
+      "requests": 5,
+      "retries": 0,
+      "cache_hits": 0
     }
   }
 }
