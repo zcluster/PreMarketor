@@ -1,13 +1,13 @@
 {
   "run_id": "ah-review-20261218-094700",
   "owner": "MarketAhead A/H 09:15增量复核",
-  "status": "running",
-  "lease_until": "2026-12-18T10:02:00+08:00",
-  "heartbeat_at": "2026-12-18T09:52:00+08:00",
+  "status": "published",
+  "lease_until": "2026-12-18T09:55:00+08:00",
+  "heartbeat_at": "2026-12-18T09:55:00+08:00",
   "source_cutoff": "2026-12-18T08:35:00+08:00",
   "main_base_sha": "17e3f0edaf1feef0bf754c6a7ebff4dd963502fd",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "stage": "hard_validation",
+  "stage": "published",
   "evidence": {
     "rules": {
       "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -281,19 +281,46 @@
         "stock_cards": 5,
         "us_summary_items": 3,
         "archive_render": true
+      },
+      "production": {
+        "verified_at": "2026-12-18T09:55:00+08:00",
+        "commit": "0f88e4409e052274929ef2232281878b929d6e07",
+        "deployment_id": "dpl_BpKbxMMtLdnRzSPwc7xcCRABuYJj",
+        "deployment_state": "READY",
+        "urls": {
+          "home": "https://premarketor.com/",
+          "history": "https://premarketor.com/history/?date=2026-12-18",
+          "json": "https://premarketor.com/history/data/2026-12-18.json",
+          "manifest": "https://premarketor.com/history/manifest.json"
+        },
+        "http_statuses": [
+          200,
+          200,
+          200,
+          200
+        ],
+        "exact_home": true,
+        "exact_archive_json": true,
+        "exact_manifest": true,
+        "remote_files": [
+          "index.html",
+          "history/data/2026-12-18.json",
+          "history/manifest.json"
+        ],
+        "checks": {
+          "bilingual": true,
+          "news": 12,
+          "cards": 5,
+          "us_summary_items": 3,
+          "us_markers_unchanged": true,
+          "dom_visible": true
+        }
       }
     }
   },
-  "pending_increment": [
-    {
-      "event": "09:46 CST开盘量价确认",
-      "first_available": "2026-12-18T09:46:00+08:00",
-      "materiality": "candidate",
-      "reason": "博迈科+5.32%、速腾聚创+3.60%、中兴A/H同步上涨，且沪深港三大指数均为正；需完成来源与正文一致性复核后判断是否发布"
-    }
-  ],
-  "published_commit": "17e3f0edaf1feef0bf754c6a7ebff4dd963502fd",
-  "candidate_commit": null,
+  "pending_increment": [],
+  "published_commit": "0f88e4409e052274929ef2232281878b929d6e07",
+  "candidate_commit": "0f88e4409e052274929ef2232281878b929d6e07",
   "stage_timings": {
     "rules_and_baseline": {
       "started_at": "2026-12-18T08:34:50+08:00",
@@ -355,10 +382,11 @@
     },
     "incremental_review": {
       "started_at": "2026-12-18T09:47:00+08:00",
-      "requests": 5,
+      "requests": 34,
       "retries": 0,
-      "cache_hits": 4,
-      "hard_validation_completed_at": "2026-12-18T09:52:00+08:00"
+      "cache_hits": 8,
+      "hard_validation_completed_at": "2026-12-18T09:52:00+08:00",
+      "completed_at": "2026-12-18T09:55:00+08:00"
     }
   },
   "error": null
