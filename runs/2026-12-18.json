@@ -2,12 +2,12 @@
   "run_id": "ah-review-20261218-094700",
   "owner": "MarketAhead A/H 09:15增量复核",
   "status": "running",
-  "lease_until": "2026-12-18T09:57:00+08:00",
-  "heartbeat_at": "2026-12-18T09:47:00+08:00",
+  "lease_until": "2026-12-18T10:02:00+08:00",
+  "heartbeat_at": "2026-12-18T09:52:00+08:00",
   "source_cutoff": "2026-12-18T08:35:00+08:00",
   "main_base_sha": "17e3f0edaf1feef0bf754c6a7ebff4dd963502fd",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "stage": "incremental_research",
+  "stage": "hard_validation",
   "evidence": {
     "rules": {
       "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -271,6 +271,16 @@
           "速腾聚创 02498": "+3.60%"
         },
         "source": "Eastmoney public quote API"
+      },
+      "hard_validation": {
+        "completed_at": "2026-12-18T09:52:00+08:00",
+        "marker_only": true,
+        "us_markers_unchanged": true,
+        "bilingual_dom_parity": true,
+        "news_count": 12,
+        "stock_cards": 5,
+        "us_summary_items": 3,
+        "archive_render": true
       }
     }
   },
@@ -347,7 +357,8 @@
       "started_at": "2026-12-18T09:47:00+08:00",
       "requests": 5,
       "retries": 0,
-      "cache_hits": 4
+      "cache_hits": 4,
+      "hard_validation_completed_at": "2026-12-18T09:52:00+08:00"
     }
   },
   "error": null
