@@ -4,10 +4,10 @@
   "run_id": "ah-20261221-083016",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "stage": "lease_acquired",
-  "lease_until": "2026-12-21T08:40:16+08:00",
-  "heartbeat_at": "2026-12-21T08:30:16+08:00",
-  "source_cutoff": "2026-12-21T08:30:16+08:00",
+  "stage": "research_complete",
+  "lease_until": "2026-12-21T08:43:20+08:00",
+  "heartbeat_at": "2026-12-21T08:33:20+08:00",
+  "source_cutoff": "2026-12-21T08:33:20+08:00",
   "main_base_sha": "e41f67b0be2be1179b2250960759f4dc0efb8d6e",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -22,21 +22,228 @@
       "sha": "34bef7c9358085033300b0b414e6f25556be12f4",
       "attempted_at": "2026-12-19T08:33:10+08:00",
       "expected_session_date": "2026-12-18",
-      "ready": true
+      "ready": true,
+      "industry_rows": 10,
+      "concept_rows": 5
     },
     "akshare": {
       "path": "data/akshare-latest.json",
       "sha": "1799efd9722b0ad9ca6df7eeab0b5eb4e8c49292",
       "fetched_at": "2026-12-17T13:53:56+08:00",
       "status": "ok",
-      "stale_for_today": true
-    }
+      "stale_for_today": true,
+      "decision": "degrade_without_width_or_today_claims"
+    },
+    "runtime_us": {
+      "fetched_at": "2026-12-21T08:31:00+08:00",
+      "source_url": "https://www.assetmarketnews.com/forex/stock-futures-are-flat-as-investors-grapple-with-higher-yields-await-fed-minutes-live-updates/",
+      "quote_time": "2026-12-20 Sunday evening ET (provider did not expose exact minute)",
+      "delayed": true,
+      "quotes": {
+        "dow_futures": "+0.1%",
+        "sp500_futures": "+0.1%",
+        "nasdaq100_futures": "+0.2%"
+      },
+      "representative_tickers": {
+        "attempted": 15,
+        "usable_current_session": 0,
+        "decision": "confirmation/divergence/reversal unavailable; do not substitute Dec 18 cash close"
+      }
+    },
+    "sources": [
+      {
+        "kind": "policy",
+        "url": "https://wap.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html",
+        "published": "2026-12-18",
+        "fact": "Humanoid robot standard system guide; at least 100 key standards by 2028"
+      },
+      {
+        "kind": "policy",
+        "url": "https://www.audit.gov.cn/n4/n18/c10840321/content.html",
+        "published": "2026-12-18",
+        "fact": "State Council executive meeting on public hospitals, budget reform and disaster relief"
+      },
+      {
+        "kind": "policy",
+        "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1216/20261216112727996209360_mobile.html",
+        "published": "2026-12-16",
+        "fact": "Transport high-quality dataset action"
+      },
+      {
+        "kind": "company",
+        "url": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688205",
+        "published": "2026-12-19",
+        "fact": "Taclink proposed up to RMB1.2bn convertible bond for AI/data-center optical connections"
+      },
+      {
+        "kind": "company",
+        "url": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688700",
+        "published": "2026-12-19",
+        "fact": "Dongwei RMB124m equipment contract"
+      },
+      {
+        "kind": "company",
+        "url": "https://star.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688334",
+        "published": "2026-12-19",
+        "fact": "XIHARI controller plans RMB40m-80m increase"
+      },
+      {
+        "kind": "company",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121800692.pdf",
+        "published": "2026-12-18 17:02 HKT",
+        "fact": "Vobile completed HKD180m convertible bonds; full conversion 2.92%"
+      },
+      {
+        "kind": "company",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121800702.pdf",
+        "published": "2026-12-18 17:04 HKT",
+        "fact": "Da Ming expects 2026 net loss up to RMB100m versus RMB12.2m profit"
+      },
+      {
+        "kind": "company",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801098.pdf",
+        "published": "2026-12-18 18:10 HKT",
+        "fact": "Prosper One expects HKD1.0m-1.4m interim loss versus HKD3.4m profit"
+      },
+      {
+        "kind": "global",
+        "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
+        "published": "2026-12-18",
+        "fact": "Brent settled USD90.01 after tanker attacks"
+      },
+      {
+        "kind": "us",
+        "url": "https://ca.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5021552",
+        "published": "2026-12-18",
+        "fact": "US stocks higher; discretionary led, Micron warning constrained chips"
+      }
+    ],
+    "discovery_reconciliation": [
+      {
+        "source": "Jin10 A-share premarket digest",
+        "url": "https://xnews.jin10.com/details/237920",
+        "checked_at": "2026-12-21T08:32:00+08:00",
+        "latest_visible": "2026-12-18",
+        "included": "robotics/data/company events",
+        "excluded": "stale or duplicated items"
+      },
+      {
+        "source": "CLS/STAR Market Daily feed",
+        "url": "https://api3.cls.cn/share/subject/1777?os=CailianpressWeb&sv=835",
+        "checked_at": "2026-12-21T08:32:00+08:00",
+        "included": "industry/company cross-check",
+        "excluded": "lower-impact repeats"
+      },
+      {
+        "source": "Securities Times",
+        "url": "https://www.stcn.com/article/list/a_stock.html",
+        "checked_at": "2026-12-21T08:32:00+08:00",
+        "included": "rare-earth integration/company cross-check"
+      },
+      {
+        "source": "Eastmoney announcements",
+        "url": "https://finance.eastmoney.com/a/202612183959206040.html",
+        "checked_at": "2026-12-21T08:32:00+08:00",
+        "included": "A-share event discovery",
+        "excluded": "duplicated or low-impact notices"
+      }
+    ],
+    "major_movement_decisions": [
+      {
+        "rows": [
+          "Advertising Agencies +7.35%"
+        ],
+        "decision": "no_candidate",
+        "reason": "no verified direct A/H operating exposure; WIMI move is not an A/H mapping"
+      },
+      {
+        "rows": [
+          "Software - Application +6.68%"
+        ],
+        "decision": "no_candidate",
+        "reason": "broad software sentiment; no company-specific verified A/H catalyst"
+      },
+      {
+        "rows": [
+          "Crypto Mining +6.94%"
+        ],
+        "decision": "no_candidate",
+        "reason": "no verified direct listed A/H operating exposure found; do not use treasury-theme proxies"
+      },
+      {
+        "rows": [
+          "Rare Earth Stocks +5.41%"
+        ],
+        "decision": "conditional_watch",
+        "candidate": "北方稀土 600111",
+        "reason": "direct rare-earth exposure plus announced RMB203m integration; quote not independently refreshed"
+      },
+      {
+        "rows": [
+          "Cruise Lines +4.89%"
+        ],
+        "decision": "no_candidate",
+        "reason": "no direct high-quality A/H operating mapping"
+      },
+      {
+        "rows": [
+          "Cybersecurity +4.56%"
+        ],
+        "decision": "no_candidate",
+        "reason": "sector sentiment only; no same-cutoff company-specific A/H catalyst"
+      },
+      {
+        "rows": [
+          "Footwear & Accessories -3.75%"
+        ],
+        "decision": "no_candidate",
+        "reason": "representative PAVS not a reliable mapping to A/H footwear leaders"
+      }
+    ],
+    "candidates": [
+      {
+        "name": "德科立",
+        "ticker": "688205",
+        "decision": "conditional_watch",
+        "quote": "2026-12-18 close RMB85.39, -4.70%; catalyst disclosed after close",
+        "risk": "Q3 loss; nine-month operating cash flow -RMB363.5m; convertible debt/dilution"
+      },
+      {
+        "name": "东威科技",
+        "ticker": "688700",
+        "decision": "conditional_watch",
+        "quote": "2026-12-18 close RMB33.00, -2.88%; catalyst disclosed after close",
+        "risk": "customer undisclosed and execution/collection risk"
+      },
+      {
+        "name": "西高院",
+        "ticker": "688334",
+        "decision": "conditional_watch",
+        "quote": "2026-12-18 close RMB19.16, +0.16%; catalyst disclosed after close",
+        "risk": "six-month window and financing do not equal immediate buying"
+      },
+      {
+        "name": "北方稀土",
+        "ticker": "600111",
+        "decision": "conditional_watch",
+        "quote": "current reliable quote unavailable",
+        "risk": "integration execution and rare-earth price volatility"
+      },
+      {
+        "name": "大明国际",
+        "ticker": "01090.HK",
+        "decision": "avoid",
+        "quote": "current reliable quote unavailable",
+        "risk": "profit warning; 2026 loss up to RMB100m including ~RMB75m arbitration loss"
+      }
+    ]
   },
   "pending_increment": [],
   "published_commit": null,
   "candidate_commit": null,
   "stage_timings": {
-    "lease_acquired_at": "2026-12-21T08:30:16+08:00"
+    "lease_acquired_at": "2026-12-21T08:30:16+08:00",
+    "research_complete_at": "2026-12-21T08:33:20+08:00"
   },
   "error": null
 }
