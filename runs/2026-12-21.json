@@ -4,9 +4,9 @@
   "run_id": "ah-review-20261221-094152",
   "owner": "MarketAhead A/H 09:15 incremental review",
   "status": "running",
-  "stage": "lease_acquired",
-  "lease_until": "2026-12-21T09:51:52+08:00",
-  "heartbeat_at": "2026-12-21T09:41:52+08:00",
+  "stage": "hard_validation_complete",
+  "lease_until": "2026-12-21T10:01:11+08:00",
+  "heartbeat_at": "2026-12-21T09:51:11+08:00",
   "source_cutoff": "2026-12-21T08:33:20+08:00",
   "main_base_sha": "35d0a92509dcb7a02540b65504aae8409211fb5a",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -293,6 +293,34 @@
       "cn_stock_cards": 5,
       "en_stock_cards": 5,
       "bilingual_ranking_rows": 30
+    },
+    "review": {
+      "reviewed_at": "2026-12-21T09:42:00+08:00",
+      "source_cutoff": "2026-12-21T08:33:20+08:00",
+      "increment_count": 2,
+      "increment_summary": [
+        "Henlius HLX43 received U.S. FDA Breakthrough Therapy Designation; 02696.HK +2.57% at 09:41, intraday high HKD54.50 versus HKD50.65 prior close.",
+        "Opening feedback added for first-run candidates and Shanghai/Shenzhen/Hang Seng indexes; four A-share watches held prior closes with +0.48% to +0.99% gains."
+      ],
+      "primary_sources": [
+        "https://static.cninfo.com.cn/finalpage/2026-12-21/1225735486.PDF",
+        "https://www.henlius.com/en/newsd/0/31781.html?title=Henlius-Receives-the-U.S.-FDA-Breakthrough-Therapy-Designation-for-Its-Novel-PD-L1-ADC-HLX43"
+      ],
+      "quote_source": "https://push2delay.eastmoney.com/api/qt/ulist.np/get",
+      "quotes_at": "2026-12-21T09:41:52+08:00",
+      "hard_validation": {
+        "status": "passed",
+        "major_news_each": 12,
+        "overnight_items_each": 3,
+        "assets_each": 8,
+        "keywords_each": 12,
+        "stock_cards_each": 5,
+        "bilingual_headings_each": 9,
+        "protected_us_markers": true,
+        "marker_only_diff": true,
+        "manifest_preserved": true,
+        "placeholders": false
+      }
     }
   },
   "pending_increment": [
@@ -315,7 +343,8 @@
     "published_at": "2026-12-21T08:44:00+08:00",
     "deployment_verified_at": "2026-12-21T08:46:00+08:00",
     "completed_at": "2026-12-21T08:46:00+08:00",
-    "review_lease_acquired_at": "2026-12-21T09:41:52+08:00"
+    "review_lease_acquired_at": "2026-12-21T09:41:52+08:00",
+    "review_hard_validation_complete_at": "2026-12-21T09:51:11+08:00"
   },
   "error": null
 }
