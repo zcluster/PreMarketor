@@ -3,10 +3,10 @@
   "date": "2026-12-21",
   "run_id": "ah-20261221-083016",
   "owner": "MarketAhead A/H weekday morning brief",
-  "status": "running",
-  "stage": "deployment_verification",
-  "lease_until": "2026-12-21T08:54:00+08:00",
-  "heartbeat_at": "2026-12-21T08:44:00+08:00",
+  "status": "published",
+  "stage": "completed",
+  "lease_until": "2026-12-21T08:46:00+08:00",
+  "heartbeat_at": "2026-12-21T08:46:00+08:00",
   "source_cutoff": "2026-12-21T08:33:20+08:00",
   "main_base_sha": "e41f67b0be2be1179b2250960759f4dc0efb8d6e",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -258,6 +258,41 @@
         "history/data/2026-12-21.json",
         "history/manifest.json"
       ]
+    },
+    "remote_readback": {
+      "main_head": "35d0a92509dcb7a02540b65504aae8409211fb5a",
+      "paths_exact": [
+        "index.html",
+        "history/data/2026-12-21.json",
+        "history/manifest.json"
+      ],
+      "content_exact": true
+    },
+    "production": {
+      "verified_at": "2026-12-21T08:46:00+08:00",
+      "homepage": {
+        "url": "https://premarketor.com/",
+        "status": 200,
+        "exact": true
+      },
+      "archive_page": {
+        "url": "https://premarketor.com/history/?date=2026-12-21",
+        "status": 200
+      },
+      "archive_json": {
+        "url": "https://premarketor.com/history/data/2026-12-21.json",
+        "status": 200,
+        "exact": true,
+        "bilingual": true
+      },
+      "manifest": {
+        "url": "https://premarketor.com/history/manifest.json",
+        "status": 200,
+        "exact": true
+      },
+      "cn_stock_cards": 5,
+      "en_stock_cards": 5,
+      "bilingual_ranking_rows": 30
     }
   },
   "pending_increment": [],
@@ -270,7 +305,9 @@
     "translation_complete_at": "2026-12-21T08:40:00+08:00",
     "hard_validation_complete_at": "2026-12-21T08:41:30+08:00",
     "candidate_commit_created_at": "2026-12-21T08:43:00+08:00",
-    "published_at": "2026-12-21T08:44:00+08:00"
+    "published_at": "2026-12-21T08:44:00+08:00",
+    "deployment_verified_at": "2026-12-21T08:46:00+08:00",
+    "completed_at": "2026-12-21T08:46:00+08:00"
   },
   "error": null
 }
