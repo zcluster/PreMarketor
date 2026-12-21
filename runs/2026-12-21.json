@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "run_id": "ah-20261221-083016",
-  "owner": "MarketAhead A/H weekday morning brief",
-  "status": "published",
-  "stage": "completed",
-  "lease_until": "2026-12-21T08:46:00+08:00",
-  "heartbeat_at": "2026-12-21T08:46:00+08:00",
+  "run_id": "ah-review-20261221-094152",
+  "owner": "MarketAhead A/H 09:15 incremental review",
+  "status": "running",
+  "stage": "lease_acquired",
+  "lease_until": "2026-12-21T09:51:52+08:00",
+  "heartbeat_at": "2026-12-21T09:41:52+08:00",
   "source_cutoff": "2026-12-21T08:33:20+08:00",
-  "main_base_sha": "e41f67b0be2be1179b2250960759f4dc0efb8d6e",
+  "main_base_sha": "35d0a92509dcb7a02540b65504aae8409211fb5a",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rules": {
@@ -295,7 +295,14 @@
       "bilingual_ranking_rows": 30
     }
   },
-  "pending_increment": [],
+  "pending_increment": [
+    {
+      "kind": "company_and_price_feedback",
+      "discovered_at": "2026-12-21T09:41:52+08:00",
+      "source_cutoff": "2026-12-21T08:33:20+08:00",
+      "summary": "Henlius HLX43 received US FDA breakthrough therapy designation; 02696.HK traded up 2.57% after an intraday high of HKD54.50 versus HKD50.65 previous close. First-run candidates showed only mild opening moves."
+    }
+  ],
   "published_commit": "35d0a92509dcb7a02540b65504aae8409211fb5a",
   "candidate_commit": "35d0a92509dcb7a02540b65504aae8409211fb5a",
   "stage_timings": {
@@ -307,7 +314,8 @@
     "candidate_commit_created_at": "2026-12-21T08:43:00+08:00",
     "published_at": "2026-12-21T08:44:00+08:00",
     "deployment_verified_at": "2026-12-21T08:46:00+08:00",
-    "completed_at": "2026-12-21T08:46:00+08:00"
+    "completed_at": "2026-12-21T08:46:00+08:00",
+    "review_lease_acquired_at": "2026-12-21T09:41:52+08:00"
   },
   "error": null
 }
