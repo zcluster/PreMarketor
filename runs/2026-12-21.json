@@ -3,10 +3,10 @@
   "date": "2026-12-21",
   "run_id": "ah-review-20261221-094152",
   "owner": "MarketAhead A/H 09:15 incremental review",
-  "status": "running",
-  "stage": "hard_validation_complete",
-  "lease_until": "2026-12-21T10:01:11+08:00",
-  "heartbeat_at": "2026-12-21T09:51:11+08:00",
+  "status": "published",
+  "stage": "completed",
+  "lease_until": "2026-12-21T09:53:36+08:00",
+  "heartbeat_at": "2026-12-21T09:53:36+08:00",
   "source_cutoff": "2026-12-21T08:33:20+08:00",
   "main_base_sha": "35d0a92509dcb7a02540b65504aae8409211fb5a",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -116,6 +116,24 @@
         "url": "https://ca.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5021552",
         "published": "2026-12-18",
         "fact": "US stocks higher; discretionary led, Micron warning constrained chips"
+      },
+      {
+        "kind": "company",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225735486.PDF",
+        "published": "2026-12-21",
+        "fact": "Fosun Pharma controlled subsidiary Henlius HLX43 received U.S. FDA Breakthrough Therapy Designation for advanced/metastatic thymic carcinoma after platinum chemotherapy; designation is not marketing approval"
+      },
+      {
+        "kind": "company",
+        "url": "https://www.henlius.com/en/newsd/0/31781.html?title=Henlius-Receives-the-U.S.-FDA-Breakthrough-Therapy-Designation-for-Its-Novel-PD-L1-ADC-HLX43",
+        "published": "2026-12-20",
+        "fact": "Henlius plans a 2027 BLA submission for the thymic carcinoma indication"
+      },
+      {
+        "kind": "market",
+        "url": "https://push2delay.eastmoney.com/api/qt/ulist.np/get",
+        "published": "2026-12-21 09:41 CST",
+        "fact": "Henlius +2.57%, intraday HKD54.50 versus HKD50.65 prior close; first-run four A-share candidates +0.48% to +0.99% and held prior closes"
       }
     ],
     "discovery_reconciliation": [
@@ -205,54 +223,54 @@
         "name": "德科立",
         "ticker": "688205",
         "decision": "conditional_watch",
-        "quote": "2026-12-18 close RMB85.39, -4.70%; catalyst disclosed after close",
+        "quote": "2026-12-21 09:41 RMB86.08, +0.81%, high RMB86.66, held RMB85.39 prior close",
         "risk": "Q3 loss; nine-month operating cash flow -RMB363.5m; convertible debt/dilution"
       },
       {
         "name": "东威科技",
         "ticker": "688700",
         "decision": "conditional_watch",
-        "quote": "2026-12-18 close RMB33.00, -2.88%; catalyst disclosed after close",
+        "quote": "2026-12-21 09:41 RMB33.16, +0.48%, high RMB33.40, held RMB33.00 prior close",
         "risk": "customer undisclosed and execution/collection risk"
       },
       {
         "name": "西高院",
         "ticker": "688334",
         "decision": "conditional_watch",
-        "quote": "2026-12-18 close RMB19.16, +0.16%; catalyst disclosed after close",
+        "quote": "2026-12-21 09:41 RMB19.35, +0.99%, high RMB19.49, held RMB19.16 prior close",
         "risk": "six-month window and financing do not equal immediate buying"
       },
       {
         "name": "北方稀土",
         "ticker": "600111",
         "decision": "conditional_watch",
-        "quote": "2026-12-18 close RMB32.87, -0.93%; integration disclosed after close",
+        "quote": "2026-12-21 09:41 RMB33.19, +0.97%, high RMB33.45, reclaimed RMB32.87 prior close",
         "risk": "integration execution and rare-earth price volatility"
       },
       {
-        "name": "大明国际",
-        "ticker": "01090.HK",
-        "decision": "avoid",
-        "quote": "current reliable quote unavailable",
-        "risk": "profit warning; 2026 loss up to RMB100m including ~RMB75m arbitration loss"
+        "name": "复宏汉霖",
+        "ticker": "02696.HK",
+        "decision": "conditional_watch",
+        "quote": "2026-12-21 09:41 HKD51.95, +2.57%, high HKD54.50 versus HKD50.65 prior close",
+        "risk": "BTD is not approval; clinical, BLA-review and commercialization uncertainty; fade risk"
       }
     ],
     "hard_validation": {
       "status": "passed",
       "bilingual_structure": true,
-      "major_news_each": 11,
+      "major_news_each": 12,
       "overnight_items_each": 3,
       "assets_each": 8,
       "keywords_each": 12,
       "stock_cards_each": 5,
-      "ranking_rows_each": 15,
       "protected_us_markers": true,
       "marker_only_diff": true,
-      "manifest_preserved": true
+      "manifest_preserved": true,
+      "placeholders": false
     },
     "candidate": {
-      "commit": "35d0a92509dcb7a02540b65504aae8409211fb5a",
-      "base": "e41f67b0be2be1179b2250960759f4dc0efb8d6e",
+      "commit": "4b3304bb4d6b269e6f47dd8f5e17a0e9d7febc09",
+      "base": "35d0a92509dcb7a02540b65504aae8409211fb5a",
       "paths": [
         "index.html",
         "history/data/2026-12-21.json",
@@ -260,39 +278,47 @@
       ]
     },
     "remote_readback": {
-      "main_head": "35d0a92509dcb7a02540b65504aae8409211fb5a",
+      "main_head": "4b3304bb4d6b269e6f47dd8f5e17a0e9d7febc09",
       "paths_exact": [
         "index.html",
         "history/data/2026-12-21.json",
         "history/manifest.json"
       ],
-      "content_exact": true
+      "content_exact": true,
+      "blob_shas": {
+        "index": "3cb4b527a3bf09206cc6e8ba66551d42b203c43a",
+        "history": "32dffbcb2f188a3e31793b36cb0ea1bbcc29c143",
+        "manifest": "de8b71f50c21d667ce2dbdbd99f270b30c63a060"
+      }
     },
     "production": {
-      "verified_at": "2026-12-21T08:46:00+08:00",
+      "verified_at": "2026-12-21T09:53:36+08:00",
       "homepage": {
         "url": "https://premarketor.com/",
         "status": 200,
-        "exact": true
+        "exact": true,
+        "updated": "2026-12-21 09:42 CST"
       },
       "archive_page": {
         "url": "https://premarketor.com/history/?date=2026-12-21",
-        "status": 200
+        "status": 200,
+        "title": "HLX43突破性疗法认定与开盘量价确认结构性催化；油价与融资风险仍限制追高",
+        "updated": "2026-12-21 09:42 CST"
       },
       "archive_json": {
         "url": "https://premarketor.com/history/data/2026-12-21.json",
         "status": 200,
         "exact": true,
-        "bilingual": true
+        "bilingual": true,
+        "stock_cards_each": 5,
+        "news_items_each_including_overnight": 15
       },
       "manifest": {
         "url": "https://premarketor.com/history/manifest.json",
         "status": 200,
-        "exact": true
-      },
-      "cn_stock_cards": 5,
-      "en_stock_cards": 5,
-      "bilingual_ranking_rows": 30
+        "exact": true,
+        "generatedAt": "2026-12-21T09:42:00+08:00"
+      }
     },
     "review": {
       "reviewed_at": "2026-12-21T09:42:00+08:00",
@@ -323,16 +349,9 @@
       }
     }
   },
-  "pending_increment": [
-    {
-      "kind": "company_and_price_feedback",
-      "discovered_at": "2026-12-21T09:41:52+08:00",
-      "source_cutoff": "2026-12-21T08:33:20+08:00",
-      "summary": "Henlius HLX43 received US FDA breakthrough therapy designation; 02696.HK traded up 2.57% after an intraday high of HKD54.50 versus HKD50.65 previous close. First-run candidates showed only mild opening moves."
-    }
-  ],
-  "published_commit": "35d0a92509dcb7a02540b65504aae8409211fb5a",
-  "candidate_commit": "35d0a92509dcb7a02540b65504aae8409211fb5a",
+  "pending_increment": [],
+  "published_commit": "4b3304bb4d6b269e6f47dd8f5e17a0e9d7febc09",
+  "candidate_commit": "4b3304bb4d6b269e6f47dd8f5e17a0e9d7febc09",
   "stage_timings": {
     "lease_acquired_at": "2026-12-21T08:30:16+08:00",
     "research_complete_at": "2026-12-21T08:33:20+08:00",
@@ -344,7 +363,11 @@
     "deployment_verified_at": "2026-12-21T08:46:00+08:00",
     "completed_at": "2026-12-21T08:46:00+08:00",
     "review_lease_acquired_at": "2026-12-21T09:41:52+08:00",
-    "review_hard_validation_complete_at": "2026-12-21T09:51:11+08:00"
+    "review_hard_validation_complete_at": "2026-12-21T09:51:11+08:00",
+    "review_candidate_commit_created_at": "2026-12-21T09:52:00+08:00",
+    "review_published_at": "2026-12-21T09:52:30+08:00",
+    "review_deployment_verified_at": "2026-12-21T09:53:36+08:00",
+    "review_completed_at": "2026-12-21T09:53:36+08:00"
   },
   "error": null
 }
