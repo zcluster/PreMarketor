@@ -3,15 +3,16 @@
   "records": [
     {
       "date": "2026-12-21",
-      "title": "HLX43突破性疗法认定与开盘量价确认结构性催化；油价与融资风险仍限制追高",
-      "summary": "复宏汉霖HLX43获美国FDA突破性疗法认定并一度涨约7.6%，首报四只A股候选均守住前收但涨幅温和；创新药新增公司级催化，机器人、光连接、设备与稀土维持条件关注，高油价、融资稀释及港股盈警仍限制追高。",
-      "updated": "2026-12-21 09:42 CST",
+      "title": "美股盘前：芯片与巨头推动期指续涨，GOOGL、ORCL领跑；近5%美债收益率压制估值",
+      "summary": "芯片与大型科技股推动纳指100期货涨约0.65%，GOOGL、ORCL、NVDA等盘前领涨；但10年期美债收益率升至约4.99%，周三PCE与假期低流动性限制追高。",
+      "updated": "2026-12-21 20:34 CST",
       "types": [
-        "AH"
+        "AH",
+        "US"
       ],
       "file": "history/data/2026-12-21.json",
-      "title_en": "HLX43 breakthrough designation and opening prices confirm selective catalysts; oil and financing risks still cap chasing",
-      "summary_en": "Henlius' HLX43 received U.S. FDA Breakthrough Therapy Designation and rose as much as about 7.6%, while all four first-run A-share watches held above prior closes with modest gains. Innovative drugs gain a company-level catalyst; robots, optical links, equipment and rare earths remain conditional, while high oil, financing dilution and Hong Kong profit warnings still cap chasing."
+      "title_en": "US Premarket: Chips and megacaps lift futures as GOOGL and ORCL lead; near-5% Treasury yield caps valuations",
+      "summary_en": "Chips and megacaps lifted Nasdaq 100 futures about 0.65%, with GOOGL, ORCL and NVDA leading premarket gains; a roughly 4.99% 10-year Treasury yield, Wednesday's PCE and thin holiday liquidity still cap chasing."
     },
     {
       "date": "2026-12-18",
