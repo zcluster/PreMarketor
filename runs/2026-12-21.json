@@ -4,9 +4,9 @@
   "run_id": "ah-20261221-083016",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "stage": "translation",
-  "lease_until": "2026-12-21T08:50:00+08:00",
-  "heartbeat_at": "2026-12-21T08:40:00+08:00",
+  "stage": "hard_validation",
+  "lease_until": "2026-12-21T08:51:30+08:00",
+  "heartbeat_at": "2026-12-21T08:41:30+08:00",
   "source_cutoff": "2026-12-21T08:33:20+08:00",
   "main_base_sha": "e41f67b0be2be1179b2250960759f4dc0efb8d6e",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -236,7 +236,20 @@
         "quote": "current reliable quote unavailable",
         "risk": "profit warning; 2026 loss up to RMB100m including ~RMB75m arbitration loss"
       }
-    ]
+    ],
+    "hard_validation": {
+      "status": "passed",
+      "bilingual_structure": true,
+      "major_news_each": 11,
+      "overnight_items_each": 3,
+      "assets_each": 8,
+      "keywords_each": 12,
+      "stock_cards_each": 5,
+      "ranking_rows_each": 15,
+      "protected_us_markers": true,
+      "marker_only_diff": true,
+      "manifest_preserved": true
+    }
   },
   "pending_increment": [],
   "published_commit": null,
@@ -245,7 +258,8 @@
     "lease_acquired_at": "2026-12-21T08:30:16+08:00",
     "research_complete_at": "2026-12-21T08:33:20+08:00",
     "generation_started_at": "2026-12-21T08:35:23+08:00",
-    "translation_complete_at": "2026-12-21T08:40:00+08:00"
+    "translation_complete_at": "2026-12-21T08:40:00+08:00",
+    "hard_validation_complete_at": "2026-12-21T08:41:30+08:00"
   },
   "error": null
 }
