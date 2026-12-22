@@ -4,9 +4,9 @@
   "run_id": "ah-20261222-083100",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "stage": "generation",
-  "lease_until": "2026-12-22T08:46:00+08:00",
-  "heartbeat_at": "2026-12-22T08:36:00+08:00",
+  "stage": "hard_validation",
+  "lease_until": "2026-12-22T08:51:00+08:00",
+  "heartbeat_at": "2026-12-22T08:41:00+08:00",
   "source_cutoff": "2026-12-22T08:35:00+08:00",
   "main_base_sha": "cd60ef046acccc92d490cee88882480f30c3c742",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -132,7 +132,17 @@
         "name": "天阳科技",
         "status": "avoid"
       }
-    ]
+    ],
+    "validation": {
+      "bilingual": true,
+      "major_news": 10,
+      "stock_cards": 4,
+      "industry_rows": 10,
+      "concept_rows": 5,
+      "protected_us": true,
+      "index_marker_only": true,
+      "history_nonempty": true
+    }
   },
   "pending_increment": [],
   "published_commit": null,
@@ -141,7 +151,9 @@
     "lease_acquired_at": "2026-12-22T08:31:00+08:00",
     "research_started_at": "2026-12-22T08:32:00+08:00",
     "rankings_ready_at": "2026-12-22T08:33:00+08:00",
-    "generation_started_at": "2026-12-22T08:36:00+08:00"
+    "generation_started_at": "2026-12-22T08:36:00+08:00",
+    "translation_completed_at": "2026-12-22T08:40:00+08:00",
+    "hard_validation_started_at": "2026-12-22T08:41:00+08:00"
   },
   "error": null
 }
