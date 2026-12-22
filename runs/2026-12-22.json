@@ -5,10 +5,10 @@
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
   "stage": "research",
-  "lease_until": "2026-12-22T08:42:00+08:00",
-  "heartbeat_at": "2026-12-22T08:32:00+08:00",
+  "lease_until": "2026-12-22T08:43:00+08:00",
+  "heartbeat_at": "2026-12-22T08:33:00+08:00",
   "source_cutoff": null,
-  "main_base_sha": "51d07a35407dc4b7e177bf490d1c7ec3f38fd833",
+  "main_base_sha": "cd60ef046acccc92d490cee88882480f30c3c742",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rules": {
@@ -19,10 +19,13 @@
     },
     "rankings": {
       "path": "data/us-rankings-latest.json",
-      "sha": "34bef7c9358085033300b0b414e6f25556be12f4",
-      "status": "not_ready",
+      "sha": "83c137800c0f1e323a85ae230fcf86cbd93a7228",
+      "status": "ready",
+      "attempted_at": "2026-12-22T08:32:35+08:00",
       "expected_session_date": "2026-12-21",
-      "reason": "snapshot gate covers 2026-12-18"
+      "request_id": "ah-20261222-083100",
+      "industry_rows": 10,
+      "concept_rows": 5
     },
     "akshare": {
       "path": "data/akshare-latest.json",
@@ -40,7 +43,8 @@
   "candidate_commit": null,
   "stage_timings": {
     "lease_acquired_at": "2026-12-22T08:31:00+08:00",
-    "research_started_at": "2026-12-22T08:32:00+08:00"
+    "research_started_at": "2026-12-22T08:32:00+08:00",
+    "rankings_ready_at": "2026-12-22T08:33:00+08:00"
   },
   "error": null
 }
