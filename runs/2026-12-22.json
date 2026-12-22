@@ -3,10 +3,10 @@
   "date": "2026-12-22",
   "run_id": "ah-20261222-083100",
   "owner": "MarketAhead A/H weekday morning brief",
-  "status": "running",
-  "stage": "publishing",
-  "lease_until": "2026-12-22T08:54:00+08:00",
-  "heartbeat_at": "2026-12-22T08:44:00+08:00",
+  "status": "published",
+  "stage": "completed",
+  "lease_until": "2026-12-22T08:48:00+08:00",
+  "heartbeat_at": "2026-12-22T08:48:00+08:00",
   "source_cutoff": "2026-12-22T08:35:00+08:00",
   "main_base_sha": "cd60ef046acccc92d490cee88882480f30c3c742",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -142,10 +142,33 @@
       "protected_us": true,
       "index_marker_only": true,
       "history_nonempty": true
+    },
+    "deployment": {
+      "production_statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "home_exact": true,
+      "archive_exact": true,
+      "manifest_exact": true,
+      "urls": [
+        "https://premarketor.com/",
+        "https://premarketor.com/history/?date=2026-12-22",
+        "https://premarketor.com/history/data/2026-12-22.json",
+        "https://premarketor.com/history/manifest.json"
+      ],
+      "changed_files": [
+        "history/data/2026-12-22.json",
+        "history/manifest.json",
+        "index.html"
+      ],
+      "protected_us_unchanged": true
     }
   },
   "pending_increment": [],
-  "published_commit": null,
+  "published_commit": "7d7d4618c58b42d668013609637452879d0a60b3",
   "candidate_commit": "7d7d4618c58b42d668013609637452879d0a60b3",
   "stage_timings": {
     "lease_acquired_at": "2026-12-22T08:31:00+08:00",
@@ -155,7 +178,10 @@
     "translation_completed_at": "2026-12-22T08:40:00+08:00",
     "hard_validation_started_at": "2026-12-22T08:41:00+08:00",
     "hard_validation_completed_at": "2026-12-22T08:43:00+08:00",
-    "publish_started_at": "2026-12-22T08:44:00+08:00"
+    "publish_started_at": "2026-12-22T08:44:00+08:00",
+    "main_published_at": "2026-12-22T08:45:00+08:00",
+    "deployment_verified_at": "2026-12-22T08:48:00+08:00",
+    "completed_at": "2026-12-22T08:48:00+08:00"
   },
   "error": null
 }
