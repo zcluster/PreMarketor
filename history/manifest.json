@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-12-17T20:27:00+08:00",
+  "generatedAt": "2026-12-21T09:42:00+08:00",
   "records": [
+    {
+      "date": "2026-12-21",
+      "title": "美股盘前：芯片与巨头推动期指续涨，GOOGL、ORCL领跑；近5%美债收益率压制估值",
+      "summary": "芯片与大型科技股推动纳指100期货涨约0.65%，GOOGL、ORCL、NVDA等盘前领涨；但10年期美债收益率升至约4.99%，周三PCE与假期低流动性限制追高。",
+      "updated": "2026-12-21 20:34 CST",
+      "types": [
+        "AH",
+        "US"
+      ],
+      "file": "history/data/2026-12-21.json",
+      "title_en": "US Premarket: Chips and megacaps lift futures as GOOGL and ORCL lead; near-5% Treasury yield caps valuations",
+      "summary_en": "Chips and megacaps lifted Nasdaq 100 futures about 0.65%, with GOOGL, ORCL and NVDA leading premarket gains; a roughly 4.99% 10-year Treasury yield, Wednesday's PCE and thin holiday liquidity still cap chasing."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "美股盘前：美光强财报却跌逾5%，芯片反弹暂停；MSFT与AAPL抗跌",
+      "summary": "05:26 ET道指、标普500和纳指100期货分别跌0.03%、0.23%和0.51%。MU虽以639.1亿美元营收和39.93美元非GAAP EPS超预期，仍盘前跌5.4%；AMD、INTC与AVGO同步回落，MSFT和AAPL分别涨1.1%和0.4%。",
+      "updated": "2026-12-18 20:34 CST",
+      "types": [
+        "AH",
+        "US"
+      ],
+      "file": "history/data/2026-12-18.json",
+      "title_en": "US premarket: Micron falls over 5% despite strong results as chip rebound pauses; MSFT and AAPL hold up",
+      "summary_en": "At 05:26 ET, Dow, S&P 500 and Nasdaq-100 futures fell 0.03%, 0.23% and 0.51%. MU dropped 5.4% premarket despite above-consensus $63.61B revenue and $39.93 non-GAAP EPS; AMD, INTC and AVGO also fell, while MSFT and AAPL gained 1.1% and 0.4%."
+    },
     {
       "date": "2026-12-17",
       "title": "美股盘前：芯片反弹推动纳指期货涨1.76%，AMD、INTC与MU走强；美光财报待考",
@@ -952,5 +978,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-17 20:27 CST"
+  "updated": "2026-12-21 09:42 CST"
 }
