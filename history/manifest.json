@@ -3,15 +3,16 @@
   "records": [
     {
       "date": "2026-12-22",
-      "title": "通信基建与AI超节点订单提供公司催化；美股电力、固态电池领涨但半导体设备承压",
-      "summary": "工信部河南新一代通信网络计划与核电零碳证书规则提供政策线索；大华、精测、天承出现公司级事件，天阳因监管处罚预告列为回避。美股基础设施运营、独立电力、固态电池和激光雷达领涨，但缺少经新披露确认的直接A/H候选；半导体设备行业下跌限制追高。",
-      "updated": "2026-12-22 08:40 CST",
+      "title": "美股盘前：出口管制重挫芯片，纳指期货跌1%；MSFT、AAPL与AMRZ逆势",
+      "summary": "美国众议院通过更广泛的芯片出口管制后，纳指100期货跌约1%，NVDA、AMD、AVGO、MU和SOXX集体下挫；MSFT、AAPL、META相对抗跌，AMRZ因Elliott披露3.26%持股而涨约4.9%，但10年期美债收益率约5.01%及油价上涨继续压制估值。",
+      "updated": "2026-12-22 20:30 CST",
       "types": [
-        "AH"
+        "AH",
+        "US"
       ],
       "file": "history/data/2026-12-22.json",
-      "title_en": "Communications infrastructure and AI supernode orders offer company catalysts; US power and solid-state batteries lead while semiconductor equipment lags",
-      "summary_en": "MIIT's Henan next-generation communications plan and the nuclear zero-carbon certificate rule provide policy signals. Dahua, Jingce and Tiancheng have company-level events, while Tansun is rated Avoid after a regulatory penalty pre-notice. US infrastructure operations, independent power, solid-state batteries and lidar led, but no direct A/H candidate was supported by fresh disclosure; weakness in semiconductor equipment limits chasing."
+      "title_en": "US Premarket: Export controls hit chips and Nasdaq futures fall 1%; MSFT, AAPL and AMRZ resist",
+      "summary_en": "Nasdaq 100 futures fell about 1% after the U.S. House passed broader chip-export controls, sending NVDA, AMD, AVGO, MU and SOXX lower. MSFT, AAPL and META resisted, while AMRZ rose about 4.9% after Elliott disclosed a 3.26% stake; a roughly 5.01% 10-year yield and higher oil still constrain valuations."
     },
     {
       "date": "2026-12-21",
