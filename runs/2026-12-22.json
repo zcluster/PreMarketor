@@ -4,10 +4,10 @@
   "run_id": "ah-20261222-083100",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "stage": "research",
-  "lease_until": "2026-12-22T08:43:00+08:00",
-  "heartbeat_at": "2026-12-22T08:33:00+08:00",
-  "source_cutoff": null,
+  "stage": "generation",
+  "lease_until": "2026-12-22T08:46:00+08:00",
+  "heartbeat_at": "2026-12-22T08:36:00+08:00",
+  "source_cutoff": "2026-12-22T08:35:00+08:00",
   "main_base_sha": "cd60ef046acccc92d490cee88882480f30c3c742",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -36,7 +36,103 @@
       "request_id": "ah-20261222-083100",
       "requested_at": "2026-12-22T08:31:35+08:00",
       "expected_session_date": "2026-12-21"
-    }
+    },
+    "sources": {
+      "domestic_policy": [
+        {
+          "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261221_1409803.html",
+          "kind": "NDRC nuclear zero-carbon certificate rule"
+        },
+        {
+          "url": "https://www.miit.gov.cn/jgsj/txs/wjfb/art/2026/art_1a7c37c6d2f94cd5b4cb7f5942ce80c1.html",
+          "kind": "MIIT Henan next-generation communications plan"
+        }
+      ],
+      "company": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737580.PDF",
+          "ticker": "002236"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737523.PDF",
+          "ticker": "688603"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737465.PDF",
+          "ticker": "300872"
+        }
+      ],
+      "global": [
+        {
+          "url": "https://www.reuters.com/markets/us/wall-street-ends-higher-fourth-day-investors-await-inflation-data-2026-12-21/",
+          "kind": "US cash close"
+        },
+        {
+          "url": "https://nexqual.com/markets",
+          "kind": "index futures snapshot 2026-12-21 21:20 UTC"
+        }
+      ]
+    },
+    "runtime_quotes": {
+      "source": "https://nexqual.com/markets",
+      "quote_time": "2026-12-21T21:20:00Z",
+      "es_pct": 0.64,
+      "nq_pct": 0.22,
+      "ym_pct": 0.48,
+      "representative_tickers": "unavailable_current_overnight"
+    },
+    "major_us_movements": [
+      {
+        "group": "industry",
+        "name": "Infrastructure Operations",
+        "change_pct": 4.81,
+        "decision": "no_candidate",
+        "reason": "single-name US move lacks direct fresh A/H operating catalyst"
+      },
+      {
+        "group": "industry",
+        "name": "Utilities - Independent Power Producers",
+        "change_pct": 3.35,
+        "decision": "no_candidate",
+        "reason": "theme maps broadly but no fresh company-specific A/H evidence"
+      },
+      {
+        "group": "concept",
+        "name": "Solid State Battery",
+        "change_pct": 5.38,
+        "decision": "no_candidate",
+        "reason": "sector mapping exists but lacks company-specific fresh catalyst"
+      },
+      {
+        "group": "concept",
+        "name": "Lidar Technology",
+        "change_pct": 4.69,
+        "decision": "no_candidate",
+        "reason": "direct mapping exists but no fresh A/H company catalyst or current price confirmation"
+      }
+    ],
+    "candidates": [
+      {
+        "ticker": "002236",
+        "name": "大华股份",
+        "status": "conditional_watch"
+      },
+      {
+        "ticker": "300567",
+        "name": "精测电子",
+        "status": "conditional_watch"
+      },
+      {
+        "ticker": "688603",
+        "name": "天承科技",
+        "status": "conditional_watch"
+      },
+      {
+        "ticker": "300872",
+        "name": "天阳科技",
+        "status": "avoid"
+      }
+    ]
   },
   "pending_increment": [],
   "published_commit": null,
@@ -44,7 +140,8 @@
   "stage_timings": {
     "lease_acquired_at": "2026-12-22T08:31:00+08:00",
     "research_started_at": "2026-12-22T08:32:00+08:00",
-    "rankings_ready_at": "2026-12-22T08:33:00+08:00"
+    "rankings_ready_at": "2026-12-22T08:33:00+08:00",
+    "generation_started_at": "2026-12-22T08:36:00+08:00"
   },
   "error": null
 }
