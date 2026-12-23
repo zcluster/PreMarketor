@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "run_id": "ah-20261223-083200",
+  "owner": "MarketAhead A/H weekday morning brief",
+  "status": "running",
+  "stage": "lease_acquired",
+  "lease_until": "2026-12-23T08:42:00+08:00",
+  "heartbeat_at": "2026-12-23T08:32:00+08:00",
+  "source_cutoff": null,
+  "main_base_sha": "6e122d2721ab47d111f0dc5e8ff0ac67d4d66303",
+  "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+  "evidence": {
+    "rules": {
+      "path": "brief_rules.md",
+      "ref": "main",
+      "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "read_at": "2026-12-23T08:31:42+08:00"
+    },
+    "rankings": {
+      "path": "data/us-rankings-latest.json",
+      "sha": "caea918b70e91a333b0827692e29c240cb58dd2d",
+      "status": "stale",
+      "expected_session_date": "2026-12-22"
+    },
+    "akshare": {
+      "path": "data/akshare-latest.json",
+      "sha": "a015e69a8d630bca31c80369cf69f92fd3d79722"
+    }
+  },
+  "pending_increment": [],
+  "published_commit": null,
+  "candidate_commit": null,
+  "stage_timings": {
+    "lease_acquired_at": "2026-12-23T08:32:00+08:00"
+  },
+  "error": null
+}
