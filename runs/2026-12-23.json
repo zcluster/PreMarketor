@@ -3,10 +3,10 @@
   "date": "2026-12-23",
   "run_id": "ah-review-20261223-092200",
   "owner": "MarketAhead A/H 09:15 incremental review",
-  "status": "running",
-  "stage": "deployment_verification",
-  "lease_until": "2026-12-23T09:40:00+08:00",
-  "heartbeat_at": "2026-12-23T09:30:00+08:00",
+  "status": "published",
+  "stage": "completed",
+  "lease_until": null,
+  "heartbeat_at": "2026-12-23T09:32:47+08:00",
   "source_cutoff": "2026-12-23T08:43:00+08:00",
   "main_base_sha": "22fcf343d91eeeb8f0afe25cfcb80709383d733d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -158,6 +158,51 @@
         ],
         "ah_history_manifest_unchanged": true,
         "validation_rerun": true
+      },
+      "production": {
+        "verified_at": "2026-12-23T09:32:47+08:00",
+        "published_commit": "0329c20d78b7d2b475944a2ee5ac267579a8e29c",
+        "homepage": {
+          "url": "https://premarketor.com/",
+          "status": 200,
+          "updated": "2026-12-23 09:23 CST",
+          "bilingual": true,
+          "news_items_each_language": 11,
+          "overnight_items_each_language": 3,
+          "stock_cards_each_language": 6,
+          "no_empty_state": true
+        },
+        "archive": {
+          "url": "https://premarketor.com/history/?date=2026-12-23",
+          "status": 200,
+          "rendered": true,
+          "updated": "2026-12-23 09:23 CST",
+          "bilingual": true,
+          "no_empty_state": true
+        },
+        "json": {
+          "url": "https://premarketor.com/history/data/2026-12-23.json",
+          "status": 200,
+          "date": "2026-12-23",
+          "updated": "2026-12-23 09:23 CST",
+          "ah_entries": 1,
+          "bilingual": true,
+          "stock_cards_each_language": 6,
+          "increment_present": true
+        },
+        "manifest": {
+          "url": "https://premarketor.com/history/manifest.json",
+          "status": 200,
+          "record_present": true,
+          "updated": "2026-12-23 09:23 CST",
+          "types": [
+            "AH"
+          ],
+          "bilingual_summary": true
+        },
+        "concurrent_rankings_refresh_preserved": true,
+        "us_content_preserved": true,
+        "remote_readback_exact": true
       }
     },
     "incremental_validation": {
@@ -173,19 +218,7 @@
       "manifest_history_preserved": true
     }
   },
-  "pending_increment": [
-    {
-      "id": "junting-control-change-termination",
-      "ticker": "301073",
-      "name": "君亭酒店",
-      "category": "risk",
-      "discovered_at": "2026-12-23T09:19:00+08:00",
-      "materiality": "material",
-      "source": "巨潮资讯网/深交所法定披露",
-      "price_feedback": "2026-12-23 09:20 CST竞价约16.20元，较前收17.09元下跌5.21%",
-      "action": "merge_into_bilingual_brief_and_risk_card"
-    }
-  ],
+  "pending_increment": [],
   "published_commit": "0329c20d78b7d2b475944a2ee5ac267579a8e29c",
   "candidate_commit": "0329c20d78b7d2b475944a2ee5ac267579a8e29c",
   "stage_timings": {
@@ -206,8 +239,10 @@
     "incremental_rebased_at": "2026-12-23T09:28:00+08:00",
     "incremental_candidate_commit_created_at": "2026-12-23T09:29:00+08:00",
     "incremental_main_ref_updated_at": "2026-12-23T09:30:00+08:00",
-    "incremental_deployment_verification_started_at": "2026-12-23T09:30:00+08:00"
+    "incremental_deployment_verification_started_at": "2026-12-23T09:30:00+08:00",
+    "incremental_deployment_verified_at": "2026-12-23T09:32:47+08:00",
+    "incremental_completed_at": "2026-12-23T09:32:47+08:00"
   },
   "error": null,
-  "completed_at": "2026-12-23T08:56:00+08:00"
+  "completed_at": "2026-12-23T09:32:47+08:00"
 }
