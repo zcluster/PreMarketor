@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "date": "2026-12-23",
-  "run_id": "ah-20261223-083200",
-  "owner": "MarketAhead A/H weekday morning brief",
-  "status": "published",
-  "stage": "published",
-  "lease_until": null,
-  "heartbeat_at": "2026-12-23T08:56:00+08:00",
+  "run_id": "ah-review-20261223-092200",
+  "owner": "MarketAhead A/H 09:15 incremental review",
+  "status": "running",
+  "stage": "incremental_review",
+  "lease_until": "2026-12-23T09:32:00+08:00",
+  "heartbeat_at": "2026-12-23T09:22:00+08:00",
   "source_cutoff": "2026-12-23T08:43:00+08:00",
   "main_base_sha": "22fcf343d91eeeb8f0afe25cfcb80709383d733d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -81,9 +81,49 @@
         "status": 200,
         "date_present": true
       }
+    },
+    "incremental_review": {
+      "source_cutoff": "2026-12-23T08:43:00+08:00",
+      "reviewed_at": "2026-12-23T09:22:00+08:00",
+      "discovery_sources": [
+        "财联社A股公告速递",
+        "上海证券交易所最新公告",
+        "证券时报",
+        "港交所披露易"
+      ],
+      "items": [
+        {
+          "ticker": "301073",
+          "name": "君亭酒店",
+          "event": "终止筹划控制权变更并于12月23日复牌",
+          "original_source": "巨潮资讯网/深交所法定披露",
+          "price_feedback": "09:20 CST竞价约16.20元，较前收17.09元下跌5.21%",
+          "decision": "material_risk_increment"
+        },
+        {
+          "ticker": "002382",
+          "name": "蓝帆医疗",
+          "event": "控股股东筹划控制权变更，12月23日起停牌不超过2个交易日",
+          "original_source": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225738279.PDF",
+          "price_feedback": "停牌，无有效竞价",
+          "decision": "context_only"
+        }
+      ]
     }
   },
-  "pending_increment": [],
+  "pending_increment": [
+    {
+      "id": "junting-control-change-termination",
+      "ticker": "301073",
+      "name": "君亭酒店",
+      "category": "risk",
+      "discovered_at": "2026-12-23T09:19:00+08:00",
+      "materiality": "material",
+      "source": "巨潮资讯网/深交所法定披露",
+      "price_feedback": "2026-12-23 09:20 CST竞价约16.20元，较前收17.09元下跌5.21%",
+      "action": "merge_into_bilingual_brief_and_risk_card"
+    }
+  ],
   "published_commit": "0f7be97bfc02a8675e896ec82aef9b72b98213f2",
   "candidate_commit": "0f7be97bfc02a8675e896ec82aef9b72b98213f2",
   "stage_timings": {
@@ -97,7 +137,8 @@
     "main_ref_updated_at": "2026-12-23T08:53:00+08:00",
     "deployment_verification_started_at": "2026-12-23T08:53:00+08:00",
     "deployment_verified_at": "2026-12-23T08:56:00+08:00",
-    "completed_at": "2026-12-23T08:56:00+08:00"
+    "completed_at": "2026-12-23T08:56:00+08:00",
+    "incremental_review_started_at": "2026-12-23T09:22:00+08:00"
   },
   "error": null,
   "completed_at": "2026-12-23T08:56:00+08:00"
