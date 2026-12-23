@@ -4,9 +4,9 @@
   "run_id": "ah-review-20261223-092200",
   "owner": "MarketAhead A/H 09:15 incremental review",
   "status": "running",
-  "stage": "candidate_commit_rebased",
-  "lease_until": "2026-12-23T09:38:00+08:00",
-  "heartbeat_at": "2026-12-23T09:28:00+08:00",
+  "stage": "deployment_verification",
+  "lease_until": "2026-12-23T09:40:00+08:00",
+  "heartbeat_at": "2026-12-23T09:30:00+08:00",
   "source_cutoff": "2026-12-23T08:43:00+08:00",
   "main_base_sha": "22fcf343d91eeeb8f0afe25cfcb80709383d733d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -186,8 +186,8 @@
       "action": "merge_into_bilingual_brief_and_risk_card"
     }
   ],
-  "published_commit": "0f7be97bfc02a8675e896ec82aef9b72b98213f2",
-  "candidate_commit": "0f7be97bfc02a8675e896ec82aef9b72b98213f2",
+  "published_commit": "0329c20d78b7d2b475944a2ee5ac267579a8e29c",
+  "candidate_commit": "0329c20d78b7d2b475944a2ee5ac267579a8e29c",
   "stage_timings": {
     "lease_acquired_at": "2026-12-23T08:32:00+08:00",
     "research_started_at": "2026-12-23T08:33:00+08:00",
@@ -203,7 +203,10 @@
     "incremental_review_started_at": "2026-12-23T09:22:00+08:00",
     "incremental_generation_completed_at": "2026-12-23T09:25:00+08:00",
     "incremental_hard_validation_completed_at": "2026-12-23T09:26:00+08:00",
-    "incremental_rebased_at": "2026-12-23T09:28:00+08:00"
+    "incremental_rebased_at": "2026-12-23T09:28:00+08:00",
+    "incremental_candidate_commit_created_at": "2026-12-23T09:29:00+08:00",
+    "incremental_main_ref_updated_at": "2026-12-23T09:30:00+08:00",
+    "incremental_deployment_verification_started_at": "2026-12-23T09:30:00+08:00"
   },
   "error": null,
   "completed_at": "2026-12-23T08:56:00+08:00"
