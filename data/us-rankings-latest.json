@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-23T08:34:32+08:00",
-  "status": "ok",
+  "attemptedAt": "2026-12-23T09:26:26+08:00",
+  "status": "partial",
   "groups": {
     "industry": {
-      "status": "ok",
+      "status": "partial",
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-23T08:34:32+08:00",
+      "fetchedAt": "2026-12-23T09:26:26+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -87,87 +87,18 @@
           }
         }
       ],
-      "bottom": [
-        {
-          "name": "家具、灯具与家电",
-          "nameEn": "Furnishings, Fixtures & Appliances",
-          "code": "BK2426",
-          "changePct": "-3.67%",
-          "leaderName": "Marwynn",
-          "leaderTicker": "MWYN",
-          "leaderChangePct": "+5.10%",
-          "breadth": {
-            "advancers": 10,
-            "decliners": 18,
-            "unchanged": 1
-          }
-        },
-        {
-          "name": "电气设备及零件",
-          "nameEn": "Electrical Equipment & Parts",
-          "code": "BK2493",
-          "changePct": "-3.74%",
-          "leaderName": "RF Industries",
-          "leaderTicker": "RFIL",
-          "leaderChangePct": "+5.14%",
-          "breadth": {
-            "advancers": 12,
-            "decliners": 42,
-            "unchanged": 3
-          }
-        },
-        {
-          "name": "科技仪器",
-          "nameEn": "Scientific & Technical Instruments",
-          "code": "BK2275",
-          "changePct": "-3.82%",
-          "leaderName": "Ainos",
-          "leaderTicker": "AIMD",
-          "leaderChangePct": "+35.40%",
-          "breadth": {
-            "advancers": 8,
-            "decliners": 23,
-            "unchanged": 2
-          }
-        },
-        {
-          "name": "半导体",
-          "nameEn": "Semiconductors",
-          "code": "BK2015",
-          "changePct": "-3.95%",
-          "leaderName": "GCT SEMICONDUCTOR HOLDING INC C/WTS 01/03/2029(TO PUR COM)",
-          "leaderTicker": "GCTS.WS",
-          "leaderChangePct": "+13.51%",
-          "breadth": {
-            "advancers": 3,
-            "decliners": 65,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "半导体设备与材料",
-          "nameEn": "Semiconductor Equipment & Materials",
-          "code": "BK2016",
-          "changePct": "-5.29%",
-          "leaderName": "Atomera",
-          "leaderTicker": "ATOM",
-          "leaderChangePct": "+3.45%",
-          "breadth": {
-            "advancers": 2,
-            "decliners": 29,
-            "unchanged": 0
-          }
-        }
+      "bottom": [],
+      "missing": [
+        "bottom5"
       ],
-      "missing": [],
-      "error": null
+      "error": "TimeoutError: Timeout 20000ms exceeded while waiting for event \"response\""
     },
     "concept": {
       "status": "ok",
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-23T08:34:32+08:00",
+      "fetchedAt": "2026-12-23T09:26:26+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -254,9 +185,9 @@
   "publicationGate": {
     "ready": true,
     "expected_session_date": "2026-12-22",
-    "checked_at": "2026-12-23T08:34:43+08:00",
-    "request_id": "ah-20261223-083200",
-    "groups_sha256": "ee0a56de57f7295592db5936fbe1c323268384bf57a634d405e65338b64cf44a",
+    "checked_at": "2026-12-23T09:27:06+08:00",
+    "request_id": null,
+    "groups_sha256": "fddef1778d41143a43d762cd64f58d8a24c49441d14dbe2103e889bb3fc56456",
     "errors": []
   }
 }
