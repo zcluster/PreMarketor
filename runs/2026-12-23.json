@@ -4,9 +4,9 @@
   "run_id": "ah-review-20261223-092200",
   "owner": "MarketAhead A/H 09:15 incremental review",
   "status": "running",
-  "stage": "incremental_review",
-  "lease_until": "2026-12-23T09:32:00+08:00",
-  "heartbeat_at": "2026-12-23T09:22:00+08:00",
+  "stage": "hard_validation_completed",
+  "lease_until": "2026-12-23T09:36:00+08:00",
+  "heartbeat_at": "2026-12-23T09:26:00+08:00",
   "source_cutoff": "2026-12-23T08:43:00+08:00",
   "main_base_sha": "22fcf343d91eeeb8f0afe25cfcb80709383d733d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -108,7 +108,54 @@
           "price_feedback": "停牌，无有效竞价",
           "decision": "context_only"
         }
-      ]
+      ],
+      "entered_brief": 1,
+      "quote_snapshot": {
+        "source": "Eastmoney delayed endpoint",
+        "quote_time": "2026-12-23T09:20:00+08:00",
+        "existing_cards": [
+          {
+            "ticker": "688498",
+            "change_pct": 1.92
+          },
+          {
+            "ticker": "002428",
+            "change_pct": 1.97
+          },
+          {
+            "ticker": "688517",
+            "change_pct": 0.78
+          },
+          {
+            "ticker": "688296",
+            "change_pct": 1.07
+          },
+          {
+            "ticker": "00884.HK",
+            "change_pct": 0,
+            "market_phase": "preopen"
+          }
+        ],
+        "new_risk": {
+          "ticker": "301073",
+          "change_pct": -5.21
+        },
+        "halted": {
+          "ticker": "002382"
+        }
+      }
+    },
+    "incremental_validation": {
+      "passed": true,
+      "news_items_each_language": 11,
+      "overnight_items_each_language": 3,
+      "stock_cards_each_language": 6,
+      "risk_items_each_language": 6,
+      "marker_only": true,
+      "protected_us_unchanged": true,
+      "class_and_tag_isomorphic": true,
+      "history_non_ah_preserved": true,
+      "manifest_history_preserved": true
     }
   },
   "pending_increment": [
@@ -138,7 +185,9 @@
     "deployment_verification_started_at": "2026-12-23T08:53:00+08:00",
     "deployment_verified_at": "2026-12-23T08:56:00+08:00",
     "completed_at": "2026-12-23T08:56:00+08:00",
-    "incremental_review_started_at": "2026-12-23T09:22:00+08:00"
+    "incremental_review_started_at": "2026-12-23T09:22:00+08:00",
+    "incremental_generation_completed_at": "2026-12-23T09:25:00+08:00",
+    "incremental_hard_validation_completed_at": "2026-12-23T09:26:00+08:00"
   },
   "error": null,
   "completed_at": "2026-12-23T08:56:00+08:00"
