@@ -3,10 +3,10 @@
   "date": "2026-12-23",
   "run_id": "ah-20261223-083200",
   "owner": "MarketAhead A/H weekday morning brief",
-  "status": "running",
-  "stage": "deployment_verification",
-  "lease_until": "2026-12-23T09:03:00+08:00",
-  "heartbeat_at": "2026-12-23T08:53:00+08:00",
+  "status": "published",
+  "stage": "published",
+  "lease_until": null,
+  "heartbeat_at": "2026-12-23T08:56:00+08:00",
   "source_cutoff": "2026-12-23T08:43:00+08:00",
   "main_base_sha": "22fcf343d91eeeb8f0afe25cfcb80709383d733d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -42,6 +42,33 @@
     "hard_validation": {
       "passed": 44,
       "errors": 0
+    },
+    "production": {
+      "homepage": {
+        "url": "https://premarketor.com/",
+        "status": 200,
+        "verified_at": "2026-12-23T08:55:00+08:00",
+        "bilingual": true,
+        "industry_rows": 10,
+        "concept_rows": 5,
+        "stock_cards": 5
+      },
+      "archive": {
+        "url": "https://premarketor.com/history/?date=2026-12-23",
+        "status": 200,
+        "rendered": true
+      },
+      "json": {
+        "url": "https://premarketor.com/history/data/2026-12-23.json",
+        "status": 200,
+        "type": "AH",
+        "bilingual": true
+      },
+      "manifest": {
+        "url": "https://premarketor.com/history/manifest.json",
+        "status": 200,
+        "date_present": true
+      }
     }
   },
   "pending_increment": [],
@@ -56,7 +83,10 @@
     "hard_validation_completed_at": "2026-12-23T08:50:00+08:00",
     "candidate_commit_created_at": "2026-12-23T08:52:00+08:00",
     "main_ref_updated_at": "2026-12-23T08:53:00+08:00",
-    "deployment_verification_started_at": "2026-12-23T08:53:00+08:00"
+    "deployment_verification_started_at": "2026-12-23T08:53:00+08:00",
+    "deployment_verified_at": "2026-12-23T08:56:00+08:00",
+    "completed_at": "2026-12-23T08:56:00+08:00"
   },
-  "error": null
+  "error": null,
+  "completed_at": "2026-12-23T08:56:00+08:00"
 }
