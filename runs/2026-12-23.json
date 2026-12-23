@@ -4,9 +4,9 @@
   "run_id": "ah-20261223-083200",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "stage": "candidate_commit",
-  "lease_until": "2026-12-23T09:00:00+08:00",
-  "heartbeat_at": "2026-12-23T08:50:00+08:00",
+  "stage": "main_commit",
+  "lease_until": "2026-12-23T09:02:00+08:00",
+  "heartbeat_at": "2026-12-23T08:52:00+08:00",
   "source_cutoff": "2026-12-23T08:43:00+08:00",
   "main_base_sha": "22fcf343d91eeeb8f0afe25cfcb80709383d733d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -46,14 +46,15 @@
   },
   "pending_increment": [],
   "published_commit": null,
-  "candidate_commit": null,
+  "candidate_commit": "0f7be97bfc02a8675e896ec82aef9b72b98213f2",
   "stage_timings": {
     "lease_acquired_at": "2026-12-23T08:32:00+08:00",
     "research_started_at": "2026-12-23T08:33:00+08:00",
     "rankings_ready_at": "2026-12-23T08:36:00+08:00",
     "generation_completed_at": "2026-12-23T08:47:00+08:00",
     "hard_validation_started_at": "2026-12-23T08:47:00+08:00",
-    "hard_validation_completed_at": "2026-12-23T08:50:00+08:00"
+    "hard_validation_completed_at": "2026-12-23T08:50:00+08:00",
+    "candidate_commit_created_at": "2026-12-23T08:52:00+08:00"
   },
   "error": null
 }
