@@ -38,7 +38,19 @@
       "expected_session_date": "2026-12-22",
       "requester": "AH"
     },
-    "sources": true,
+    "sources": {
+      "ndrc_major_projects": "turn293631093search2",
+      "ndrc_water_saving": "turn778419781search0",
+      "source_order": "turn778419781search8",
+      "yunnan_germanium": "turn378472405search7",
+      "kingvolt_tender": "turn651345930search7",
+      "heda_buyback": "turn378472405search0",
+      "cifi_petition": "turn378472405search6",
+      "us_cash": "turn206122400news6",
+      "us_global": "turn293410852news12",
+      "runtime_futures": "turn293410852search6",
+      "uam_afterhours": "turn293410852search7"
+    },
     "hard_validation": {
       "passed": 44,
       "errors": 0
