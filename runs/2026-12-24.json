@@ -4,7 +4,7 @@
   "run_id": "ah-review-20261224",
   "owner": "MarketAhead A/H incremental review",
   "status": "running",
-  "stage": "hard_validation",
+  "stage": "candidate_commit",
   "source_cutoff": "2026-12-24T08:43:32+08:00",
   "main_base_sha": "7fed8ed0e47b7280f04e7a168242b62f5e203614",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -1251,7 +1251,43 @@
           ],
           "local_feedback": null
         }
-      ]
+      ],
+      "validation": {
+        "checked_at": "2026-12-24T10:18:56+08:00",
+        "errors": [],
+        "counts": [
+          {
+            "mainNews": 12,
+            "night": 3,
+            "cards": 4,
+            "risk": 4,
+            "assets": 8,
+            "cloud": 12
+          },
+          {
+            "mainNews": 12,
+            "night": 3,
+            "cards": 4,
+            "risk": 4,
+            "assets": 8,
+            "cloud": 12
+          }
+        ],
+        "ranking_major": [
+          "HTCR",
+          "EOSE",
+          "FABC",
+          "BEEP",
+          "BGSF",
+          "APLD",
+          "GDS",
+          "NVDA",
+          "CRWV",
+          "DEFT"
+        ],
+        "protected_us": true,
+        "three_allowed_files": true
+      }
     }
   },
   "pending_increment": [
@@ -1284,11 +1320,12 @@
     "completed": "2026-12-24T08:51:36+08:00",
     "incremental_started": "2026-12-24T10:14:05+08:00",
     "incremental_generation": "2026-12-24T10:15:12+08:00",
-    "incremental_hard_validation": "2026-12-24T10:18:38+08:00"
+    "incremental_hard_validation": "2026-12-24T10:18:38+08:00",
+    "incremental_candidate_commit": "2026-12-24T10:18:56+08:00"
   },
   "error": null,
-  "heartbeat_at": "2026-12-24T10:18:38+08:00",
-  "lease_until": "2026-12-24T10:28:38+08:00",
+  "heartbeat_at": "2026-12-24T10:18:56+08:00",
+  "lease_until": "2026-12-24T10:28:56+08:00",
   "candidate_commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398",
   "completed_at": "2026-12-24T08:51:36+08:00"
 }
