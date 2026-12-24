@@ -4,8 +4,8 @@
   "run_id": "ah-20261224-083528",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "stage": "generation",
-  "source_cutoff": "2026-12-24T08:40:51+08:00",
+  "stage": "translation",
+  "source_cutoff": "2026-12-24T08:43:07+08:00",
   "main_base_sha": "a1d128778c6e7e412639a019e1cfc53982a38db6",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -57,7 +57,582 @@
       "industry": 10,
       "concept": 5,
       "source_cutoff": "2026-12-24T08:40:51+08:00"
-    }
+    },
+    "sources": {
+      "oil": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
+      "cash": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+      "pce": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
+      "fiscal": "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm",
+      "fiscal2": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm",
+      "ndrc": "https://gbdy.ndrc.gov.cn/gbdyzcjd/202612/t20261223_1410785.html",
+      "miit": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
+      "htcr": "https://www.sec.gov/Archives/edgar/data/1892322/000149315226057881/form8-k.htm",
+      "eose": "https://investors.eose.com/news-releases/news-release-details/eos-energy-receive-1485-million-net-proceeds-through-sale",
+      "doe": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+      "apld": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/ex99-1.htm",
+      "deft": "https://www.sec.gov/Archives/edgar/data/1888274/000149315226051470/ex99-1.htm",
+      "gds": "https://www.sec.gov/Archives/edgar/data/1526125/000110465926052038/tm2613076d1_ex99-1.htm",
+      "boyaa": "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=95959",
+      "bei": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740194.PDF",
+      "y": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12778619",
+      "lo": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12777851",
+      "ji": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741964.PDF",
+      "hua": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741484.PDF",
+      "ming": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225740991.PDF",
+      "cd": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741968.PDF",
+      "sf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1223/2026122300921.pdf",
+      "hk": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf",
+      "jin": "https://xnews.jin10.com/details/238280",
+      "cls": "https://m.cls.cn/telegraph",
+      "east": "https://qhweb.eastmoney.com/news/202612233962612069.html",
+      "st": "https://stcn.com/article/list/investment.html"
+    },
+    "domestic_reconciliation": [
+      {
+        "event": "伊朗供应风险暂未升级，油价回吐",
+        "firstAvailable": "Dec23 NY settlement",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
+        ],
+        "impact": "macro",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "美国核心PCE仍高，美股节前缩量修复",
+        "firstAvailable": "Dec23 08:30 ET; close 16:00 ET",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
+          "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+        ],
+        "impact": "macro",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "财政部说明会计数智化推进方向",
+        "firstAvailable": "Dec23 evening policy coverage 18:25; original guidance separately dated",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm",
+          "https://gbdy.ndrc.gov.cn/gbdyzcjd/202612/t20261223_1410785.html"
+        ],
+        "impact": "policy",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "三峡后续专项资金管理办法公开",
+        "firstAvailable": "Dec23 publication; evening discovery 18:15",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm"
+        ],
+        "impact": "policy",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "应用软件指数强但多数成份下跌，芯片修复",
+        "firstAvailable": "Dec23 16:00 ET",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+          "https://www.sec.gov/Archives/edgar/data/1892322/000149315226057881/form8-k.htm"
+        ],
+        "impact": "us_tech",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "IDC与加密主题走强，电气设备不等同于出口受益",
+        "firstAvailable": "Dec23 16:00 ET; DOE Dec23 release",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/ex99-1.htm",
+          "https://www.sec.gov/Archives/edgar/data/1526125/000110465926052038/tm2613076d1_ex99-1.htm",
+          "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+          "https://www.sec.gov/Archives/edgar/data/1888274/000149315226051470/ex99-1.htm",
+          "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=95959"
+        ],
+        "impact": "us_tech",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "北方稀土获控股股东增持计划",
+        "firstAvailable": "Dec23 16:44 discovery",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740194.PDF",
+          "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
+          "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+        ],
+        "impact": "company",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "英集芯拟收购高速光通信芯片标的",
+        "firstAvailable": "Dec23 after close; filing Dec24",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12778619"
+        ],
+        "impact": "domestic_tech",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "龙芯中科拟回购股份用于员工持股或激励",
+        "firstAvailable": "Dec23 after close; filing Dec24",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12777851"
+        ],
+        "impact": "domestic_tech",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "济高发展停牌转ST，另有并购终止和概念澄清",
+        "firstAvailable": "Dec23 evening; Jigao 21:44 discovery",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741964.PDF",
+          "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741484.PDF",
+          "https://static.cninfo.com.cn/finalpage/2026-12-23/1225740991.PDF"
+        ],
+        "impact": "company",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "成都先导披露与辉瑞研究及许可合作",
+        "firstAvailable": "Dec23 after close; filing Dec24",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741968.PDF"
+        ],
+        "impact": "company",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "顺丰房托独立基金单位持有人通过出售和清算方案",
+        "firstAvailable": "Dec23 18:36 HKT",
+        "discovery": [
+          "https://m.cls.cn/telegraph",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html",
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1223/2026122300921.pdf"
+        ],
+        "impact": "company",
+        "importance": "included",
+        "included": true
+      },
+      {
+        "event": "绿地增持、中船定增、招商轮船订船、重药收购、联合体工程中标",
+        "firstAvailable": "2026-12-23 evening",
+        "discovery": [
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://stcn.com/article/list/investment.html"
+        ],
+        "original": [],
+        "impact": "real estate, shipbuilding, shipping, drug distribution, construction",
+        "importance": "issuer-specific; not a stronger market or card signal than verified events",
+        "included": false
+      },
+      {
+        "event": "金十早餐油价上涨",
+        "firstAvailable": "2026-12-24 breakfast",
+        "discovery": [
+          "https://xnews.jin10.com/details/238280"
+        ],
+        "original": [
+          "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
+        ],
+        "impact": "energy",
+        "importance": "prior-cycle figures superseded by matching Dec23 settlement",
+        "included": false
+      }
+    ],
+    "major_mapping": [
+      {
+        "tickers": [
+          "HTCR"
+        ],
+        "decision": "no_candidate",
+        "reason": "HTCR distribution is firm-specific and breadth negative; enterprise accounting is indirect, not earnings.",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1892322/000149315226057881/form8-k.htm",
+          "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm"
+        ],
+        "confirmation": "Look for local software breadth, not one name.",
+        "priceFeedback": "US ranking/after-hours mapped separately; no A/H post-catalyst confirmation"
+      },
+      {
+        "tickers": [
+          "EOSE"
+        ],
+        "decision": "no_candidate",
+        "reason": "US-made energy-storage tax-credit economics are not directly transferable; foreign grid equipment screening is a counterweight.",
+        "sources": [
+          "https://investors.eose.com/news-releases/news-release-details/eos-energy-receive-1485-million-net-proceeds-through-sale",
+          "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric"
+        ],
+        "confirmation": "Review final scope, domestic tenders and sector breadth.",
+        "priceFeedback": "US ranking/after-hours mapped separately; no A/H post-catalyst confirmation"
+      },
+      {
+        "tickers": [
+          "APLD",
+          "DEFT"
+        ],
+        "decision": "no_candidate",
+        "reason": "APLD HPC infrastructure is not token beta; Boyaa 00434 Bitcoin exposure is not SOL or mining.",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/ex99-1.htm",
+          "https://www.sec.gov/Archives/edgar/data/1888274/000149315226051470/ex99-1.htm",
+          "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=95959"
+        ],
+        "confirmation": "Require actual exposure and a fresh A/H catalyst.",
+        "priceFeedback": "US ranking/after-hours mapped separately; no A/H post-catalyst confirmation"
+      },
+      {
+        "tickers": [
+          "GDS",
+          "CRWV"
+        ],
+        "decision": "no_candidate",
+        "reason": "GDS 09698 is directly mapped through the same issuer, but US ADR strength alone is not a new HK company event or verified local confirmation.",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1526125/000110465926052038/tm2613076d1_ex99-1.htm"
+        ],
+        "confirmation": "Verify HK 09698 vs HSTECH in the first 30 minutes; abandon if it loses prior close.",
+        "priceFeedback": "US ranking/after-hours mapped separately; no A/H post-catalyst confirmation"
+      },
+      {
+        "tickers": [
+          "NVDA",
+          "FABC"
+        ],
+        "decision": "conditional_watch",
+        "reason": "Loongson 688047 has a domestic CPU incentive buyback rather than Nvidia revenue linkage; Injoinic 688209 optical merger is indirect; export risk and prior weak prices cap status.",
+        "sources": [
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12777851",
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12778619",
+          "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+        ],
+        "confirmation": "Hold prior close and beat local peers first 30 minutes; drop on sustained weakness.",
+        "priceFeedback": "688047 83.08 -0.86%; 688209 23.83 -5.81%, before filings"
+      },
+      {
+        "tickers": [
+          "CRML"
+        ],
+        "decision": "conditional_watch",
+        "reason": "Northern Rare Earth 600111 has independent shareholder purchase plan; reported Chinese export restrictions are unconfirmed and not automatically positive domestically.",
+        "sources": [
+          "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740194.PDF",
+          "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
+          "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+        ],
+        "confirmation": "Watch sector breadth and actual purchases; thesis fails on persistent underperformance.",
+        "priceFeedback": "600111 Dec23 35.09 +0.31% before filing"
+      }
+    ],
+    "overnight_comparison": [
+      {
+        "group": "industry",
+        "name": "应用软件",
+        "rank": 1,
+        "side": "top",
+        "ticker": "HTCR",
+        "cash": "+5.18%",
+        "leaderCash": "+141.42%",
+        "current": [
+          "-0.75",
+          "08:30",
+          "potential_reversal"
+        ],
+        "decision": "potential_reversal",
+        "source": "https://stockanalysis.com/stocks/htcr/"
+      },
+      {
+        "group": "industry",
+        "name": "电气设备及零件",
+        "rank": 2,
+        "side": "top",
+        "ticker": "EOSE",
+        "cash": "+2.92%",
+        "leaderCash": "+12.21%",
+        "current": [
+          "-0.01",
+          "08:03",
+          "divergence"
+        ],
+        "decision": "divergence",
+        "source": "https://stockanalysis.com/stocks/eose/"
+      },
+      {
+        "group": "industry",
+        "name": "纺织制造",
+        "rank": 3,
+        "side": "top",
+        "ticker": "SMJF",
+        "cash": "+2.55%",
+        "leaderCash": "+5.42%",
+        "current": [
+          "0.00",
+          "07:30",
+          "not_confirmed"
+        ],
+        "decision": "not_confirmed",
+        "source": "https://stockanalysis.com/stocks/smjf/"
+      },
+      {
+        "group": "industry",
+        "name": "计算机硬件",
+        "rank": 4,
+        "side": "top",
+        "ticker": "FFR",
+        "cash": "+2.39%",
+        "leaderCash": "+15.31%",
+        "current": [
+          "+8.67",
+          "08:02",
+          "confirmation"
+        ],
+        "decision": "confirmation",
+        "source": "https://stockanalysis.com/stocks/ffr/"
+      },
+      {
+        "group": "industry",
+        "name": "半导体",
+        "rank": 5,
+        "side": "top",
+        "ticker": "FABC",
+        "cash": "+2.30%",
+        "leaderCash": "+11.29%",
+        "current": null,
+        "decision": "unavailable",
+        "source": "https://stockanalysis.com/stocks/fabc/"
+      },
+      {
+        "group": "industry",
+        "name": "教育培训",
+        "rank": 1,
+        "side": "bottom",
+        "ticker": "JDZG",
+        "cash": "-1.01%",
+        "leaderCash": "+38.32%",
+        "current": [
+          "+6.76",
+          "08:09",
+          "potential_reversal"
+        ],
+        "decision": "potential_reversal",
+        "source": "https://stockanalysis.com/stocks/jdzg/"
+      },
+      {
+        "group": "industry",
+        "name": "医药零售",
+        "rank": 2,
+        "side": "bottom",
+        "ticker": "RDGT",
+        "cash": "-1.02%",
+        "leaderCash": "+0.13%",
+        "current": null,
+        "decision": "unavailable",
+        "source": "https://stockanalysis.com/stocks/rdgt/"
+      },
+      {
+        "group": "industry",
+        "name": "抵押贷款金融",
+        "rank": 3,
+        "side": "bottom",
+        "ticker": "GHI",
+        "cash": "-1.91%",
+        "leaderCash": "+3.06%",
+        "current": null,
+        "decision": "unavailable",
+        "source": "https://stockanalysis.com/stocks/ghi/"
+      },
+      {
+        "group": "industry",
+        "name": "基础设施运营",
+        "rank": 4,
+        "side": "bottom",
+        "ticker": "BEEP",
+        "cash": "-1.92%",
+        "leaderCash": "-1.92%",
+        "current": null,
+        "decision": "unavailable",
+        "source": "https://stockanalysis.com/stocks/beep/"
+      },
+      {
+        "group": "industry",
+        "name": "人力资源与就业服务",
+        "rank": 5,
+        "side": "bottom",
+        "ticker": "BGSF",
+        "cash": "-2.17%",
+        "leaderCash": "+8.03%",
+        "current": [
+          "0.00",
+          "08:00",
+          "not_confirmed"
+        ],
+        "decision": "not_confirmed",
+        "source": "https://stockanalysis.com/stocks/bgsf/"
+      },
+      {
+        "group": "concept",
+        "name": "加密矿企",
+        "rank": 1,
+        "side": "top",
+        "ticker": "APLD",
+        "cash": "+4.07%",
+        "leaderCash": "+8.43%",
+        "current": [
+          "-0.17",
+          "08:40",
+          "potential_reversal"
+        ],
+        "decision": "potential_reversal",
+        "source": "https://stockanalysis.com/stocks/apld/"
+      },
+      {
+        "group": "concept",
+        "name": "IDC概念",
+        "rank": 2,
+        "side": "top",
+        "ticker": "GDS",
+        "cash": "+3.72%",
+        "leaderCash": "+5.09%",
+        "current": [
+          "+0.43",
+          "05:34",
+          "older_not_confirmed"
+        ],
+        "decision": "older_not_confirmed",
+        "source": "https://stockanalysis.com/stocks/gds/"
+      },
+      {
+        "group": "concept",
+        "name": "CPU概念",
+        "rank": 3,
+        "side": "top",
+        "ticker": "NVDA",
+        "cash": "+3.62%",
+        "leaderCash": "+4.36%",
+        "current": [
+          "-0.22",
+          "08:13",
+          "potential_reversal"
+        ],
+        "decision": "potential_reversal",
+        "source": "https://stockanalysis.com/stocks/nvda/"
+      },
+      {
+        "group": "concept",
+        "name": "英伟达持仓概念",
+        "rank": 4,
+        "side": "top",
+        "ticker": "CRWV",
+        "cash": "+2.86%",
+        "leaderCash": "+6.64%",
+        "current": [
+          "+0.47",
+          "08:30",
+          "confirmation"
+        ],
+        "decision": "confirmation",
+        "source": "https://stockanalysis.com/stocks/crwv/"
+      },
+      {
+        "group": "concept",
+        "name": "SOL储备概念",
+        "rank": 5,
+        "side": "top",
+        "ticker": "DEFT",
+        "cash": "+2.78%",
+        "leaderCash": "+8.77%",
+        "current": null,
+        "decision": "unavailable",
+        "source": "https://stockanalysis.com/stocks/deft/"
+      }
+    ],
+    "hk_verified": {
+      "ticker": "02191",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1223/2026122300921.pdf",
+      "time": "2026-12-23T18:36:00+08:00",
+      "votes_for": "99.99%",
+      "prior_close": "HKD3.235 +0.15% at 16:08",
+      "risks": "completion, distribution and delisting"
+    },
+    "akshare_use": "Dec23 prior-session only"
   },
   "pending_increment": [],
   "published_commit": null,
@@ -67,9 +642,10 @@
     "research": "2026-12-24T08:36:22+08:00",
     "research_rankings_ready": "2026-12-24T08:37:04+08:00",
     "research_company_verification": "2026-12-24T08:38:58+08:00",
-    "generation": "2026-12-24T08:40:51+08:00"
+    "generation": "2026-12-24T08:40:51+08:00",
+    "translation": "2026-12-24T08:43:07+08:00"
   },
   "error": null,
-  "heartbeat_at": "2026-12-24T08:40:51+08:00",
-  "lease_until": "2026-12-24T08:50:51+08:00"
+  "heartbeat_at": "2026-12-24T08:43:07+08:00",
+  "lease_until": "2026-12-24T08:53:07+08:00"
 }
