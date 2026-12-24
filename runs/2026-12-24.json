@@ -4,8 +4,8 @@
   "run_id": "ah-20261224-083528",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "stage": "research_company_verification",
-  "source_cutoff": null,
+  "stage": "generation",
+  "source_cutoff": "2026-12-24T08:40:51+08:00",
   "main_base_sha": "a1d128778c6e7e412639a019e1cfc53982a38db6",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -50,7 +50,14 @@
       "https://m.cls.cn/telegraph",
       "https://qhweb.eastmoney.com/news/202612233962612069.html",
       "https://stcn.com/article/list/investment.html"
-    ]
+    ],
+    "checks": {
+      "latest_rules_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+      "rankings_ready": true,
+      "industry": 10,
+      "concept": 5,
+      "source_cutoff": "2026-12-24T08:40:51+08:00"
+    }
   },
   "pending_increment": [],
   "published_commit": null,
@@ -59,9 +66,10 @@
     "rankings_gate": "2026-12-24T08:35:28+08:00",
     "research": "2026-12-24T08:36:22+08:00",
     "research_rankings_ready": "2026-12-24T08:37:04+08:00",
-    "research_company_verification": "2026-12-24T08:38:58+08:00"
+    "research_company_verification": "2026-12-24T08:38:58+08:00",
+    "generation": "2026-12-24T08:40:51+08:00"
   },
   "error": null,
-  "heartbeat_at": "2026-12-24T08:38:58+08:00",
-  "lease_until": "2026-12-24T08:48:58+08:00"
+  "heartbeat_at": "2026-12-24T08:40:51+08:00",
+  "lease_until": "2026-12-24T08:50:51+08:00"
 }
