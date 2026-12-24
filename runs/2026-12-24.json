@@ -4,7 +4,7 @@
   "run_id": "ah-20261224-083528",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "stage": "research_rankings_ready",
+  "stage": "research_company_verification",
   "source_cutoff": null,
   "main_base_sha": "a1d128778c6e7e412639a019e1cfc53982a38db6",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -39,7 +39,18 @@
       "errors": [],
       "sha": "1b65285ec405fa1585aa1feb9e6885b952109f8e",
       "at": "2026-12-24T08:36:28+08:00"
-    }
+    },
+    "calendars": {
+      "US": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79",
+      "HK": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf",
+      "A": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml"
+    },
+    "discovery": [
+      "https://xnews.jin10.com/details/238280",
+      "https://m.cls.cn/telegraph",
+      "https://qhweb.eastmoney.com/news/202612233962612069.html",
+      "https://stcn.com/article/list/investment.html"
+    ]
   },
   "pending_increment": [],
   "published_commit": null,
@@ -47,9 +58,10 @@
     "lease_acquired_at": "2026-12-24T08:35:28+08:00",
     "rankings_gate": "2026-12-24T08:35:28+08:00",
     "research": "2026-12-24T08:36:22+08:00",
-    "research_rankings_ready": "2026-12-24T08:37:04+08:00"
+    "research_rankings_ready": "2026-12-24T08:37:04+08:00",
+    "research_company_verification": "2026-12-24T08:38:58+08:00"
   },
   "error": null,
-  "heartbeat_at": "2026-12-24T08:37:04+08:00",
-  "lease_until": "2026-12-24T08:47:04+08:00"
+  "heartbeat_at": "2026-12-24T08:38:58+08:00",
+  "lease_until": "2026-12-24T08:48:58+08:00"
 }
