@@ -4,7 +4,7 @@
   "run_id": "ah-20261224-083528",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "stage": "translation",
+  "stage": "hard_validation",
   "source_cutoff": "2026-12-24T08:43:07+08:00",
   "main_base_sha": "a1d128778c6e7e412639a019e1cfc53982a38db6",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -619,8 +619,12 @@
         "ticker": "DEFT",
         "cash": "+2.78%",
         "leaderCash": "+8.77%",
-        "current": null,
-        "decision": "unavailable",
+        "current": [
+          "-1.69",
+          "08:17",
+          "potential_reversal"
+        ],
+        "decision": "potential_reversal",
         "source": "https://stockanalysis.com/stocks/deft/"
       }
     ],
@@ -632,7 +636,42 @@
       "prior_close": "HKD3.235 +0.15% at 16:08",
       "risks": "completion, distribution and delisting"
     },
-    "akshare_use": "Dec23 prior-session only"
+    "akshare_use": "Dec23 prior-session only",
+    "runtime_fetch": "2026-12-24T08:43:32+08:00",
+    "cards": [
+      {
+        "ticker": "600111",
+        "status": "watch",
+        "source": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740194.PDF",
+        "fact": "拟增持6亿至12亿元，不超过总股本2%；12月23日收35.09元、+0.31%，公告后价格未知。",
+        "confirmation": "开盘前30分钟守住35.09元且强于稀土同业，并等待增持实施披露。",
+        "risk": "12个月窗口和贷款承诺不等于买入；若板块冲高回落、持续低于前收或计划变更，条件失效。"
+      },
+      {
+        "ticker": "688209",
+        "status": "watch",
+        "source": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12778619",
+        "fact": "拟以约6.48亿元取得亿芯源65%股权；12月23日收23.83元、-5.81%，公告后价格未知。",
+        "confirmation": "首30分钟稳住23.83元、跑赢光通信芯片同业，等待各交割条件和融资落地。",
+        "risk": "挂牌与交割仍未完成，贷款、商誉减值和整合可能侵蚀回报。若延续前日弱势或交易条件变差，停止关注。"
+      },
+      {
+        "ticker": "688047",
+        "status": "watch",
+        "source": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12777851",
+        "fact": "拟回购4000万至5000万元用于员工持股或激励；12月23日收83.08元、-0.86%，公告后价格未知。",
+        "confirmation": "首30分钟守住83.08元并优于国产CPU同业，观察实际成交及产品订单。",
+        "risk": "并非注销，个别大股东未来6个月可能减持；跌破前收且板块转弱或迟迟未回购则失效。"
+      },
+      {
+        "ticker": "600807",
+        "status": "avoid",
+        "source": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741964.PDF",
+        "fact": "累计67,097.89万元被冻结，占审计货币资金82.41%；12月23日收2.05元、-4.21%，12月24日停牌。",
+        "confirmation": "不设多头触发；待账户解冻、诉讼风险缓解并有正式披露后才复评。",
+        "risk": "12月25日复牌实施其他风险警示，留意流动性与进一步诉讼风险。"
+      }
+    ]
   },
   "pending_increment": [],
   "published_commit": null,
@@ -643,9 +682,10 @@
     "research_rankings_ready": "2026-12-24T08:37:04+08:00",
     "research_company_verification": "2026-12-24T08:38:58+08:00",
     "generation": "2026-12-24T08:40:51+08:00",
-    "translation": "2026-12-24T08:43:07+08:00"
+    "translation": "2026-12-24T08:43:07+08:00",
+    "hard_validation": "2026-12-24T08:47:06+08:00"
   },
   "error": null,
-  "heartbeat_at": "2026-12-24T08:43:07+08:00",
-  "lease_until": "2026-12-24T08:53:07+08:00"
+  "heartbeat_at": "2026-12-24T08:47:06+08:00",
+  "lease_until": "2026-12-24T08:57:06+08:00"
 }
