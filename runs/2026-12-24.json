@@ -3,8 +3,8 @@
   "date": "2026-12-24",
   "run_id": "ah-20261224-083528",
   "owner": "MarketAhead A/H weekday morning brief",
-  "status": "running",
-  "stage": "deployment_verification",
+  "status": "published",
+  "stage": "completed",
   "source_cutoff": "2026-12-24T08:43:32+08:00",
   "main_base_sha": "a1d128778c6e7e412639a019e1cfc53982a38db6",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -692,7 +692,55 @@
     ],
     "validation": {
       "count": 105
-    }
+    },
+    "github_remote": {
+      "commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398",
+      "validated": {
+        "count": 105
+      },
+      "files": [
+        "index.html",
+        "history/data/2026-12-24.json",
+        "history/manifest.json"
+      ]
+    },
+    "production": {
+      "verified_at": "2026-12-24T08:51:36+08:00",
+      "method": "production DOM and directly navigated JSON",
+      "homepage": {
+        "url": "https://premarketor.com/",
+        "language_modes": [
+          "zh",
+          "en"
+        ],
+        "major_news": 12,
+        "overnight_items": 3,
+        "stock_cards": 4,
+        "industry": 10,
+        "concept": 5
+      },
+      "archive": {
+        "url": "https://premarketor.com/history/?date=2026-12-24",
+        "rendered": true,
+        "empty": false
+      },
+      "archive_json": {
+        "date": "2026-12-24",
+        "ah_entries": 1,
+        "bilingual": true
+      },
+      "manifest": {
+        "records": 91,
+        "today_types": [
+          "AH"
+        ],
+        "prior_types": [
+          "AH",
+          "US"
+        ]
+      }
+    },
+    "timing_wall_seconds": 968
   },
   "pending_increment": [],
   "published_commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398",
@@ -707,10 +755,12 @@
     "hard_validation": "2026-12-24T08:47:06+08:00",
     "candidate_commit": "2026-12-24T08:48:38+08:00",
     "main_commit": "2026-12-24T08:49:22+08:00",
-    "deployment_verification": "2026-12-24T08:49:45+08:00"
+    "deployment_verification": "2026-12-24T08:49:45+08:00",
+    "completed": "2026-12-24T08:51:36+08:00"
   },
   "error": null,
-  "heartbeat_at": "2026-12-24T08:49:45+08:00",
-  "lease_until": "2026-12-24T08:59:45+08:00",
-  "candidate_commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398"
+  "heartbeat_at": "2026-12-24T08:51:36+08:00",
+  "lease_until": "2026-12-24T08:51:36+08:00",
+  "candidate_commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398",
+  "completed_at": "2026-12-24T08:51:36+08:00"
 }
