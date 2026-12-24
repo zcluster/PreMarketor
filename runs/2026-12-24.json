@@ -4,8 +4,8 @@
   "run_id": "ah-20261224-083528",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "stage": "hard_validation",
-  "source_cutoff": "2026-12-24T08:43:07+08:00",
+  "stage": "candidate_commit",
+  "source_cutoff": "2026-12-24T08:43:32+08:00",
   "main_base_sha": "a1d128778c6e7e412639a019e1cfc53982a38db6",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -400,6 +400,24 @@
         ],
         "confirmation": "Watch sector breadth and actual purchases; thesis fails on persistent underperformance.",
         "priceFeedback": "600111 Dec23 35.09 +0.31% before filing"
+      },
+      {
+        "tickers": [
+          "JDZG",
+          "RDGT",
+          "GHI",
+          "BEEP",
+          "BGSF"
+        ],
+        "decision": "no_candidate",
+        "reason": "Education and pharmacy are US business models with no verified direct local trigger; US mortgage yields, parking assets and staffing are sector context only. JDZG's rise does not reverse education breadth.",
+        "sources": [
+          "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+          "https://qhweb.eastmoney.com/news/202612233962612069.html",
+          "https://m.cls.cn/telegraph"
+        ],
+        "confirmation": "Require local new company filing and confirm local sector breadth; not inferred from U.S. leaders.",
+        "priceFeedback": "No confirmed direct A/H candidate. US after-hours audit retained."
       }
     ],
     "overnight_comparison": [
@@ -671,7 +689,10 @@
         "confirmation": "不设多头触发；待账户解冻、诉讼风险缓解并有正式披露后才复评。",
         "risk": "12月25日复牌实施其他风险警示，留意流动性与进一步诉讼风险。"
       }
-    ]
+    ],
+    "validation": {
+      "count": 105
+    }
   },
   "pending_increment": [],
   "published_commit": null,
@@ -683,9 +704,10 @@
     "research_company_verification": "2026-12-24T08:38:58+08:00",
     "generation": "2026-12-24T08:40:51+08:00",
     "translation": "2026-12-24T08:43:07+08:00",
-    "hard_validation": "2026-12-24T08:47:06+08:00"
+    "hard_validation": "2026-12-24T08:47:06+08:00",
+    "candidate_commit": "2026-12-24T08:48:38+08:00"
   },
   "error": null,
-  "heartbeat_at": "2026-12-24T08:47:06+08:00",
-  "lease_until": "2026-12-24T08:57:06+08:00"
+  "heartbeat_at": "2026-12-24T08:48:38+08:00",
+  "lease_until": "2026-12-24T08:58:38+08:00"
 }
