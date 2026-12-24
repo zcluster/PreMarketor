@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-24 08:47 CST",
+  "generatedAt": "2026-12-24 10:17 CST",
   "records": [
     {
       "date": "2026-12-24",
-      "title": "美股芯片反弹、软件与加密盘后分化；港股半日市，关注稀土增持与光芯片并购",
-      "summary": "美股芯片修复但A股上一交易日宽度偏弱，软件、CPU及加密代表股盘后出现反向。港股仅上午交易；北方稀土、英集芯、龙芯中科列条件关注，济高发展列回避。",
-      "updated": "2026-12-24 08:47 CST",
+      "title": "关税休战延期、A/H芯片分化；北方稀土回落，中创新航拟向小米子公司配股",
+      "summary": "美方称关税休战延至2027年7月10日，芯片与稀土限制仍未解决。10:13延迟行情中芯国际A/H双弱、万国数据港股逆势，北方稀土跌破前收；中创新航获小米子公司有条件认购，关注摊薄和交割。",
+      "updated": "2026-12-24 10:17 CST",
       "types": [
         "AH"
       ],
       "file": "history/data/2026-12-24.json",
-      "title_en": "U.S. chips rebound as software and crypto diverge after hours; Hong Kong half-day, rare-earth purchases and optical-chip M&A in focus",
-      "summary_en": "U.S. chips rebounded against weak prior A-share breadth, while software, CPU and crypto leaders softened after hours. Hong Kong trades only in the morning. Northern Rare Earth, Injoinic and Loongson are Conditional Watch; Jigao is Avoid."
+      "title_en": "Tariff truce extended as A/H chips diverge; Northern Rare Earth fades and CALB plans Xiaomi-unit share issue",
+      "summary_en": "U.S. officials reported a tariff-truce extension to July 10, 2027, without resolving chip or rare-earth restrictions. Around 10:13, both SMIC listings lagged, Hong Kong GDS rose and Northern Rare Earth broke its prior close. Xiaomi's unit conditionally agreed to subscribe for CALB shares, with dilution and closing risks."
     },
     {
       "date": "2026-12-23",
@@ -1016,5 +1016,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-24 08:47 CST"
+  "updated": "2026-12-24 10:17 CST"
 }
