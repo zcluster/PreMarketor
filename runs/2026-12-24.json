@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "run_id": "ah-20261224-083528",
-  "owner": "MarketAhead A/H weekday morning brief",
-  "status": "published",
-  "stage": "completed",
+  "run_id": "ah-review-20261224",
+  "owner": "MarketAhead A/H incremental review",
+  "status": "running",
+  "stage": "research",
   "source_cutoff": "2026-12-24T08:43:32+08:00",
-  "main_base_sha": "a1d128778c6e7e412639a019e1cfc53982a38db6",
+  "main_base_sha": "7fed8ed0e47b7280f04e7a168242b62f5e203614",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rules": {
@@ -740,7 +740,12 @@
         ]
       }
     },
-    "timing_wall_seconds": 968
+    "timing_wall_seconds": 968,
+    "incremental_review": {
+      "first_run_commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398",
+      "source_cutoff": "2026-12-24T08:43:32+08:00",
+      "started_at": "2026-12-24T10:14:05+08:00"
+    }
   },
   "pending_increment": [],
   "published_commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398",
@@ -756,11 +761,12 @@
     "candidate_commit": "2026-12-24T08:48:38+08:00",
     "main_commit": "2026-12-24T08:49:22+08:00",
     "deployment_verification": "2026-12-24T08:49:45+08:00",
-    "completed": "2026-12-24T08:51:36+08:00"
+    "completed": "2026-12-24T08:51:36+08:00",
+    "incremental_started": "2026-12-24T10:14:05+08:00"
   },
   "error": null,
-  "heartbeat_at": "2026-12-24T08:51:36+08:00",
-  "lease_until": "2026-12-24T08:51:36+08:00",
+  "heartbeat_at": "2026-12-24T10:14:05+08:00",
+  "lease_until": "2026-12-24T10:24:05+08:00",
   "candidate_commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398",
   "completed_at": "2026-12-24T08:51:36+08:00"
 }
