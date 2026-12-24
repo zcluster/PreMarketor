@@ -4,7 +4,7 @@
   "run_id": "ah-review-20261224",
   "owner": "MarketAhead A/H incremental review",
   "status": "running",
-  "stage": "generation_and_translation",
+  "stage": "hard_validation",
   "source_cutoff": "2026-12-24T08:43:32+08:00",
   "main_base_sha": "7fed8ed0e47b7280f04e7a168242b62f5e203614",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -820,7 +820,438 @@
         "halted": [
           "600807"
         ]
-      }
+      },
+      "rank_reconciliation": [
+        {
+          "row": "应用软件",
+          "ticker": "HTCR",
+          "change": "+5.18%",
+          "leader_change": "+141.42%",
+          "quote": {
+            "group": "industry",
+            "name": "应用软件",
+            "rank": 1,
+            "side": "top",
+            "ticker": "HTCR",
+            "cash": "+5.18%",
+            "leaderCash": "+141.42%",
+            "current": [
+              "-0.75",
+              "08:30",
+              "potential_reversal"
+            ],
+            "decision": "potential_reversal",
+            "source": "https://stockanalysis.com/stocks/htcr/"
+          },
+          "decision": "no_candidate",
+          "reason": "HTCR distribution is firm-specific and breadth negative; enterprise accounting is indirect, not earnings.",
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1892322/000149315226057881/form8-k.htm",
+            "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "电气设备及零件",
+          "ticker": "EOSE",
+          "change": "+2.92%",
+          "leader_change": "+12.21%",
+          "quote": {
+            "group": "industry",
+            "name": "电气设备及零件",
+            "rank": 2,
+            "side": "top",
+            "ticker": "EOSE",
+            "cash": "+2.92%",
+            "leaderCash": "+12.21%",
+            "current": [
+              "-0.01",
+              "08:03",
+              "divergence"
+            ],
+            "decision": "divergence",
+            "source": "https://stockanalysis.com/stocks/eose/"
+          },
+          "decision": "no_candidate",
+          "reason": "US-made energy-storage tax-credit economics are not directly transferable; foreign grid equipment screening is a counterweight.",
+          "sources": [
+            "https://investors.eose.com/news-releases/news-release-details/eos-energy-receive-1485-million-net-proceeds-through-sale",
+            "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "纺织制造",
+          "ticker": "SMJF",
+          "change": "+2.55%",
+          "leader_change": "+5.42%",
+          "quote": {
+            "group": "industry",
+            "name": "纺织制造",
+            "rank": 3,
+            "side": "top",
+            "ticker": "SMJF",
+            "cash": "+2.55%",
+            "leaderCash": "+5.42%",
+            "current": [
+              "0.00",
+              "07:30",
+              "not_confirmed"
+            ],
+            "decision": "not_confirmed",
+            "source": "https://stockanalysis.com/stocks/smjf/"
+          },
+          "decision": "no_candidate",
+          "reason": "small cohort; SMJF issuer-specific and no related verified A/H catalyst",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "计算机硬件",
+          "ticker": "FFR",
+          "change": "+2.39%",
+          "leader_change": "+15.31%",
+          "quote": {
+            "group": "industry",
+            "name": "计算机硬件",
+            "rank": 4,
+            "side": "top",
+            "ticker": "FFR",
+            "cash": "+2.39%",
+            "leaderCash": "+15.31%",
+            "current": [
+              "+8.67",
+              "08:02",
+              "confirmation"
+            ],
+            "decision": "confirmation",
+            "source": "https://stockanalysis.com/stocks/ffr/"
+          },
+          "decision": "no_candidate",
+          "reason": "balanced group breadth and no verified A/H linkage to FFR",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "半导体",
+          "ticker": "FABC",
+          "change": "+2.30%",
+          "leader_change": "+11.29%",
+          "quote": {
+            "group": "industry",
+            "name": "半导体",
+            "rank": 5,
+            "side": "top",
+            "ticker": "FABC",
+            "cash": "+2.30%",
+            "leaderCash": "+11.29%",
+            "current": null,
+            "decision": "unavailable",
+            "source": "https://stockanalysis.com/stocks/fabc/"
+          },
+          "decision": "conditional_watch",
+          "reason": "Loongson 688047 has a domestic CPU incentive buyback rather than Nvidia revenue linkage; Injoinic 688209 optical merger is indirect; export risk and prior weak prices cap status.",
+          "sources": [
+            "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12777851",
+            "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12778619",
+            "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "教育培训",
+          "ticker": "JDZG",
+          "change": "-1.01%",
+          "leader_change": "+38.32%",
+          "quote": {
+            "group": "industry",
+            "name": "教育培训",
+            "rank": 1,
+            "side": "bottom",
+            "ticker": "JDZG",
+            "cash": "-1.01%",
+            "leaderCash": "+38.32%",
+            "current": [
+              "+6.76",
+              "08:09",
+              "potential_reversal"
+            ],
+            "decision": "potential_reversal",
+            "source": "https://stockanalysis.com/stocks/jdzg/"
+          },
+          "decision": "no_candidate",
+          "reason": "Education and pharmacy are US business models with no verified direct local trigger; US mortgage yields, parking assets and staffing are sector context only. JDZG's rise does not reverse education breadth.",
+          "sources": [
+            "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+            "https://qhweb.eastmoney.com/news/202612233962612069.html",
+            "https://m.cls.cn/telegraph"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "医药零售",
+          "ticker": "RDGT",
+          "change": "-1.02%",
+          "leader_change": "+0.13%",
+          "quote": {
+            "group": "industry",
+            "name": "医药零售",
+            "rank": 2,
+            "side": "bottom",
+            "ticker": "RDGT",
+            "cash": "-1.02%",
+            "leaderCash": "+0.13%",
+            "current": null,
+            "decision": "unavailable",
+            "source": "https://stockanalysis.com/stocks/rdgt/"
+          },
+          "decision": "no_candidate",
+          "reason": "Education and pharmacy are US business models with no verified direct local trigger; US mortgage yields, parking assets and staffing are sector context only. JDZG's rise does not reverse education breadth.",
+          "sources": [
+            "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+            "https://qhweb.eastmoney.com/news/202612233962612069.html",
+            "https://m.cls.cn/telegraph"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "抵押贷款金融",
+          "ticker": "GHI",
+          "change": "-1.91%",
+          "leader_change": "+3.06%",
+          "quote": {
+            "group": "industry",
+            "name": "抵押贷款金融",
+            "rank": 3,
+            "side": "bottom",
+            "ticker": "GHI",
+            "cash": "-1.91%",
+            "leaderCash": "+3.06%",
+            "current": null,
+            "decision": "unavailable",
+            "source": "https://stockanalysis.com/stocks/ghi/"
+          },
+          "decision": "no_candidate",
+          "reason": "Education and pharmacy are US business models with no verified direct local trigger; US mortgage yields, parking assets and staffing are sector context only. JDZG's rise does not reverse education breadth.",
+          "sources": [
+            "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+            "https://qhweb.eastmoney.com/news/202612233962612069.html",
+            "https://m.cls.cn/telegraph"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "基础设施运营",
+          "ticker": "BEEP",
+          "change": "-1.92%",
+          "leader_change": "-1.92%",
+          "quote": {
+            "group": "industry",
+            "name": "基础设施运营",
+            "rank": 4,
+            "side": "bottom",
+            "ticker": "BEEP",
+            "cash": "-1.92%",
+            "leaderCash": "-1.92%",
+            "current": null,
+            "decision": "unavailable",
+            "source": "https://stockanalysis.com/stocks/beep/"
+          },
+          "decision": "no_candidate",
+          "reason": "Education and pharmacy are US business models with no verified direct local trigger; US mortgage yields, parking assets and staffing are sector context only. JDZG's rise does not reverse education breadth.",
+          "sources": [
+            "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+            "https://qhweb.eastmoney.com/news/202612233962612069.html",
+            "https://m.cls.cn/telegraph"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "人力资源与就业服务",
+          "ticker": "BGSF",
+          "change": "-2.17%",
+          "leader_change": "+8.03%",
+          "quote": {
+            "group": "industry",
+            "name": "人力资源与就业服务",
+            "rank": 5,
+            "side": "bottom",
+            "ticker": "BGSF",
+            "cash": "-2.17%",
+            "leaderCash": "+8.03%",
+            "current": [
+              "0.00",
+              "08:00",
+              "not_confirmed"
+            ],
+            "decision": "not_confirmed",
+            "source": "https://stockanalysis.com/stocks/bgsf/"
+          },
+          "decision": "no_candidate",
+          "reason": "Education and pharmacy are US business models with no verified direct local trigger; US mortgage yields, parking assets and staffing are sector context only. JDZG's rise does not reverse education breadth.",
+          "sources": [
+            "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+            "https://qhweb.eastmoney.com/news/202612233962612069.html",
+            "https://m.cls.cn/telegraph"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "加密矿企",
+          "ticker": "APLD",
+          "change": "+4.07%",
+          "leader_change": "+8.43%",
+          "quote": {
+            "group": "concept",
+            "name": "加密矿企",
+            "rank": 1,
+            "side": "top",
+            "ticker": "APLD",
+            "cash": "+4.07%",
+            "leaderCash": "+8.43%",
+            "current": [
+              "-0.17",
+              "08:40",
+              "potential_reversal"
+            ],
+            "decision": "potential_reversal",
+            "source": "https://stockanalysis.com/stocks/apld/"
+          },
+          "decision": "no_candidate",
+          "reason": "APLD HPC infrastructure is not token beta; Boyaa 00434 Bitcoin exposure is not SOL or mining.",
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/ex99-1.htm",
+            "https://www.sec.gov/Archives/edgar/data/1888274/000149315226051470/ex99-1.htm",
+            "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=95959"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "IDC概念",
+          "ticker": "GDS",
+          "change": "+3.72%",
+          "leader_change": "+5.09%",
+          "quote": {
+            "group": "concept",
+            "name": "IDC概念",
+            "rank": 2,
+            "side": "top",
+            "ticker": "GDS",
+            "cash": "+3.72%",
+            "leaderCash": "+5.09%",
+            "current": [
+              "+0.43",
+              "05:34",
+              "older_not_confirmed"
+            ],
+            "decision": "older_not_confirmed",
+            "source": "https://stockanalysis.com/stocks/gds/"
+          },
+          "decision": "no_candidate",
+          "reason": "GDS 09698 is directly mapped through the same issuer, but US ADR strength alone is not a new HK company event or verified local confirmation.",
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1526125/000110465926052038/tm2613076d1_ex99-1.htm"
+          ],
+          "local_feedback": {
+            "ticker": "09698",
+            "change": 1.13,
+            "quote_time": "10:13:22 CST",
+            "decision": "relative price feedback; no new issuer catalyst"
+          }
+        },
+        {
+          "row": "CPU概念",
+          "ticker": "NVDA",
+          "change": "+3.62%",
+          "leader_change": "+4.36%",
+          "quote": {
+            "group": "concept",
+            "name": "CPU概念",
+            "rank": 3,
+            "side": "top",
+            "ticker": "NVDA",
+            "cash": "+3.62%",
+            "leaderCash": "+4.36%",
+            "current": [
+              "-0.22",
+              "08:13",
+              "potential_reversal"
+            ],
+            "decision": "potential_reversal",
+            "source": "https://stockanalysis.com/stocks/nvda/"
+          },
+          "decision": "conditional_watch",
+          "reason": "Loongson 688047 has a domestic CPU incentive buyback rather than Nvidia revenue linkage; Injoinic 688209 optical merger is indirect; export risk and prior weak prices cap status.",
+          "sources": [
+            "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12777851",
+            "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12778619",
+            "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "英伟达持仓概念",
+          "ticker": "CRWV",
+          "change": "+2.86%",
+          "leader_change": "+6.64%",
+          "quote": {
+            "group": "concept",
+            "name": "英伟达持仓概念",
+            "rank": 4,
+            "side": "top",
+            "ticker": "CRWV",
+            "cash": "+2.86%",
+            "leaderCash": "+6.64%",
+            "current": [
+              "+0.47",
+              "08:30",
+              "confirmation"
+            ],
+            "decision": "confirmation",
+            "source": "https://stockanalysis.com/stocks/crwv/"
+          },
+          "decision": "no_candidate",
+          "reason": "GDS 09698 is directly mapped through the same issuer, but US ADR strength alone is not a new HK company event or verified local confirmation.",
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1526125/000110465926052038/tm2613076d1_ex99-1.htm"
+          ],
+          "local_feedback": null
+        },
+        {
+          "row": "SOL储备概念",
+          "ticker": "DEFT",
+          "change": "+2.78%",
+          "leader_change": "+8.77%",
+          "quote": {
+            "group": "concept",
+            "name": "SOL储备概念",
+            "rank": 5,
+            "side": "top",
+            "ticker": "DEFT",
+            "cash": "+2.78%",
+            "leaderCash": "+8.77%",
+            "current": [
+              "-1.69",
+              "08:17",
+              "potential_reversal"
+            ],
+            "decision": "potential_reversal",
+            "source": "https://stockanalysis.com/stocks/deft/"
+          },
+          "decision": "no_candidate",
+          "reason": "APLD HPC infrastructure is not token beta; Boyaa 00434 Bitcoin exposure is not SOL or mining.",
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/ex99-1.htm",
+            "https://www.sec.gov/Archives/edgar/data/1888274/000149315226051470/ex99-1.htm",
+            "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=95959"
+          ],
+          "local_feedback": null
+        }
+      ]
     }
   },
   "pending_increment": [
@@ -852,11 +1283,12 @@
     "deployment_verification": "2026-12-24T08:49:45+08:00",
     "completed": "2026-12-24T08:51:36+08:00",
     "incremental_started": "2026-12-24T10:14:05+08:00",
-    "incremental_generation": "2026-12-24T10:15:12+08:00"
+    "incremental_generation": "2026-12-24T10:15:12+08:00",
+    "incremental_hard_validation": "2026-12-24T10:18:38+08:00"
   },
   "error": null,
-  "heartbeat_at": "2026-12-24T10:15:12+08:00",
-  "lease_until": "2026-12-24T10:25:12+08:00",
+  "heartbeat_at": "2026-12-24T10:18:38+08:00",
+  "lease_until": "2026-12-24T10:28:38+08:00",
   "candidate_commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398",
   "completed_at": "2026-12-24T08:51:36+08:00"
 }
