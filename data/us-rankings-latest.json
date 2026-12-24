@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-22T10:41:32+08:00",
+  "attemptedAt": "2026-12-23T09:26:26+08:00",
   "status": "partial",
   "groups": {
     "industry": {
@@ -9,7 +9,7 @@
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-22T10:41:32+08:00",
+      "fetchedAt": "2026-12-23T09:26:26+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -20,10 +20,10 @@
           "name": "基础设施运营",
           "nameEn": "Infrastructure Operations",
           "code": "BK2477",
-          "changePct": "+4.81%",
+          "changePct": "+6.12%",
           "leaderName": "Mobile Infrastructure",
           "leaderTicker": "BEEP",
-          "leaderChangePct": "+4.81%",
+          "leaderChangePct": "+6.12%",
           "breadth": {
             "advancers": 1,
             "decliners": 0,
@@ -31,59 +31,59 @@
           }
         },
         {
-          "name": "独立电力生产商",
-          "nameEn": "Utilities - Independent Power Producers",
-          "code": "BK2462",
-          "changePct": "+3.35%",
-          "leaderName": "Vistra Energy",
-          "leaderTicker": "VST",
-          "leaderChangePct": "+6.46%",
+          "name": "焦炭",
+          "nameEn": "Coking Coal",
+          "code": "BK2505",
+          "changePct": "+3.57%",
+          "leaderName": "Ramaco Resources-B",
+          "leaderTicker": "METCB",
+          "leaderChangePct": "+11.54%",
           "breadth": {
-            "advancers": 7,
-            "decliners": 3,
+            "advancers": 5,
+            "decliners": 0,
             "unchanged": 0
           }
         },
         {
-          "name": "电子游戏与多媒体",
-          "nameEn": "Electronic Gaming & Multimedia",
-          "code": "BK2253",
-          "changePct": "+2.74%",
-          "leaderName": "CTW",
-          "leaderTicker": "CTW",
-          "leaderChangePct": "+12.84%",
+          "name": "油气勘探与开发",
+          "nameEn": "Oil & Gas E&P",
+          "code": "BK2058",
+          "changePct": "+2.17%",
+          "leaderName": "Battalion Oil",
+          "leaderTicker": "BATL",
+          "leaderChangePct": "+17.37%",
           "breadth": {
-            "advancers": 12,
-            "decliners": 9,
+            "advancers": 64,
+            "decliners": 12,
+            "unchanged": 5
+          }
+        },
+        {
+          "name": "动力煤",
+          "nameEn": "Thermal Coal",
+          "code": "BK2487",
+          "changePct": "+2.06%",
+          "leaderName": "Core Natural Resources",
+          "leaderTicker": "CNR",
+          "leaderChangePct": "+3.30%",
+          "breadth": {
+            "advancers": 5,
+            "decliners": 0,
             "unchanged": 0
           }
         },
         {
-          "name": "抵押贷款REITs",
-          "nameEn": "REIT - Mortgage",
-          "code": "BK2469",
-          "changePct": "+2.57%",
-          "leaderName": "Claros Mortgage Trust",
-          "leaderTicker": "CMTG",
-          "leaderChangePct": "+8.59%",
+          "name": "医疗分销",
+          "nameEn": "Medical Distribution",
+          "code": "BK2220",
+          "changePct": "+2.03%",
+          "leaderName": "EDAP TMS",
+          "leaderTicker": "FOCL",
+          "leaderChangePct": "+4.74%",
           "breadth": {
-            "advancers": 42,
-            "decliners": 3,
-            "unchanged": 3
-          }
-        },
-        {
-          "name": "化学制品",
-          "nameEn": "Chemicals",
-          "code": "BK2020",
-          "changePct": "+2.39%",
-          "leaderName": "Tronox",
-          "leaderTicker": "TROX",
-          "leaderChangePct": "+14.79%",
-          "breadth": {
-            "advancers": 13,
-            "decliners": 2,
-            "unchanged": 0
+            "advancers": 4,
+            "decliners": 6,
+            "unchanged": 1
           }
         }
       ],
@@ -98,7 +98,7 @@
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-22T10:41:32+08:00",
+      "fetchedAt": "2026-12-23T09:26:26+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -107,73 +107,73 @@
       },
       "top": [
         {
-          "name": "固态电池",
-          "nameEn": "Solid State Battery",
-          "code": "BK2544",
-          "changePct": "+5.38%",
-          "leaderName": "Microvast",
-          "leaderTicker": "MVST",
-          "leaderChangePct": "+12.40%",
+          "name": "稀土概念",
+          "nameEn": "Rare Earth Stocks",
+          "code": "BK23700",
+          "changePct": "+7.87%",
+          "leaderName": "United States Antimony",
+          "leaderTicker": "UAMY",
+          "leaderChangePct": "+36.24%",
           "breadth": {
-            "advancers": 4,
-            "decliners": 4,
+            "advancers": 14,
+            "decliners": 0,
             "unchanged": 0
           }
         },
         {
-          "name": "激光雷达概念",
-          "nameEn": "Lidar Technology",
-          "code": "BK2539",
-          "changePct": "+4.69%",
-          "leaderName": "Innoviz Technologies",
-          "leaderTicker": "INVZ",
-          "leaderChangePct": "+35.25%",
+          "name": "页岩油",
+          "nameEn": "Shale Oil",
+          "code": "BK2585",
+          "changePct": "+1.96%",
+          "leaderName": "山脉资源",
+          "leaderTicker": "RRC",
+          "leaderChangePct": "+4.59%",
           "breadth": {
-            "advancers": 5,
-            "decliners": 2,
+            "advancers": 13,
+            "decliners": 0,
             "unchanged": 0
           }
         },
         {
-          "name": "3D打印",
-          "nameEn": "3D Printing",
-          "code": "BK2553",
-          "changePct": "+3.09%",
-          "leaderName": "Proto Labs",
-          "leaderTicker": "PRLB",
-          "leaderChangePct": "+4.53%",
+          "name": "天然气",
+          "nameEn": "Natural Gas",
+          "code": "BK2582",
+          "changePct": "+1.69%",
+          "leaderName": "EQT能源",
+          "leaderTicker": "EQT",
+          "leaderChangePct": "+4.42%",
           "breadth": {
-            "advancers": 3,
-            "decliners": 2,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "锂矿概念股",
-          "nameEn": "Lithium mining stocks",
-          "code": "BK23987",
-          "changePct": "+3.02%",
-          "leaderName": "Lithium Americas",
-          "leaderTicker": "LAC",
-          "leaderChangePct": "+12.26%",
-          "breadth": {
-            "advancers": 5,
+            "advancers": 11,
             "decliners": 1,
             "unchanged": 0
           }
         },
         {
-          "name": "NFT概念",
-          "nameEn": "Non-Fungible Tokens",
-          "code": "BK2561",
-          "changePct": "+2.53%",
-          "leaderName": "Roblox",
-          "leaderTicker": "RBLX",
-          "leaderChangePct": "+8.67%",
+          "name": "固态电池",
+          "nameEn": "Solid State Battery",
+          "code": "BK2544",
+          "changePct": "+1.50%",
+          "leaderName": "ILIKA PLC",
+          "leaderTicker": "ILIKF",
+          "leaderChangePct": "+3.60%",
           "breadth": {
-            "advancers": 4,
-            "decliners": 5,
-            "unchanged": 2
+            "advancers": 2,
+            "decliners": 6,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "猴痘概念",
+          "nameEn": "Mpox (monkeypox)",
+          "code": "BK2652",
+          "changePct": "+1.44%",
+          "leaderName": "T2 Biosystems",
+          "leaderTicker": "TTOO",
+          "leaderChangePct": "+12.50%",
+          "breadth": {
+            "advancers": 5,
+            "decliners": 7,
+            "unchanged": 0
           }
         }
       ],
@@ -184,10 +184,10 @@
   },
   "publicationGate": {
     "ready": true,
-    "expected_session_date": "2026-12-21",
-    "checked_at": "2026-12-22T10:41:57+08:00",
+    "expected_session_date": "2026-12-22",
+    "checked_at": "2026-12-23T09:27:06+08:00",
     "request_id": null,
-    "groups_sha256": "7c8042e8e7da1d796aa8b79e35c5309612df8704af3561402683e34322edf036",
+    "groups_sha256": "fddef1778d41143a43d762cd64f58d8a24c49441d14dbe2103e889bb3fc56456",
     "errors": []
   }
 }
