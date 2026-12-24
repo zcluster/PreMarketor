@@ -4,7 +4,7 @@
   "run_id": "ah-review-20261224",
   "owner": "MarketAhead A/H incremental review",
   "status": "running",
-  "stage": "research",
+  "stage": "generation_and_translation",
   "source_cutoff": "2026-12-24T08:43:32+08:00",
   "main_base_sha": "7fed8ed0e47b7280f04e7a168242b62f5e203614",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -744,10 +744,99 @@
     "incremental_review": {
       "first_run_commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398",
       "source_cutoff": "2026-12-24T08:43:32+08:00",
-      "started_at": "2026-12-24T10:14:05+08:00"
+      "started_at": "2026-12-24T10:14:05+08:00",
+      "research_completed_at": "2026-12-24T10:15:12+08:00",
+      "latest_rankings": {
+        "session": "2026-12-23",
+        "refresh": "09:30:26 CST",
+        "same_rows": true
+      },
+      "discovery": {
+        "sources": [
+          "https://xnews.jin10.com/details/238280",
+          "https://m.cls.cn/telegraph?id=1244975",
+          "https://egs.stcn.com/news/detail/2376974.html",
+          "https://finance.eastmoney.com/a/202612243962950924.html",
+          "https://secure.aastocks.com/tc/lci/listconews.aspx"
+        ],
+        "jin10_dedicated": "not located; breakfast used with other discovery sources"
+      },
+      "decision": [
+        {
+          "name": "釜山贸易休战延期",
+          "decision": "material; attribute to US officials; no inference on chip law",
+          "source": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+        },
+        {
+          "name": "商务部WTO报告",
+          "decision": "context, not a new tariff",
+          "source": "https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_ad5c70b2ffa84e3a828c453895e1ddfb.html"
+        },
+        {
+          "name": "国内原油期货",
+          "decision": "local confirmation of energy pressure",
+          "source": "https://www.cls.cn/detail/2571160"
+        },
+        {
+          "name": "中创新航",
+          "first_available": "07:00 CST",
+          "decision": "company event, no bullish card; listing approval/dilution/capex",
+          "source": "https://iis.aastocks.com/20261224/12464748-0.PDF"
+        },
+        {
+          "name": "剑桥科技",
+          "first_available": "06:09 CST",
+          "decision": "company event, no bullish card; subsidiary already consolidated; A/H price divergence",
+          "source": "https://iis.aastocks.com/20261224/12464744-0.PDF"
+        },
+        {
+          "name": "德琪医药",
+          "first_available": "08:00 CST",
+          "decision": "company risk context, milestone triggered not collected; retraced opening gains",
+          "source": "https://iis.aastocks.com/20261224/12464768-0.PDF"
+        },
+        {
+          "name": "爱丽家居",
+          "decision": "risk context; not card, deal conditional and price not chased",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741730.PDF"
+        }
+      ],
+      "quote_snapshot": {
+        "source": "Eastmoney push2delay",
+        "earliest": "2026-12-24T10:12:54+08:00",
+        "latest": "2026-12-24T10:13:27+08:00",
+        "values": {
+          "600111": -1,
+          "603083": -0.53,
+          "688047": 0.19,
+          "688209": 0.71,
+          "688981": -0.74,
+          "03931": 1.71,
+          "06166": 0.2,
+          "06996": 0.47,
+          "09698": 1.13,
+          "00981": -0.99
+        },
+        "halted": [
+          "600807"
+        ]
+      }
     }
   },
-  "pending_increment": [],
+  "pending_increment": [
+    {
+      "id": "trade_truce"
+    },
+    {
+      "id": "hk_issuer_filings"
+    },
+    {
+      "id": "ah_early_prices"
+    },
+    {
+      "id": "domestic_oil"
+    }
+  ],
   "published_commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398",
   "stage_timings": {
     "lease_acquired_at": "2026-12-24T08:35:28+08:00",
@@ -762,11 +851,12 @@
     "main_commit": "2026-12-24T08:49:22+08:00",
     "deployment_verification": "2026-12-24T08:49:45+08:00",
     "completed": "2026-12-24T08:51:36+08:00",
-    "incremental_started": "2026-12-24T10:14:05+08:00"
+    "incremental_started": "2026-12-24T10:14:05+08:00",
+    "incremental_generation": "2026-12-24T10:15:12+08:00"
   },
   "error": null,
-  "heartbeat_at": "2026-12-24T10:14:05+08:00",
-  "lease_until": "2026-12-24T10:24:05+08:00",
+  "heartbeat_at": "2026-12-24T10:15:12+08:00",
+  "lease_until": "2026-12-24T10:25:12+08:00",
   "candidate_commit": "b09eb6cd4c4100bdd58ff407b2d28e28e5aa3398",
   "completed_at": "2026-12-24T08:51:36+08:00"
 }
