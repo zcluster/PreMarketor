@@ -881,9 +881,9 @@
       ]
     },
     "github": {
-      "head": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da",
-      "commit": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da",
-      "changed_paths": [
+      "commit": "faba71454b121b7cf468a3d28ea55df569edafbf",
+      "head": "faba71454b121b7cf468a3d28ea55df569edafbf",
+      "paths": [
         "index.html",
         "history/manifest.json",
         "history/data/2026-12-25.json"
@@ -899,7 +899,20 @@
         "protectedBytes": true,
         "archiveSelected": true,
         "priorHistoryPreserved": true
-      }
+      },
+      "tree_delta": [
+        [
+          "history",
+          "index.html"
+        ],
+        [
+          "data",
+          "manifest.json"
+        ],
+        [
+          "2026-12-25.json"
+        ]
+      ]
     },
     "production_correction": {
       "previous_commit": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da",
@@ -920,7 +933,7 @@
     }
   },
   "pending_increment": [],
-  "published_commit": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da",
+  "published_commit": "faba71454b121b7cf468a3d28ea55df569edafbf",
   "error": null,
   "stage_timings": {
     "rankings_gate": "2026-12-25T08:29:46+08:00",
@@ -931,10 +944,10 @@
     "hard_validation": "2026-12-25T08:43:07+08:00",
     "candidate_commit": "2026-12-25T08:43:46+08:00",
     "main_ref_update": "2026-12-25T08:46:27+08:00",
-    "deployment_verification": "2026-12-25T08:44:29+08:00"
+    "deployment_verification": "2026-12-25T08:46:55+08:00"
   },
-  "stage": "main_ref_update",
-  "heartbeat_at": "2026-12-25T08:46:27+08:00",
-  "lease_until": "2026-12-25T08:56:27+08:00",
+  "stage": "deployment_verification",
+  "heartbeat_at": "2026-12-25T08:46:55+08:00",
+  "lease_until": "2026-12-25T08:56:55+08:00",
   "candidate_commit": "faba71454b121b7cf468a3d28ea55df569edafbf"
 }
