@@ -869,6 +869,16 @@
       "protectedBytes": true,
       "archiveSelected": true,
       "priorHistoryPreserved": true
+    },
+    "candidate": {
+      "sha": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da",
+      "parent": "e475e30f9333f6d0812fb9137d80b47bae3d118b",
+      "tree": "7bc6a37f636217797f7503a03ebd63792861fa30",
+      "paths": [
+        "index.html",
+        "history/data/2026-12-25.json",
+        "history/manifest.json"
+      ]
     }
   },
   "pending_increment": [],
@@ -880,9 +890,11 @@
     "undefined": "2026-12-25T08:32:42+08:00",
     "generation": "2026-12-25T08:34:49+08:00",
     "translation": "2026-12-25T08:39:32+08:00",
-    "hard_validation": "2026-12-25T08:43:07+08:00"
+    "hard_validation": "2026-12-25T08:43:07+08:00",
+    "candidate_commit": "2026-12-25T08:43:46+08:00"
   },
-  "stage": "hard_validation",
-  "heartbeat_at": "2026-12-25T08:43:07+08:00",
-  "lease_until": "2026-12-25T08:53:07+08:00"
+  "stage": "candidate_commit",
+  "heartbeat_at": "2026-12-25T08:43:46+08:00",
+  "lease_until": "2026-12-25T08:53:46+08:00",
+  "candidate_commit": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da"
 }
