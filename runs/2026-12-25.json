@@ -4,7 +4,7 @@
   "run_id": "ah-20261225-082946",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "source_cutoff": null,
+  "source_cutoff": "2026-12-25T08:39:27+08:00",
   "main_base_sha": "e475e30f9333f6d0812fb9137d80b47bae3d118b",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -51,7 +51,16 @@
       "sha": "aac9d4d5ffe829a69f1b0376599b14cc94c9b502",
       "fetchedAt": "2026-12-24T14:07:03+08:00"
     },
-    "latest_checks_at": "2026-12-25T08:34:49+08:00"
+    "latest_checks_at": "2026-12-25T08:34:49+08:00",
+    "generation": {
+      "stories": 12,
+      "english": "paired_shared_facts",
+      "cards": [
+        "301611:conditional_watch",
+        "688206:conditional_watch",
+        "002969:avoid"
+      ]
+    }
   },
   "pending_increment": [],
   "published_commit": null,
@@ -60,9 +69,10 @@
     "rankings_gate": "2026-12-25T08:29:46+08:00",
     "research": "2026-12-25T08:30:19+08:00",
     "undefined": "2026-12-25T08:32:42+08:00",
-    "generation": "2026-12-25T08:34:49+08:00"
+    "generation": "2026-12-25T08:34:49+08:00",
+    "translation": "2026-12-25T08:39:32+08:00"
   },
-  "stage": "generation",
-  "heartbeat_at": "2026-12-25T08:34:49+08:00",
-  "lease_until": "2026-12-25T08:44:49+08:00"
+  "stage": "translation",
+  "heartbeat_at": "2026-12-25T08:39:32+08:00",
+  "lease_until": "2026-12-25T08:49:32+08:00"
 }
