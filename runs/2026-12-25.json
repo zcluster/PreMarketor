@@ -1460,7 +1460,7 @@
       "id": "market_dispersion"
     }
   ],
-  "published_commit": "faba71454b121b7cf468a3d28ea55df569edafbf",
+  "published_commit": "f78025bac416a0f5068f8a45ab2980f6c6ad9089",
   "error": null,
   "stage_timings": {
     "rankings_gate": "2026-12-25T08:29:46+08:00",
@@ -1477,10 +1477,11 @@
     "review_generation": "2026-12-25T10:11:52+08:00",
     "review_validation": "2026-12-25T10:13:36+08:00",
     "review_candidate": "2026-12-25T10:14:48+08:00",
-    "review_main_ref": "2026-12-25T10:15:41+08:00"
+    "review_main_ref": "2026-12-25T10:15:41+08:00",
+    "review_deploy": "2026-12-25T10:16:06+08:00"
   },
-  "stage": "main_ref_update",
-  "heartbeat_at": "2026-12-25T10:15:41+08:00",
-  "lease_until": "2026-12-25T10:25:41+08:00",
+  "stage": "deployment_verification",
+  "heartbeat_at": "2026-12-25T10:16:06+08:00",
+  "lease_until": "2026-12-25T10:26:06+08:00",
   "candidate_commit": "f78025bac416a0f5068f8a45ab2980f6c6ad9089"
 }
