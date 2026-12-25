@@ -1425,7 +1425,28 @@
             "https://www.hesaitech.com/hesai-successfully-listed-on-the-main-board-of-the-hong-kong-stock-exchange/"
           ]
         }
-      ]
+      ],
+      "validation": {
+        "out": [],
+        "count": [
+          {
+            "news": 12,
+            "nights": 3,
+            "cards": 3,
+            "risks": 4,
+            "assets": 8,
+            "keywords": 12
+          },
+          {
+            "news": 12,
+            "nights": 3,
+            "cards": 3,
+            "risks": 4,
+            "assets": 8,
+            "keywords": 12
+          }
+        ]
+      }
     }
   },
   "pending_increment": [
@@ -1454,10 +1475,11 @@
     "completed": "2026-12-25T08:48:02+08:00",
     "review_started": "2026-12-25T10:10:32+08:00",
     "review_generation": "2026-12-25T10:11:52+08:00",
-    "review_validation": "2026-12-25T10:13:36+08:00"
+    "review_validation": "2026-12-25T10:13:36+08:00",
+    "review_candidate": "2026-12-25T10:14:48+08:00"
   },
-  "stage": "hard_validation",
-  "heartbeat_at": "2026-12-25T10:13:36+08:00",
-  "lease_until": "2026-12-25T10:23:36+08:00",
+  "stage": "candidate_commit",
+  "heartbeat_at": "2026-12-25T10:14:48+08:00",
+  "lease_until": "2026-12-25T10:24:48+08:00",
   "candidate_commit": "faba71454b121b7cf468a3d28ea55df569edafbf"
 }
