@@ -1134,6 +1134,297 @@
           ],
           "decision": "preserve already covered issuer risks; no verified broad new earnings driver"
         }
+      ],
+      "reconciled_moves": [
+        {
+          "rank": "industry_top_1",
+          "name": "奢侈品",
+          "change": "+3.80%",
+          "representative": "SORA",
+          "representative_change": "+18.07%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "theme": "luxury",
+          "business": "周大福01929/老铺黄金06181，珠宝零售对客流与金价敏感；非SORA美股驱动",
+          "quote": "香港休市；榜单4涨7跌0平",
+          "confirmation": "核销后首半小时本地相对成交、销售数据",
+          "invalidation": "香港复市无扩散",
+          "decision": "no_candidate",
+          "reason": "周大福01929/老铺黄金06181，珠宝零售对客流与金价敏感；非SORA美股驱动",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ]
+        },
+        {
+          "rank": "industry_top_2",
+          "name": "医药零售",
+          "change": "+2.47%",
+          "representative": "RDGT",
+          "representative_change": "+2.69%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "theme": "pharmacy",
+          "business": "益丰药房603939、大参林603233，零售药房收入与美国医疗支付暴露不同",
+          "quote": "公告窗无已核实同类催化",
+          "confirmation": "观察本地客流、医保结算和同业相对强度",
+          "invalidation": "无本地经营催化",
+          "decision": "no_candidate",
+          "reason": "益丰药房603939、大参林603233，零售药房收入与美国医疗支付暴露不同",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ]
+        },
+        {
+          "rank": "industry_top_3",
+          "name": "度假村与赌场",
+          "change": "+2.30%",
+          "representative": "FLL",
+          "representative_change": "+10.13%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "theme": "resorts",
+          "business": "金沙中国01928，澳门赌场非美国区域赌场，客源和监管不同",
+          "quote": "港股休市",
+          "confirmation": "澳门本地客流和复市同业成交",
+          "invalidation": "无本地验证",
+          "decision": "no_candidate",
+          "reason": "金沙中国01928，澳门赌场非美国区域赌场，客源和监管不同",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ]
+        },
+        {
+          "rank": "industry_top_4",
+          "name": "应用软件",
+          "change": "+2.07%",
+          "representative": "CMRC",
+          "representative_change": "+28.00%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "theme": "software",
+          "business": "金蝶00268与用友600588为企业软件；CMRC电商平台异动不等同采购",
+          "quote": "CMRC旧盘后-1.40%，港股休市",
+          "confirmation": "用友开盘30分钟价量及同业扩散；核对订单",
+          "invalidation": "脱离订单、相对板块弱",
+          "decision": "no_candidate",
+          "reason": "金蝶00268与用友600588为企业软件；CMRC电商平台异动不等同采购",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry",
+            "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410782.html"
+          ]
+        },
+        {
+          "rank": "industry_top_5",
+          "name": "抵押贷款金融",
+          "change": "+1.85%",
+          "representative": "BETR",
+          "representative_change": "+15.16%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "theme": "mortgage",
+          "business": "美国按揭发起与证券化无可核验直接同业催化",
+          "quote": "BETR旧盘后-2.16%",
+          "confirmation": "本地地产信贷和资产交易",
+          "invalidation": "本地政策机制不同",
+          "decision": "no_candidate",
+          "reason": "美国按揭发起与证券化无可核验直接同业催化",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ]
+        },
+        {
+          "rank": "industry_bottom_display_1",
+          "name": "电气设备及零件",
+          "change": "-0.83%",
+          "representative": "EOSE",
+          "representative_change": "+17.01%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "theme": "electrical",
+          "business": "本地电气设备不等于EOSE储能产品；行业现金盘走弱",
+          "quote": "EOSE旧盘后+1.16%非当前",
+          "confirmation": "开盘宽度及本地设备招标",
+          "invalidation": "无本地订单",
+          "decision": "no_candidate",
+          "reason": "本地电气设备不等于EOSE储能产品；行业现金盘走弱",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ]
+        },
+        {
+          "rank": "industry_bottom_display_2",
+          "name": "百货公司",
+          "change": "-0.91%",
+          "representative": "PLBL",
+          "representative_change": "+0.28%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "theme": "department",
+          "business": "国内百货用同店与客流作验证；美国资产结构不同",
+          "quote": "PLBL无新盘后成交",
+          "confirmation": "本地零售销售和成交",
+          "invalidation": "无增量",
+          "decision": "no_candidate",
+          "reason": "国内百货用同店与客流作验证；美国资产结构不同",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ]
+        },
+        {
+          "rank": "industry_bottom_display_3",
+          "name": "焦炭",
+          "change": "-0.91%",
+          "representative": "METC",
+          "representative_change": "+1.78%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "theme": "coking",
+          "business": "山西焦煤000983，本地焦煤价格校验，不外推美股",
+          "quote": "METC旧盘后+1.16%",
+          "confirmation": "国内焦煤期价、钢厂利润",
+          "invalidation": "方向不一致",
+          "decision": "no_candidate",
+          "reason": "山西焦煤000983，本地焦煤价格校验，不外推美股",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ]
+        },
+        {
+          "rank": "industry_bottom_display_4",
+          "name": "铝",
+          "change": "-1.12%",
+          "representative": "CENX",
+          "representative_change": "-0.33%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "theme": "aluminum",
+          "business": "中国铝业601600/02600，铝、氧化铝直接相关，仍依赖沪铝与本地基差",
+          "quote": "CENX旧盘后+0.33%，港股休市",
+          "confirmation": "开盘30分钟沪铝与同业同向",
+          "invalidation": "境内价格不确认",
+          "decision": "no_candidate",
+          "reason": "中国铝业601600/02600，铝、氧化铝直接相关，仍依赖沪铝与本地基差",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ]
+        },
+        {
+          "rank": "industry_bottom_display_5",
+          "name": "半导体设备与材料",
+          "change": "-1.47%",
+          "representative": "ATOM",
+          "representative_change": "+5.54%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "theme": "chip equipment",
+          "business": "珂玛301611收购12英寸设备高纯石英件企业为直接公司事件；北方华创和中微为板块对照",
+          "quote": "10:09:39 CST delayed: 301611 -11.50%, 002371 -0.61%, 688012 -0.56%; no new US overnight quote",
+          "confirmation": "RMB78.42 reclaimed with sustained peer strength and deal economics disclosed",
+          "invalidation": "弱于同业或交易经济恶化",
+          "decision": "avoid",
+          "reason": "Kema failed price test, materially weaker than both equipment peers; approvals and economics still uncertain",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry",
+            "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82685079&gather=1&id=12781207",
+            "https://www.cnstock.com/commonDetail/841318"
+          ]
+        },
+        {
+          "rank": "concept_top_1",
+          "name": "加密储备概念",
+          "change": "+4.14%",
+          "representative": "GLXY",
+          "representative_change": "+8.85%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/sparks-us",
+          "theme": "crypto reserve",
+          "business": "博雅互动00434为数字资产资产负债表敞口，OSL00863为数字资产交易和服务；币种、资产和经营模式不能互换",
+          "quote": "港股休市，代表股只有较早盘后价",
+          "confirmation": "复市对照同币种与成交、核对披露",
+          "invalidation": "没有直接同币种或同业务证据",
+          "decision": "no_candidate",
+          "reason": "博雅互动00434为数字资产资产负债表敞口，OSL00863为数字资产交易和服务；币种、资产和经营模式不能互换",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/sparks-us"
+          ]
+        },
+        {
+          "rank": "concept_top_2",
+          "name": "以太坊储备概念",
+          "change": "+3.48%",
+          "representative": "BTCS",
+          "representative_change": "+7.42%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/sparks-us",
+          "theme": "ETH reserve",
+          "business": "博雅互动00434为数字资产资产负债表敞口，OSL00863为数字资产交易和服务；币种、资产和经营模式不能互换",
+          "quote": "港股休市，代表股只有较早盘后价",
+          "confirmation": "复市对照同币种与成交、核对披露",
+          "invalidation": "没有直接同币种或同业务证据",
+          "decision": "no_candidate",
+          "reason": "博雅互动00434为数字资产资产负债表敞口，OSL00863为数字资产交易和服务；币种、资产和经营模式不能互换",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/sparks-us"
+          ]
+        },
+        {
+          "rank": "concept_top_3",
+          "name": "SOL储备概念",
+          "change": "+2.77%",
+          "representative": "ARTL",
+          "representative_change": "+8.70%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/sparks-us",
+          "theme": "SOL reserve",
+          "business": "博雅互动00434为数字资产资产负债表敞口，OSL00863为数字资产交易和服务；币种、资产和经营模式不能互换",
+          "quote": "港股休市，代表股只有较早盘后价",
+          "confirmation": "复市对照同币种与成交、核对披露",
+          "invalidation": "没有直接同币种或同业务证据",
+          "decision": "no_candidate",
+          "reason": "博雅互动00434为数字资产资产负债表敞口，OSL00863为数字资产交易和服务；币种、资产和经营模式不能互换",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/sparks-us"
+          ]
+        },
+        {
+          "rank": "concept_top_4",
+          "name": "加密货币概念股",
+          "change": "+2.75%",
+          "representative": "CAN",
+          "representative_change": "+22.07%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/sparks-us",
+          "theme": "crypto stocks",
+          "business": "博雅互动00434为数字资产资产负债表敞口，OSL00863为数字资产交易和服务；币种、资产和经营模式不能互换",
+          "quote": "港股休市，代表股只有较早盘后价",
+          "confirmation": "复市对照同币种与成交、核对披露",
+          "invalidation": "没有直接同币种或同业务证据",
+          "decision": "no_candidate",
+          "reason": "博雅互动00434为数字资产资产负债表敞口，OSL00863为数字资产交易和服务；币种、资产和经营模式不能互换",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/sparks-us"
+          ]
+        },
+        {
+          "rank": "concept_top_5",
+          "name": "激光雷达概念",
+          "change": "+2.51%",
+          "representative": "HSAI",
+          "representative_change": "+5.71%",
+          "time": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/sparks-us",
+          "theme": "lidar",
+          "business": "Hesai美国HSAI/香港02525同一发行人，激光雷达整机直连",
+          "quote": "HSAI旧盘后-0.54%，港股无开盘",
+          "confirmation": "复市30分钟相对恒科及智能驾驶板块强度",
+          "invalidation": "复市量价和业务无新催化",
+          "decision": "no_candidate",
+          "reason": "Hesai美国HSAI/香港02525同一发行人，激光雷达整机直连",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/sparks-us",
+            "https://www.hesaitech.com/hesai-successfully-listed-on-the-main-board-of-the-hong-kong-stock-exchange/"
+          ]
+        }
       ]
     }
   },
@@ -1162,10 +1453,11 @@
     "deployment_verification": "2026-12-25T08:46:55+08:00",
     "completed": "2026-12-25T08:48:02+08:00",
     "review_started": "2026-12-25T10:10:32+08:00",
-    "review_generation": "2026-12-25T10:11:52+08:00"
+    "review_generation": "2026-12-25T10:11:52+08:00",
+    "review_validation": "2026-12-25T10:13:36+08:00"
   },
-  "stage": "generation_translation",
-  "heartbeat_at": "2026-12-25T10:11:52+08:00",
-  "lease_until": "2026-12-25T10:21:52+08:00",
+  "stage": "hard_validation",
+  "heartbeat_at": "2026-12-25T10:13:36+08:00",
+  "lease_until": "2026-12-25T10:23:36+08:00",
   "candidate_commit": "faba71454b121b7cf468a3d28ea55df569edafbf"
 }
