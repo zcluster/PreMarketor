@@ -50,7 +50,8 @@
     "akshare": {
       "sha": "aac9d4d5ffe829a69f1b0376599b14cc94c9b502",
       "fetchedAt": "2026-12-24T14:07:03+08:00"
-    }
+    },
+    "latest_checks_at": "2026-12-25T08:34:49+08:00"
   },
   "pending_increment": [],
   "published_commit": null,
@@ -58,9 +59,10 @@
   "stage_timings": {
     "rankings_gate": "2026-12-25T08:29:46+08:00",
     "research": "2026-12-25T08:30:19+08:00",
-    "undefined": "2026-12-25T08:32:42+08:00"
+    "undefined": "2026-12-25T08:32:42+08:00",
+    "generation": "2026-12-25T08:34:49+08:00"
   },
-  "stage": "research",
-  "heartbeat_at": "2026-12-25T08:32:42+08:00",
-  "lease_until": "2026-12-25T08:42:42+08:00"
+  "stage": "generation",
+  "heartbeat_at": "2026-12-25T08:34:49+08:00",
+  "lease_until": "2026-12-25T08:44:49+08:00"
 }
