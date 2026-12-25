@@ -13,15 +13,26 @@
       "sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd"
     },
     "initial_akshare": "aac9d4d5ffe829a69f1b0376599b14cc94c9b502",
-    "initial_rankings": "9396183b6341e77954ca539fcaa40fd913381f1d"
+    "initial_rankings": "9396183b6341e77954ca539fcaa40fd913381f1d",
+    "request": {
+      "request_id": "ah-20261225-082946",
+      "requested_at": "2026-12-25T08:30:04+08:00",
+      "expected_session_date": "2026-12-24",
+      "requester": "AH",
+      "commit": "fadbed9c6ab7eff15280b8f82f6206238e8400d1",
+      "base": "a4c4385645613135104736acc1777ddeb5e6838a",
+      "base_tree": "bff5b9a7070713f9c27e88de094b26b0a4e4ed2b",
+      "prior_head": "fd5e0852187eb6f2927df21f05daac61bd799fad"
+    }
   },
   "pending_increment": [],
   "published_commit": null,
   "error": null,
   "stage_timings": {
-    "rankings_gate": "2026-12-25T08:29:46+08:00"
+    "rankings_gate": "2026-12-25T08:29:46+08:00",
+    "research": "2026-12-25T08:30:19+08:00"
   },
-  "stage": "rankings_gate",
-  "heartbeat_at": "2026-12-25T08:29:46+08:00",
-  "lease_until": "2026-12-25T08:39:46+08:00"
+  "stage": "research",
+  "heartbeat_at": "2026-12-25T08:30:19+08:00",
+  "lease_until": "2026-12-25T08:40:19+08:00"
 }
