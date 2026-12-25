@@ -3,7 +3,7 @@
   "date": "2026-12-25",
   "run_id": "ah-20261225-082946",
   "owner": "MarketAhead A/H weekday morning brief",
-  "status": "running",
+  "status": "published",
   "source_cutoff": "2026-12-25T08:39:27+08:00",
   "main_base_sha": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -930,6 +930,43 @@
         "archiveSelected": true,
         "priorHistoryPreserved": true
       }
+    },
+    "production": {
+      "url": "https://premarketor.com/",
+      "archive_page": "https://premarketor.com/history/?date=2026-12-25",
+      "archive_json": "https://premarketor.com/history/data/2026-12-25.json",
+      "manifest": "https://premarketor.com/history/manifest.json",
+      "checked_at": "2026-12-25T08:48:02+08:00",
+      "production_commit": "faba71454b121b7cf468a3d28ea55df569edafbf",
+      "updated": "2026-12-25 08:45 CST",
+      "both_languages_rendered": true,
+      "archive_dom_rendered": true,
+      "major_news": 12,
+      "overnight_items": 3,
+      "stock_cards": 3,
+      "industry_rows": 10,
+      "concept_rows": 5,
+      "nonempty": true,
+      "archive_and_manifest_fingerprints": {
+        "arc": [
+          48549,
+          "81e7f424"
+        ],
+        "m": [
+          44404,
+          "d94db494"
+        ],
+        "cn": [
+          18158,
+          "29568c73"
+        ],
+        "en": [
+          28582,
+          "5ea61cd9"
+        ]
+      },
+      "extended_hours_timestamp_labels_verified": true,
+      "observed_elapsed_seconds": 1096
     }
   },
   "pending_increment": [],
@@ -944,10 +981,11 @@
     "hard_validation": "2026-12-25T08:43:07+08:00",
     "candidate_commit": "2026-12-25T08:43:46+08:00",
     "main_ref_update": "2026-12-25T08:46:27+08:00",
-    "deployment_verification": "2026-12-25T08:46:55+08:00"
+    "deployment_verification": "2026-12-25T08:46:55+08:00",
+    "completed": "2026-12-25T08:48:02+08:00"
   },
-  "stage": "deployment_verification",
-  "heartbeat_at": "2026-12-25T08:46:55+08:00",
-  "lease_until": "2026-12-25T08:56:55+08:00",
+  "stage": "completed",
+  "heartbeat_at": "2026-12-25T08:48:02+08:00",
+  "lease_until": "2026-12-25T08:48:02+08:00",
   "candidate_commit": "faba71454b121b7cf468a3d28ea55df569edafbf"
 }
