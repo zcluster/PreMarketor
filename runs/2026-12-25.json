@@ -5,7 +5,7 @@
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
   "source_cutoff": "2026-12-25T08:39:27+08:00",
-  "main_base_sha": "e475e30f9333f6d0812fb9137d80b47bae3d118b",
+  "main_base_sha": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rules": {
@@ -900,6 +900,23 @@
         "archiveSelected": true,
         "priorHistoryPreserved": true
       }
+    },
+    "production_correction": {
+      "previous_commit": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da",
+      "candidate": "faba71454b121b7cf468a3d28ea55df569edafbf",
+      "reason": "two cash-close timestamps excluded from earlier extended-hours prints; include dates on remaining observations",
+      "hard_validation": {
+        "files": 3,
+        "news": 12,
+        "overnight": 3,
+        "cards": 3,
+        "industry": 10,
+        "concept": 5,
+        "bilingualExactDOM": true,
+        "protectedBytes": true,
+        "archiveSelected": true,
+        "priorHistoryPreserved": true
+      }
     }
   },
   "pending_increment": [],
@@ -913,11 +930,11 @@
     "translation": "2026-12-25T08:39:32+08:00",
     "hard_validation": "2026-12-25T08:43:07+08:00",
     "candidate_commit": "2026-12-25T08:43:46+08:00",
-    "main_ref_update": "2026-12-25T08:44:06+08:00",
+    "main_ref_update": "2026-12-25T08:46:27+08:00",
     "deployment_verification": "2026-12-25T08:44:29+08:00"
   },
-  "stage": "deployment_verification",
-  "heartbeat_at": "2026-12-25T08:44:29+08:00",
-  "lease_until": "2026-12-25T08:54:29+08:00",
-  "candidate_commit": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da"
+  "stage": "main_ref_update",
+  "heartbeat_at": "2026-12-25T08:46:27+08:00",
+  "lease_until": "2026-12-25T08:56:27+08:00",
+  "candidate_commit": "faba71454b121b7cf468a3d28ea55df569edafbf"
 }
