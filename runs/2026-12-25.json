@@ -879,10 +879,31 @@
         "history/data/2026-12-25.json",
         "history/manifest.json"
       ]
+    },
+    "github": {
+      "head": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da",
+      "commit": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da",
+      "changed_paths": [
+        "index.html",
+        "history/manifest.json",
+        "history/data/2026-12-25.json"
+      ],
+      "check": {
+        "files": 3,
+        "news": 12,
+        "overnight": 3,
+        "cards": 3,
+        "industry": 10,
+        "concept": 5,
+        "bilingualExactDOM": true,
+        "protectedBytes": true,
+        "archiveSelected": true,
+        "priorHistoryPreserved": true
+      }
     }
   },
   "pending_increment": [],
-  "published_commit": null,
+  "published_commit": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da",
   "error": null,
   "stage_timings": {
     "rankings_gate": "2026-12-25T08:29:46+08:00",
@@ -892,10 +913,11 @@
     "translation": "2026-12-25T08:39:32+08:00",
     "hard_validation": "2026-12-25T08:43:07+08:00",
     "candidate_commit": "2026-12-25T08:43:46+08:00",
-    "main_ref_update": "2026-12-25T08:44:06+08:00"
+    "main_ref_update": "2026-12-25T08:44:06+08:00",
+    "deployment_verification": "2026-12-25T08:44:29+08:00"
   },
-  "stage": "main_ref_update",
-  "heartbeat_at": "2026-12-25T08:44:06+08:00",
-  "lease_until": "2026-12-25T08:54:06+08:00",
+  "stage": "deployment_verification",
+  "heartbeat_at": "2026-12-25T08:44:29+08:00",
+  "lease_until": "2026-12-25T08:54:29+08:00",
   "candidate_commit": "96df8f5bd3ffa6d0812752d4e2a9e314b05667da"
 }
