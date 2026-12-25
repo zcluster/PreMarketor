@@ -5,7 +5,7 @@
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
   "source_cutoff": null,
-  "main_base_sha": "a4c4385645613135104736acc1777ddeb5e6838a",
+  "main_base_sha": "e475e30f9333f6d0812fb9137d80b47bae3d118b",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
     "rules": {
@@ -23,6 +23,33 @@
       "base": "a4c4385645613135104736acc1777ddeb5e6838a",
       "base_tree": "bff5b9a7070713f9c27e88de094b26b0a4e4ed2b",
       "prior_head": "fd5e0852187eb6f2927df21f05daac61bd799fad"
+    },
+    "rankings": {
+      "sha": "a5b906ecc1b45adc7013ab1ddf9b25a0a87e3f82",
+      "ready": true,
+      "expected_session_date": "2026-12-24",
+      "checked_at": "2026-12-25T08:30:52+08:00",
+      "request_id": "ah-20261225-082946",
+      "groups_sha256": "dc9f183b091920006e357c094fce936a863e598ecf6322bc6e05067df289b756",
+      "errors": [],
+      "groups": {
+        "industry": {
+          "status": "ok",
+          "top": 5,
+          "bottom": 5,
+          "fetchedAt": "2026-12-25T08:30:37+08:00"
+        },
+        "concept": {
+          "status": "ok",
+          "top": 5,
+          "bottom": 0,
+          "fetchedAt": "2026-12-25T08:30:37+08:00"
+        }
+      }
+    },
+    "akshare": {
+      "sha": "aac9d4d5ffe829a69f1b0376599b14cc94c9b502",
+      "fetchedAt": "2026-12-24T14:07:03+08:00"
     }
   },
   "pending_increment": [],
@@ -30,9 +57,10 @@
   "error": null,
   "stage_timings": {
     "rankings_gate": "2026-12-25T08:29:46+08:00",
-    "research": "2026-12-25T08:30:19+08:00"
+    "research": "2026-12-25T08:30:19+08:00",
+    "undefined": "2026-12-25T08:32:42+08:00"
   },
   "stage": "research",
-  "heartbeat_at": "2026-12-25T08:30:19+08:00",
-  "lease_until": "2026-12-25T08:40:19+08:00"
+  "heartbeat_at": "2026-12-25T08:32:42+08:00",
+  "lease_until": "2026-12-25T08:42:42+08:00"
 }
