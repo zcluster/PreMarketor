@@ -3,7 +3,7 @@
   "date": "2026-12-25",
   "run_id": "ah-review-20261225",
   "owner": "MarketAhead A/H incremental review",
-  "status": "running",
+  "status": "published",
   "source_cutoff": "2026-12-25T08:39:27+08:00",
   "main_base_sha": "ca3aa960445451f1646c970c37379b53640d6464",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -1446,20 +1446,35 @@
             "keywords": 12
           }
         ]
+      },
+      "production": {
+        "verified_at": "2026-12-25T10:17:02+08:00",
+        "commit": "f78025bac416a0f5068f8a45ab2980f6c6ad9089",
+        "version": "2026-12-25 10:13 CST",
+        "homepage": "https://premarketor.com/",
+        "archive": "https://premarketor.com/history/?date=2026-12-25",
+        "data": "https://premarketor.com/history/data/2026-12-25.json",
+        "manifest": "https://premarketor.com/history/manifest.json",
+        "homepage_languages": [
+          "zh",
+          "en"
+        ],
+        "archive_en_entry": true,
+        "archive_rendered": true,
+        "empty": false,
+        "news": 12,
+        "overnight": 3,
+        "cards": 3,
+        "panel_counts": [
+          10,
+          5
+        ],
+        "panel_parity": true,
+        "exact_remote": true
       }
     }
   },
-  "pending_increment": [
-    {
-      "id": "capital_placements"
-    },
-    {
-      "id": "kema_downgrade"
-    },
-    {
-      "id": "market_dispersion"
-    }
-  ],
+  "pending_increment": [],
   "published_commit": "f78025bac416a0f5068f8a45ab2980f6c6ad9089",
   "error": null,
   "stage_timings": {
@@ -1478,10 +1493,12 @@
     "review_validation": "2026-12-25T10:13:36+08:00",
     "review_candidate": "2026-12-25T10:14:48+08:00",
     "review_main_ref": "2026-12-25T10:15:41+08:00",
-    "review_deploy": "2026-12-25T10:16:06+08:00"
+    "review_deploy": "2026-12-25T10:16:06+08:00",
+    "review_completed": "2026-12-25T10:17:02+08:00"
   },
-  "stage": "deployment_verification",
-  "heartbeat_at": "2026-12-25T10:16:06+08:00",
-  "lease_until": "2026-12-25T10:26:06+08:00",
-  "candidate_commit": "f78025bac416a0f5068f8a45ab2980f6c6ad9089"
+  "stage": "completed",
+  "heartbeat_at": "2026-12-25T10:17:02+08:00",
+  "lease_until": "2026-12-25T10:17:02+08:00",
+  "candidate_commit": "f78025bac416a0f5068f8a45ab2980f6c6ad9089",
+  "completed_at": "2026-12-25T10:17:02+08:00"
 }
