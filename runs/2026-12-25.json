@@ -1476,10 +1476,11 @@
     "review_started": "2026-12-25T10:10:32+08:00",
     "review_generation": "2026-12-25T10:11:52+08:00",
     "review_validation": "2026-12-25T10:13:36+08:00",
-    "review_candidate": "2026-12-25T10:14:48+08:00"
+    "review_candidate": "2026-12-25T10:14:48+08:00",
+    "review_main_ref": "2026-12-25T10:15:41+08:00"
   },
-  "stage": "candidate_commit",
-  "heartbeat_at": "2026-12-25T10:14:48+08:00",
-  "lease_until": "2026-12-25T10:24:48+08:00",
-  "candidate_commit": "faba71454b121b7cf468a3d28ea55df569edafbf"
+  "stage": "main_ref_update",
+  "heartbeat_at": "2026-12-25T10:15:41+08:00",
+  "lease_until": "2026-12-25T10:25:41+08:00",
+  "candidate_commit": "f78025bac416a0f5068f8a45ab2980f6c6ad9089"
 }
