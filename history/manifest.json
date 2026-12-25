@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-24 20:35 CST",
+  "generatedAt": "2026-12-25T08:42:39+08:00",
   "records": [
+    {
+      "date": "2026-12-25",
+      "title": "稳市预期托底，芯片设备承压；A股看量价，港股圣诞休市",
+      "summary": "央行与证监会讨论稳市机制，MLF缩量续作；美股平安夜收高，但半导体设备和材料走弱。A股观察珂玛复牌及软件、机器人量价，港股和恒生科技今日无开盘。",
+      "updated": "2026-12-25 08:42 CST",
+      "types": [
+        "AH"
+      ],
+      "file": "history/data/2026-12-25.json",
+      "title_en": "Stability hopes support A-shares, but chip equipment lags; Hong Kong closed for Christmas",
+      "summary_en": "The PBOC and CSRC discussed market stability and a smaller MLF rollover is planned. US stocks rose on Christmas Eve, but chip equipment and materials lagged. Watch Kema’s reopening and mainland software and robotics breadth; Hong Kong has no open today."
+    },
     {
       "date": "2026-12-24",
       "title": "美股盘前：关税休战延期，期指小涨；稀土股回吐，平安夜提前收盘",
@@ -1017,5 +1029,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-24 20:35 CST"
+  "updated": "2026-12-25 08:42 CST"
 }
