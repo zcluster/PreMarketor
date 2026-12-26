@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-25T09:22:23+08:00",
-  "status": "ok",
+  "attemptedAt": "2026-12-26T09:14:02+08:00",
+  "status": "partial",
   "groups": {
     "industry": {
-      "status": "ok",
+      "status": "partial",
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-25T09:22:23+08:00",
+      "fetchedAt": "2026-12-26T09:14:02+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -87,87 +87,18 @@
           }
         }
       ],
-      "bottom": [
-        {
-          "name": "电气设备及零件",
-          "nameEn": "Electrical Equipment & Parts",
-          "code": "BK2493",
-          "changePct": "-0.83%",
-          "leaderName": "Eos Energy",
-          "leaderTicker": "EOSE",
-          "leaderChangePct": "+17.01%",
-          "breadth": {
-            "advancers": 30,
-            "decliners": 23,
-            "unchanged": 4
-          }
-        },
-        {
-          "name": "百货公司",
-          "nameEn": "Department Stores",
-          "code": "BK2080",
-          "changePct": "-0.91%",
-          "leaderName": "Polibeli",
-          "leaderTicker": "PLBL",
-          "leaderChangePct": "+0.28%",
-          "breadth": {
-            "advancers": 2,
-            "decliners": 3,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "焦炭",
-          "nameEn": "Coking Coal",
-          "code": "BK2505",
-          "changePct": "-0.91%",
-          "leaderName": "Ramaco Resources-A",
-          "leaderTicker": "METC",
-          "leaderChangePct": "+1.78%",
-          "breadth": {
-            "advancers": 1,
-            "decliners": 4,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "铝",
-          "nameEn": "Aluminum",
-          "code": "BK2211",
-          "changePct": "-1.12%",
-          "leaderName": "世纪铝业",
-          "leaderTicker": "CENX",
-          "leaderChangePct": "-0.33%",
-          "breadth": {
-            "advancers": 0,
-            "decliners": 4,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "半导体设备与材料",
-          "nameEn": "Semiconductor Equipment & Materials",
-          "code": "BK2016",
-          "changePct": "-1.47%",
-          "leaderName": "Atomera",
-          "leaderTicker": "ATOM",
-          "leaderChangePct": "+5.54%",
-          "breadth": {
-            "advancers": 5,
-            "decliners": 25,
-            "unchanged": 1
-          }
-        }
+      "bottom": [],
+      "missing": [
+        "bottom5"
       ],
-      "missing": [],
-      "error": null
+      "error": "TimeoutError: Timeout 20000ms exceeded while waiting for event \"response\""
     },
     "concept": {
       "status": "ok",
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-25T09:22:23+08:00",
+      "fetchedAt": "2026-12-26T09:14:02+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -253,10 +184,10 @@
   },
   "publicationGate": {
     "ready": true,
-    "expected_session_date": "2026-12-24",
-    "checked_at": "2026-12-25T09:22:29+08:00",
+    "expected_session_date": "2026-12-25",
+    "checked_at": "2026-12-26T09:14:27+08:00",
     "request_id": null,
-    "groups_sha256": "d096cb0d39a53258ada97d9358fee8557d570febc628e14cad7fbd21c2aef97c",
+    "groups_sha256": "0de58390f7ad128d77cc22f1afa8ff3467aad072b0f3f84cc65b277adbda5555",
     "errors": []
   }
 }
