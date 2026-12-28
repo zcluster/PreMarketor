@@ -927,6 +927,16 @@
       "protected": true,
       "archive": true,
       "sourceEvidence": true
+    },
+    "candidate": {
+      "paths": [
+        "index.html",
+        "history/manifest.json",
+        "history/data/2026-12-28.json"
+      ],
+      "parent": "04fb92ad0bb29a27fce42f3eed29553632a90580",
+      "sha": "ef5dc844dbf12ad2b635d8ef764623913a3e5766",
+      "tree": "f4e271cd7ce211cf1caca764dff010b00520bf42"
     }
   },
   "stage_timings": {
@@ -935,9 +945,11 @@
     "generation": "2026-12-28T08:31:44+08:00",
     "translation": "2026-12-28T08:34:54+08:00",
     "hard_validation": "2026-12-28T08:39:01+08:00",
-    "candidate_commit": "2026-12-28T08:39:19+08:00"
+    "candidate_commit": "2026-12-28T08:39:19+08:00",
+    "main_ref_update": "2026-12-28T08:39:51+08:00"
   },
-  "stage": "candidate_commit",
-  "heartbeat_at": "2026-12-28T08:39:19+08:00",
-  "lease_until": "2026-12-28T08:49:19+08:00"
+  "stage": "main_ref_update",
+  "heartbeat_at": "2026-12-28T08:39:51+08:00",
+  "lease_until": "2026-12-28T08:49:51+08:00",
+  "candidate_commit": "ef5dc844dbf12ad2b635d8ef764623913a3e5766"
 }
