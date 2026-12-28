@@ -1338,6 +1338,364 @@
           "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261227_1966160.html",
           "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745387.PDF"
         ]
+      },
+      "movements": [
+        {
+          "group": "industry",
+          "side": "top",
+          "display_rank": 1,
+          "name": "奢侈品",
+          "representative": "SORA",
+          "sector_pct": "+3.80%",
+          "representative_pct": "+18.07%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "business": "周大福01929珠宝零售；美国奢侈品成分中仅4涨7跌，不能以SORA替代本地金饰客流",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry",
+            "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061800001.pdf"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "复市半小时相对恒指与实际同店数据",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "industry",
+          "side": "top",
+          "display_rank": 2,
+          "name": "医药零售",
+          "representative": "RDGT",
+          "sector_pct": "+2.47%",
+          "representative_pct": "+2.69%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "business": "益丰药房603939为国内连锁药房，与美方报销、处方结构不同",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry",
+            "https://static.cninfo.com.cn/finalpage/2026-08-28/1225519720.PDF"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "开盘相对医药零售同业与国内医保结算",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "industry",
+          "side": "top",
+          "display_rank": 3,
+          "name": "度假村与赌场",
+          "representative": "FLL",
+          "sector_pct": "+2.30%",
+          "representative_pct": "+10.13%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "business": "金沙中国01928澳门经营，FLL为美国区域赌场，客源与监管不同",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "澳门客流与复市成交",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "industry",
+          "side": "top",
+          "display_rank": 4,
+          "name": "应用软件",
+          "representative": "CMRC",
+          "sector_pct": "+2.07%",
+          "representative_pct": "+28.00%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "business": "金蝶00268、用友600588企业软件；CMRC电商服务上涨未验证本地订单",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry",
+            "https://www.kingdee.com/resources/articles/1536805618029557697",
+            "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490345.PDF"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "本地软件涨跌家数、企业合同",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "industry",
+          "side": "top",
+          "display_rank": 5,
+          "name": "抵押贷款金融",
+          "representative": "BETR",
+          "sector_pct": "+1.85%",
+          "representative_pct": "+15.16%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "business": "美方按揭发起模式与国内地产信贷不同",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "本地按揭与房地产量价",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "industry",
+          "side": "bottom",
+          "display_rank": 1,
+          "name": "电气设备及零件",
+          "representative": "EOSE",
+          "sector_pct": "-0.83%",
+          "representative_pct": "+17.01%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "business": "平高600312电网设备获境内招标，独立于美国EOSE的地域和储能驱动",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry",
+            "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747867.PDF",
+            "https://stock.stockstar.com/RB2026122500032329.shtml"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "储能与国网高压设备不是同一业务；平高仅为本地订单条件关注，现价低于前收。",
+          "confirmation": "首半小时相对A股电网设备强势，正式合同",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": {
+            "price": 23.74,
+            "pct": -0.29,
+            "at": "2026-12-28T10:12:36+08:00",
+            "source": "https://quote.eastmoney.com/"
+          }
+        },
+        {
+          "group": "industry",
+          "side": "bottom",
+          "display_rank": 2,
+          "name": "百货公司",
+          "representative": "PLBL",
+          "sector_pct": "-0.91%",
+          "representative_pct": "+0.28%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "business": "国内百货依本地销售，不直接映射PLBL",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "国内消费客流、门店数据和成交",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "industry",
+          "side": "bottom",
+          "display_rank": 3,
+          "name": "焦炭",
+          "representative": "METC",
+          "sector_pct": "-0.91%",
+          "representative_pct": "+1.78%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "business": "山西焦煤000983依本地焦煤供求，METC不能替代",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "焦煤期货和钢厂利润",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "industry",
+          "side": "bottom",
+          "display_rank": 4,
+          "name": "铝",
+          "representative": "CENX",
+          "sector_pct": "-1.12%",
+          "representative_pct": "-0.33%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "business": "中国铝业601600/02600铝与氧化铝直接，仍以本地定价为主",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry",
+            "https://static.cninfo.com.cn/finalpage/2026-08-28/1225520152.PDF"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "沪铝、氧化铝和30分钟相对量价",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "industry",
+          "side": "bottom",
+          "display_rank": 5,
+          "name": "半导体设备与材料",
+          "representative": "ATOM",
+          "sector_pct": "-1.47%",
+          "representative_pct": "+5.54%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "business": "设备材料弱势，国内中微、北方华创、中芯A/H的工艺敞口不等同ATOM",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/us/sector-industry",
+            "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+            "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "工艺与代工不是同一业务；中芯H和华虹H显著转弱，北方华创-0.31%也不能证明设备板块确认。",
+          "confirmation": "设备材料开盘宽度及中芯相对表现；若联动增强再复核",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": {
+            "price": 42.02,
+            "pct": -4.63,
+            "at": "2026-12-28T10:12:36+08:00",
+            "source": "https://quote.eastmoney.com/"
+          }
+        },
+        {
+          "group": "concept",
+          "side": "top",
+          "display_rank": 1,
+          "name": "加密储备概念",
+          "representative": "GLXY",
+          "sector_pct": "+4.14%",
+          "representative_pct": "+8.85%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/sparks-us",
+          "business": "博雅00434为数字资产持有，OSL00863为服务/交易平台；广义储备不能和另一币种或硬件敞口互换",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/sparks-us",
+            "https://www.boyaa.com.hk/attachment/2026111900763.pdf",
+            "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900993.pdf"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "香港复市核对同资产敞口和行业量价",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "concept",
+          "side": "top",
+          "display_rank": 2,
+          "name": "以太坊储备概念",
+          "representative": "BTCS",
+          "sector_pct": "+3.48%",
+          "representative_pct": "+7.42%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/sparks-us",
+          "business": "博雅00434为数字资产持有，OSL00863为服务/交易平台；ETH储备不能和另一币种或硬件敞口互换",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/sparks-us",
+            "https://www.boyaa.com.hk/attachment/2026111900763.pdf",
+            "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900993.pdf"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "香港复市核对同资产敞口和行业量价",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "concept",
+          "side": "top",
+          "display_rank": 3,
+          "name": "SOL储备概念",
+          "representative": "ARTL",
+          "sector_pct": "+2.77%",
+          "representative_pct": "+8.70%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/sparks-us",
+          "business": "博雅00434为数字资产持有，OSL00863为服务/交易平台；SOL储备不能和另一币种或硬件敞口互换",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/sparks-us",
+            "https://www.boyaa.com.hk/attachment/2026111900763.pdf",
+            "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900993.pdf"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "香港复市核对同资产敞口和行业量价",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "concept",
+          "side": "top",
+          "display_rank": 4,
+          "name": "加密货币概念股",
+          "representative": "CAN",
+          "sector_pct": "+2.75%",
+          "representative_pct": "+22.07%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/sparks-us",
+          "business": "博雅00434为数字资产持有，OSL00863为服务/交易平台；矿机/平台不能和另一币种或硬件敞口互换",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/sparks-us",
+            "https://www.boyaa.com.hk/attachment/2026111900763.pdf",
+            "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900993.pdf"
+          ],
+          "decision": "no_candidate",
+          "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+          "confirmation": "香港复市核对同资产敞口和行业量价",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": "当前代表股夜盘报价不可得；维持逐项业务核对结论，不默认现金盘方向延续"
+        },
+        {
+          "group": "concept",
+          "side": "top",
+          "display_rank": 5,
+          "name": "激光雷达概念",
+          "representative": "HSAI",
+          "sector_pct": "+2.51%",
+          "representative_pct": "+5.71%",
+          "session": "2026-12-24T13:00:00-05:00",
+          "source": "https://www.moomoo.com/hans/quote/sparks-us",
+          "business": "禾赛02525与HSAI同一发行人，激光雷达；尚无核验后的周一相对量价",
+          "sources": [
+            "https://www.moomoo.com/hans/quote/sparks-us",
+            "https://www.hesaitech.com/hesai-successfully-listed-on-the-main-board-of-the-hong-kong-stock-exchange/"
+          ],
+          "decision": "avoid",
+          "status_reason": "同发行人禾赛港股-4.50%，较恒指-0.92%显著弱；不追涨。须同业相对强度和成交修复。",
+          "confirmation": "复市30分钟与恒科和智驾同业同向、订单独立核验",
+          "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+          "quote": {
+            "price": 17.21,
+            "pct": -4.5,
+            "at": "2026-12-28T10:12:36+08:00",
+            "source": "https://quote.eastmoney.com/"
+          }
+        }
+      ],
+      "draft": {
+        "files": [
+          "index.html",
+          "history/data/2026-12-28.json",
+          "history/manifest.json"
+        ],
+        "news": 12,
+        "overnight": 3,
+        "stock_cards": [
+          {
+            "ticker": "600312",
+            "decision": "conditional_watch",
+            "price": 23.74,
+            "pct": -0.29
+          },
+          {
+            "ticker": "688781",
+            "decision": "avoid",
+            "price": 31.2,
+            "pct": -6.17
+          }
+        ]
       }
     }
   },
@@ -1352,10 +1710,11 @@
     "deployment_verification": "2026-12-28T08:40:12+08:00",
     "completed": "2026-12-28T08:41:08+08:00",
     "review_generation": "2026-12-28T10:13:38+08:00",
-    "review_translation": "2026-12-28T10:14:47+08:00"
+    "review_translation": "2026-12-28T10:14:47+08:00",
+    "review_hard_validation": "2026-12-28T10:17:10+08:00"
   },
-  "stage": "translation",
-  "heartbeat_at": "2026-12-28T10:14:47+08:00",
-  "lease_until": "2026-12-28T10:24:47+08:00",
+  "stage": "hard_validation",
+  "heartbeat_at": "2026-12-28T10:17:10+08:00",
+  "lease_until": "2026-12-28T10:27:10+08:00",
   "candidate_commit": "ef5dc844dbf12ad2b635d8ef764623913a3e5766"
 }
