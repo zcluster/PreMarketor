@@ -66,15 +66,877 @@
           "avoid"
         ]
       ]
+    },
+    "sources": {
+      "domestic": [
+        {
+          "event": "财政部部署扩大支出，先看预算和项目落地",
+          "date": "2026-12-25 至 2026-12-27；公司申报页可标12月28日",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://xnews.jin10.com/details/238595",
+            "https://finance.eastmoney.com/a/202612273965258084.html"
+          ],
+          "links": [
+            "https://www.mof.gov.cn/zhengwuxinxi/tupianxinwen1/202612/t20261225_4007324.htm"
+          ],
+          "importance": "high",
+          "mapping": "12月24日至25日全国财政工作会议提出，2027年扩大支出规模，优化债券资金和促内需安排。基建、电网和消费观察招标与资金下达，会议方向不是已公布的具体预算或公司收入。",
+          "included": true
+        },
+        {
+          "event": "央行延续适度宽松取向，稳市工具仍待实际执行",
+          "date": "2026-12-25 至 2026-12-27；公司申报页可标12月28日",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://xnews.jin10.com/details/238595",
+            "https://finance.eastmoney.com/a/202612273965258084.html"
+          ],
+          "links": [
+            "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+            "https://www.xinhuanet.com/20261225/aad4dec10087476bac4e38ce6ace186f/c.html",
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml"
+          ],
+          "importance": "high",
+          "mapping": "12月25日发布的四季度例会信息强调完善资金调控和支持资本市场稳定；证监会与有关部门讨论增量政策。不是新一轮降准降息或已执行的买入。以开盘券商成交和实际资金价格核对。",
+          "included": true
+        },
+        {
+          "event": "工信部部署制造业升级，商业航天与产业应用看订单",
+          "date": "2026-12-25 至 2026-12-27；公司申报页可标12月28日",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://xnews.jin10.com/details/238595",
+            "https://finance.eastmoney.com/a/202612273965258084.html"
+          ],
+          "links": [
+            "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html"
+          ],
+          "importance": "high",
+          "mapping": "12月25日至26日工业和信息化工作会议部署2027年任务。新兴产业、信息通信和制造业智能化是方向，需查实施方案和招标；不能把周末政策意向译成机器人或算力公司的新增收入。",
+          "included": true
+        },
+        {
+          "event": "视涯科技董事长提议回购，前一交易日重挫不能忽略",
+          "date": "2026-12-25 至 2026-12-27；公司申报页可标12月28日",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://xnews.jin10.com/details/238595",
+            "https://finance.eastmoney.com/a/202612273965258084.html"
+          ],
+          "links": [
+            "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747873.PDF",
+            "https://stock.stockstar.com/RB2026122600004193.shtml"
+          ],
+          "importance": "high",
+          "mapping": "拟回购1亿至2亿元用于员工持股或股权激励，并非注销；尚非实际成交。12月25日收33.25元、跌16.92%，显著弱于科创50。硅基OLED器件与终端采用要分开看，现阶段回避追涨。",
+          "included": true
+        },
+        {
+          "event": "平高电气、长高电气披露国网中标",
+          "date": "2026-12-25 至 2026-12-27；公司申报页可标12月28日",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://xnews.jin10.com/details/238595",
+            "https://finance.eastmoney.com/a/202612273965258084.html"
+          ],
+          "links": [
+            "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747867.PDF",
+            "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747888.PDF"
+          ],
+          "importance": "high",
+          "mapping": "平高合计约9.84亿元，占2025年收入7.86%；长高合计2.71亿元，占16.26%。中标不是已确认收入，需等正式合同、交付和毛利确认；与美国电气设备板块12月24日-0.83%的海外信号分开判断。",
+          "included": true
+        },
+        {
+          "event": "重庆钢铁拟回购A股，注销与实施节奏仍需观察",
+          "date": "2026-12-25 至 2026-12-27；公司申报页可标12月28日",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://xnews.jin10.com/details/238595",
+            "https://finance.eastmoney.com/a/202612273965258084.html"
+          ],
+          "links": [
+            "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747914.PDF"
+          ],
+          "importance": "high",
+          "mapping": "公司拟用自有和自筹资金回购A股5亿至10亿元，价格不高于1.55元，安排包含注销及减少注册资本。回购上限不是现价支撑；钢价、利润与资金安排仍制约效果，不外推为H股回购。",
+          "included": true
+        },
+        {
+          "event": "纬德信息拟收购海晟融创，*ST威领拟出售资产",
+          "date": "2026-12-25 至 2026-12-27；公司申报页可标12月28日",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://xnews.jin10.com/details/238595",
+            "https://finance.eastmoney.com/a/202612273965258084.html"
+          ],
+          "links": [
+            "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81803762&gather=1&id=12784254",
+            "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12783882&stockid=002667",
+            "https://m.21jingji.com/article/20261227/herald/2fc4e2f521b9c3ded2b4bf5e40f4db76.html"
+          ],
+          "importance": "high",
+          "mapping": "12月25日晚披露，纬德信息拟通过子公司以9180万元现金买入海晟融创51%，属重大资产重组；关注现金支出、整合和客户兑现，不从软件榜直接给买入。*ST威领拟以初步1亿元出售江西领能50.2941%股权，不等于持续经营风险解除。",
+          "included": true
+        },
+        {
+          "event": "商业火箭IPO审核指引",
+          "date": "2026-12-25至2026-12-28早间扫描",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://finance.eastmoney.com/a/202612273965258084.html",
+            "https://xnews.jin10.com/details/238595"
+          ],
+          "links": [
+            "https://finance.eastmoney.com/a/202612273965237423.html"
+          ],
+          "mapping": "风险或背景，非已兑现市场驱动",
+          "included": false,
+          "reason": "检索到上交所原文日期为2025-12-26，未确认2026新增文件，不按今日政策披露"
+        },
+        {
+          "event": "ST晨鸣债务豁免",
+          "date": "2026-12-25至2026-12-28早间扫描",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://finance.eastmoney.com/a/202612273965258084.html",
+            "https://xnews.jin10.com/details/238595"
+          ],
+          "links": [
+            "https://finance.eastmoney.com/a/202612273965258084.html"
+          ],
+          "mapping": "风险或背景，非已兑现市场驱动",
+          "included": false,
+          "reason": "非现金处置，不宜泛化行业；财经晚间汇总已复核，未纳入时以债务和经营观察"
+        },
+        {
+          "event": "海思科购置研发用房",
+          "date": "2026-12-25至2026-12-28早间扫描",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://finance.eastmoney.com/a/202612273965258084.html",
+            "https://xnews.jin10.com/details/238595"
+          ],
+          "links": [
+            "https://finance.eastmoney.com/a/202612273965258084.html"
+          ],
+          "mapping": "风险或背景，非已兑现市场驱动",
+          "included": false,
+          "reason": "资本开支，不代表新药订单或盈利改善，未生成卡片"
+        },
+        {
+          "event": "大连友谊控制权筹划停牌",
+          "date": "2026-12-25至2026-12-28早间扫描",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://finance.eastmoney.com/a/202612273965258084.html",
+            "https://xnews.jin10.com/details/238595"
+          ],
+          "links": [
+            "https://m.21jingji.com/article/20261227/herald/2fc4e2f521b9c3ded2b4bf5e40f4db76.html"
+          ],
+          "mapping": "风险或背景，非已兑现市场驱动",
+          "included": false,
+          "reason": "停牌个案不可交易，无系统性影响，不生成推荐"
+        },
+        {
+          "event": "央企布局及增量稳市",
+          "date": "2026-12-25至2026-12-28早间扫描",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://finance.eastmoney.com/a/202612273965258084.html",
+            "https://xnews.jin10.com/details/238595"
+          ],
+          "links": [
+            "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml"
+          ],
+          "mapping": "风险或背景，非已兑现市场驱动",
+          "included": true,
+          "reason": "并入稳市与工业工作会议条目；不是兑现"
+        },
+        {
+          "event": "SK海力士HBM4E报道",
+          "date": "2026-12-25至2026-12-28早间扫描",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612273965237423.html",
+            "https://finance.eastmoney.com/a/202612273965258084.html",
+            "https://xnews.jin10.com/details/238595"
+          ],
+          "links": [
+            "https://xnews.jin10.com/details/238595"
+          ],
+          "mapping": "风险或背景，非已兑现市场驱动",
+          "included": false,
+          "reason": "尚未取得同批次可核验原始公司发布，未写入断言"
+        }
+      ],
+      "finders": [
+        "https://xnews.jin10.com/details/238595",
+        "https://xnews.jin10.com/topic/30",
+        "https://finance.eastmoney.com/a/202612273965237423.html",
+        "https://api3.cls.cn/share/featured/20025?app=&os=android&selected=&source=&sv=839",
+        "https://finance.eastmoney.com/a/202612273965258084.html"
+      ],
+      "agency": [
+        {
+          "site": "gov.cn",
+          "results": [
+            "https://www.mof.gov.cn/zhengwuxinxi/tupianxinwen1/202612/t20261225_4007324.htm",
+            "https://www.mofcom.gov.cn/xwfb/index.html",
+            "https://toronto.china-consulate.gov.cn/chn/fyrth/202612/t20261223_12085110.htm"
+          ]
+        },
+        {
+          "site": "miit.gov.cn",
+          "results": [
+            "https://nxca.miit.gov.cn/xwdt/szyw/index.html",
+            "https://wap.miit.gov.cn/xwfb/index.html",
+            "https://www.miit.gov.cn/xwdt/gxdt/sjdt/index.html"
+          ]
+        },
+        {
+          "site": "ndrc.gov.cn",
+          "results": [
+            "https://www.ndrc.gov.cn/xwdt/dt/wlddt/wap_index.html",
+            "https://www.ndrc.gov.cn/xwdt/wap_index.html",
+            "https://www.ndrc.gov.cn/xwdt/xwfb/wap_index.html"
+          ]
+        },
+        {
+          "site": "mofcom.gov.cn",
+          "results": [
+            "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y24r/index.html",
+            "https://www.mofcom.gov.cn/xwfb/index.html",
+            "https://chinawto.mofcom.gov.cn/"
+          ]
+        },
+        {
+          "site": "mof.gov.cn",
+          "results": [
+            "https://zcpgzx.mof.gov.cn/szyw/202612/t20261225_4007371.htm",
+            "https://www.mof.gov.cn/znjg/buzhangzhichuang/czblfa/zyhdlfa/",
+            "https://hq.mof.gov.cn/tongzhitonggao/"
+          ]
+        },
+        {
+          "site": "pbc.gov.cn",
+          "results": [
+            "https://wzdig.pbc.gov.cn/search/pcRender?pageId=c177a85bd02b4114bebebd210809f691",
+            "https://jzcg.pbc.gov.cn/",
+            "https://jzcg.pbc.gov.cn/freecms/site/rmyh/ggxx/info/2026/076698dd0b8b4fee98c62575bf0d1e17.html?Type=fzjggg&noticeId=24ef599b-fd01-11f1-88d4-b4055dfb2cc6&noticeType=001011"
+          ]
+        },
+        {
+          "site": "nfra.gov.cn",
+          "results": [
+            "https://big5.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1243763",
+            "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1243763&itemId=4215",
+            "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1240325&itemId=928"
+          ]
+        },
+        {
+          "site": "csrc.gov.cn",
+          "results": [
+            "https://www.csrc.gov.cn/csrc/c100027/common_list.shtml",
+            "https://www.csrc.gov.cn/xwfb/",
+            "https://www.csrc.gov.cn/csrc/xwfb/index.shtml?channelid=d3f6aca5967843fab5ece6b57b7e81e6"
+          ]
+        },
+        {
+          "site": "sasac.gov.cn",
+          "results": [
+            "https://wap.sasac.gov.cn/n2588025/n2643314/c36401640/content.html",
+            "https://wap.sasac.gov.cn/n4470048/n26915116/n29653709/n29653750/c29681914/content.html",
+            "https://wap.sasac.gov.cn/n2588025/n2643314/c36337682/content.html"
+          ]
+        },
+        {
+          "site": "stats.gov.cn",
+          "results": [
+            "https://www.stats.gov.cn/xw/szyw/gwyxx/index.html",
+            "https://www.stats.gov.cn/szst/?qt=2026",
+            "https://www.stats.gov.cn/zs/tjwh/tjkw/tjqk/zgxxb/202512/P020251226313821441979.pdf#page=1"
+          ]
+        }
+      ],
+      "hk": {
+        "targeted": true,
+        "window": "2026-12-25 through 2026-12-28T08:34:54+08:00",
+        "attempted": [
+          "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=EN&market=SEHK",
+          "https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-29&sc_lang=en",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061800001.pdf",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900993.pdf"
+        ],
+        "watch": [
+          "腾讯00700",
+          "阿里巴巴09988",
+          "小米01810",
+          "中芯00981",
+          "华虹01347",
+          "禾赛02525",
+          "重庆钢铁01053"
+        ],
+        "published_hk_filings": [],
+        "caveat": "未取得可核验并会改变早评的窗口内港股法定财报或盈警；重庆只引用上交所渠道A股回购，无H股回购论断。Hesai仅公司业务和同股映射。"
+      }
+    },
+    "movements": [
+      {
+        "group": "industry",
+        "side": "top",
+        "display_rank": 1,
+        "name": "奢侈品",
+        "representative": "SORA",
+        "sector_pct": "+3.80%",
+        "representative_pct": "+18.07%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "business": "周大福01929珠宝零售；美国奢侈品成分中仅4涨7跌，不能以SORA替代本地金饰客流",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061800001.pdf"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "复市半小时相对恒指与实际同店数据",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "industry",
+        "side": "top",
+        "display_rank": 2,
+        "name": "医药零售",
+        "representative": "RDGT",
+        "sector_pct": "+2.47%",
+        "representative_pct": "+2.69%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "business": "益丰药房603939为国内连锁药房，与美方报销、处方结构不同",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "https://static.cninfo.com.cn/finalpage/2026-08-28/1225519720.PDF"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "开盘相对医药零售同业与国内医保结算",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "industry",
+        "side": "top",
+        "display_rank": 3,
+        "name": "度假村与赌场",
+        "representative": "FLL",
+        "sector_pct": "+2.30%",
+        "representative_pct": "+10.13%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "business": "金沙中国01928澳门经营，FLL为美国区域赌场，客源与监管不同",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/us/sector-industry"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "澳门客流与复市成交",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "industry",
+        "side": "top",
+        "display_rank": 4,
+        "name": "应用软件",
+        "representative": "CMRC",
+        "sector_pct": "+2.07%",
+        "representative_pct": "+28.00%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "business": "金蝶00268、用友600588企业软件；CMRC电商服务上涨未验证本地订单",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "https://www.kingdee.com/resources/articles/1536805618029557697",
+          "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490345.PDF"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "本地软件涨跌家数、企业合同",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "industry",
+        "side": "top",
+        "display_rank": 5,
+        "name": "抵押贷款金融",
+        "representative": "BETR",
+        "sector_pct": "+1.85%",
+        "representative_pct": "+15.16%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "business": "美方按揭发起模式与国内地产信贷不同",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/us/sector-industry"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "本地按揭与房地产量价",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "industry",
+        "side": "bottom",
+        "display_rank": 1,
+        "name": "电气设备及零件",
+        "representative": "EOSE",
+        "sector_pct": "-0.83%",
+        "representative_pct": "+17.01%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "business": "平高600312电网设备获境内招标，独立于美国EOSE的地域和储能驱动",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747867.PDF",
+          "https://stock.stockstar.com/RB2026122500032329.shtml"
+        ],
+        "decision": "conditional_watch",
+        "status_reason": "境内中标为独立可靠催化，未获公告后股价或执行确认。",
+        "confirmation": "首半小时相对A股电网设备强势，正式合同",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "平高12月25日现金收盘23.81元、-0.17%；公告后无成交"
+      },
+      {
+        "group": "industry",
+        "side": "bottom",
+        "display_rank": 2,
+        "name": "百货公司",
+        "representative": "PLBL",
+        "sector_pct": "-0.91%",
+        "representative_pct": "+0.28%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "business": "国内百货依本地销售，不直接映射PLBL",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/us/sector-industry"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "国内消费客流、门店数据和成交",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "industry",
+        "side": "bottom",
+        "display_rank": 3,
+        "name": "焦炭",
+        "representative": "METC",
+        "sector_pct": "-0.91%",
+        "representative_pct": "+1.78%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "business": "山西焦煤000983依本地焦煤供求，METC不能替代",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/us/sector-industry"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "焦煤期货和钢厂利润",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "industry",
+        "side": "bottom",
+        "display_rank": 4,
+        "name": "铝",
+        "representative": "CENX",
+        "sector_pct": "-1.12%",
+        "representative_pct": "-0.33%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "business": "中国铝业601600/02600铝与氧化铝直接，仍以本地定价为主",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "https://static.cninfo.com.cn/finalpage/2026-08-28/1225520152.PDF"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "沪铝、氧化铝和30分钟相对量价",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "industry",
+        "side": "bottom",
+        "display_rank": 5,
+        "name": "半导体设备与材料",
+        "representative": "ATOM",
+        "sector_pct": "-1.47%",
+        "representative_pct": "+5.54%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "business": "设备材料弱势，国内中微、北方华创、中芯A/H的工艺敞口不等同ATOM",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/us/sector-industry",
+          "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+          "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "设备材料开盘宽度及中芯相对表现；若联动增强再复核",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "concept",
+        "side": "top",
+        "display_rank": 1,
+        "name": "加密储备概念",
+        "representative": "GLXY",
+        "sector_pct": "+4.14%",
+        "representative_pct": "+8.85%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/sparks-us",
+        "business": "博雅00434为数字资产持有，OSL00863为服务/交易平台；广义储备不能和另一币种或硬件敞口互换",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/sparks-us",
+          "https://www.boyaa.com.hk/attachment/2026111900763.pdf",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900993.pdf"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "香港复市核对同资产敞口和行业量价",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "concept",
+        "side": "top",
+        "display_rank": 2,
+        "name": "以太坊储备概念",
+        "representative": "BTCS",
+        "sector_pct": "+3.48%",
+        "representative_pct": "+7.42%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/sparks-us",
+        "business": "博雅00434为数字资产持有，OSL00863为服务/交易平台；ETH储备不能和另一币种或硬件敞口互换",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/sparks-us",
+          "https://www.boyaa.com.hk/attachment/2026111900763.pdf",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900993.pdf"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "香港复市核对同资产敞口和行业量价",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "concept",
+        "side": "top",
+        "display_rank": 3,
+        "name": "SOL储备概念",
+        "representative": "ARTL",
+        "sector_pct": "+2.77%",
+        "representative_pct": "+8.70%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/sparks-us",
+        "business": "博雅00434为数字资产持有，OSL00863为服务/交易平台；SOL储备不能和另一币种或硬件敞口互换",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/sparks-us",
+          "https://www.boyaa.com.hk/attachment/2026111900763.pdf",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900993.pdf"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "香港复市核对同资产敞口和行业量价",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "concept",
+        "side": "top",
+        "display_rank": 4,
+        "name": "加密货币概念股",
+        "representative": "CAN",
+        "sector_pct": "+2.75%",
+        "representative_pct": "+22.07%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/sparks-us",
+        "business": "博雅00434为数字资产持有，OSL00863为服务/交易平台；矿机/平台不能和另一币种或硬件敞口互换",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/sparks-us",
+          "https://www.boyaa.com.hk/attachment/2026111900763.pdf",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900993.pdf"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "香港复市核对同资产敞口和行业量价",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      },
+      {
+        "group": "concept",
+        "side": "top",
+        "display_rank": 5,
+        "name": "激光雷达概念",
+        "representative": "HSAI",
+        "sector_pct": "+2.51%",
+        "representative_pct": "+5.71%",
+        "session": "2026-12-24T13:00:00-05:00",
+        "source": "https://www.moomoo.com/hans/quote/sparks-us",
+        "business": "禾赛02525与HSAI同一发行人，激光雷达；尚无核验后的周一相对量价",
+        "sources": [
+          "https://www.moomoo.com/hans/quote/sparks-us",
+          "https://www.hesaitech.com/hesai-successfully-listed-on-the-main-board-of-the-hong-kong-stock-exchange/"
+        ],
+        "decision": "no_candidate",
+        "status_reason": "缺少可核验的同一驱动增量，或经营/区域差异使榜单不能作为独立候选依据；不以单一报价缺口排除。",
+        "confirmation": "复市30分钟与恒科和智驾同业同向、订单独立核验",
+        "invalidation": "首次有效半小时弱于同业、业务映射不成立或本地价格背离，不上调判断",
+        "quote": "节前报价不代表12月28日；本轮无新个股成交确认"
+      }
+    ],
+    "overnight": {
+      "quoteRows": [
+        {
+          "sector": "奢侈品",
+          "leader": "SORA",
+          "priorDirection": "up",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/sora/"
+        },
+        {
+          "sector": "医药零售",
+          "leader": "RDGT",
+          "priorDirection": "up",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/rdgt/"
+        },
+        {
+          "sector": "度假村与赌场",
+          "leader": "FLL",
+          "priorDirection": "up",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/fll/"
+        },
+        {
+          "sector": "应用软件",
+          "leader": "CMRC",
+          "priorDirection": "up",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/cmrc/"
+        },
+        {
+          "sector": "抵押贷款金融",
+          "leader": "BETR",
+          "priorDirection": "up",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/betr/"
+        },
+        {
+          "sector": "电气设备及零件",
+          "leader": "EOSE",
+          "priorDirection": "down",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/eose/"
+        },
+        {
+          "sector": "百货公司",
+          "leader": "PLBL",
+          "priorDirection": "down",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/plbl/"
+        },
+        {
+          "sector": "焦炭",
+          "leader": "METC",
+          "priorDirection": "down",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/metc/"
+        },
+        {
+          "sector": "铝",
+          "leader": "CENX",
+          "priorDirection": "down",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/cenx/"
+        },
+        {
+          "sector": "半导体设备与材料",
+          "leader": "ATOM",
+          "priorDirection": "down",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/atom/"
+        },
+        {
+          "sector": "加密储备概念",
+          "leader": "GLXY",
+          "priorDirection": "up",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/glxy/"
+        },
+        {
+          "sector": "以太坊储备概念",
+          "leader": "BTCS",
+          "priorDirection": "up",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/btcs/"
+        },
+        {
+          "sector": "SOL储备概念",
+          "leader": "ARTL",
+          "priorDirection": "up",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/artl/"
+        },
+        {
+          "sector": "加密货币概念股",
+          "leader": "CAN",
+          "priorDirection": "up",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/can/"
+        },
+        {
+          "sector": "激光雷达概念",
+          "leader": "HSAI",
+          "priorDirection": "up",
+          "currentDirection": "unavailable",
+          "currentPct": null,
+          "conclusion": "not determinable; no verified new overnight trade",
+          "checked": "2026-12-28 08:30–08:33 CST",
+          "url": "https://stockanalysis.com/stocks/hsai/"
+        }
+      ],
+      "index": [
+        [
+          "NQ",
+          "-0.50%",
+          "18:49:02"
+        ],
+        [
+          "ES",
+          "-0.28%",
+          "18:49:26"
+        ],
+        [
+          "YM",
+          "-0.13%",
+          "18:46:35"
+        ]
+      ],
+      "checked": "2026-12-28 08:30–08:33 CST",
+      "sources": [
+        "https://www.investing.com/indices/nq-100-futures",
+        "https://www.investing.com/indices/us-spx-500-futures",
+        "https://www.investing.com/indices/us-30-futures",
+        "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
+        "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
+      ],
+      "asOfNote": "Investing delayed displayed timestamps; separate contemporary Dec 27 18:32 ET report confirms direction."
+    },
+    "stock_cards": [
+      {
+        "code": "600312",
+        "decision": "conditional_watch",
+        "price_and_event": "中标约9.84亿元，占2025年营收7.86%；12月25日公告前收23.81元、-0.17%，相对上证抗跌，公告后未取得有效成交。",
+        "confirm": "开盘30分钟守住前收并持续强于电网设备同业；继续核对正式合同、交货和项目毛利。",
+        "risk": "无正式合同、交付延期或持续弱于同业则失效；中标额不是当期收入。",
+        "evidence": [
+          "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747867.PDF",
+          "https://stock.stockstar.com/RB2026122500032329.shtml"
+        ]
+      },
+      {
+        "code": "688781",
+        "decision": "avoid",
+        "price_and_event": "拟回购1亿至2亿元用于激励，非注销。12月25日收33.25元、-16.92%，显著弱于科创50；周末公告后无有效成交。",
+        "confirm": "先核对回购审批与执行，且首个有效半小时个股成交和微显示同业相对强度共同改善，才复核。",
+        "risk": "提议不改变终端需求，持续弱于同业或回购未执行，维持回避。",
+        "evidence": [
+          "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747873.PDF",
+          "https://stock.stockstar.com/RB2026122600004193.shtml"
+        ]
+      }
+    ],
+    "elapsed": {
+      "requestCount": 1,
+      "refreshWaitSeconds": 40,
+      "sourceRequests": "targeted policy/discovery/quotes/filings batches (including 10 agency searches and 15 unique representative quotes)",
+      "baseReuse": [
+        "protected US markers",
+        "AKShare cached prior session snapshot",
+        "unchanged rules blob"
+      ]
+    },
+    "hard_validation": {
+      "bilingual": true,
+      "news": 12,
+      "overnight": 3,
+      "cards": 2,
+      "industry": 10,
+      "concept": 5,
+      "protected": true,
+      "archive": true,
+      "sourceEvidence": true
     }
   },
   "stage_timings": {
     "rankings_gate": "2026-12-28T08:29:27+08:00",
     "research": "2026-12-28T08:30:08+08:00",
     "generation": "2026-12-28T08:31:44+08:00",
-    "translation": "2026-12-28T08:34:54+08:00"
+    "translation": "2026-12-28T08:34:54+08:00",
+    "hard_validation": "2026-12-28T08:39:01+08:00"
   },
-  "stage": "translation",
-  "heartbeat_at": "2026-12-28T08:34:54+08:00",
-  "lease_until": "2026-12-28T08:44:54+08:00"
+  "stage": "hard_validation",
+  "heartbeat_at": "2026-12-28T08:39:01+08:00",
+  "lease_until": "2026-12-28T08:49:01+08:00"
 }
