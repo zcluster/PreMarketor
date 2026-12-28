@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-25T08:45:47+08:00",
+  "generatedAt": "2026-12-28T08:38:31+08:00",
   "records": [
+    {
+      "date": "2026-12-28",
+      "title": "港股节后复市，科技先验量价；财政扩支、电网中标提供本地线索",
+      "summary": "美股周日重开的期指偏弱，A股上周五市场宽度偏弱。港股复市先看恒生科技与同业成交；A股关注财政信号与国网中标，回避仅凭回购提议追涨。",
+      "updated": "2026-12-28 08:38 CST",
+      "types": [
+        "AH"
+      ],
+      "file": "history/data/2026-12-28.json",
+      "title_en": "Hong Kong reopens as tech awaits price confirmation; fiscal policy and grid awards offer local leads",
+      "summary_en": "US futures were softer after reopening Sunday and mainland breadth was weak on Friday. Watch Hang Seng Tech and peer turnover on reopening; in A-shares, focus on fiscal signals and grid tenders rather than chasing a buyback proposal."
+    },
     {
       "date": "2026-12-25",
       "title": "银行权重托底、稀土走强；珂玛复牌早盘跌11.50%，港股圣诞休市",
@@ -1029,5 +1041,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-25 10:13 CST"
+  "updated": "2026-12-28 08:38 CST"
 }
