@@ -3,7 +3,7 @@
   "schema_version": 1,
   "run_id": "ah-review-20261228-1012",
   "owner": "MarketAhead A/H incremental review",
-  "status": "running",
+  "status": "published",
   "main_base_sha": "ef5dc844dbf12ad2b635d8ef764623913a3e5766",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "source_cutoff": "2026-12-28T08:34:54+08:00",
@@ -1717,6 +1717,52 @@
           "history/data/2026-12-28.json",
           "history/manifest.json"
         ]
+      },
+      "github_readback": {
+        "files": [
+          "history/data/2026-12-28.json",
+          "history/manifest.json",
+          "index.html"
+        ],
+        "news_per_language": 12,
+        "overnight_per_language": 3,
+        "stock_cards_per_language": 2,
+        "risk_rows_per_language": 4,
+        "ranking_rows_per_language": 15,
+        "movement_decisions": 15,
+        "archive_selector": true,
+        "other_bytes_unchanged": true,
+        "source_time_checks": true,
+        "main": "3215091457276130792821155484827437204052",
+        "blobs": {
+          "index.html": "db8e8fac9b0c621b0ed4af40c5b7acbd7ccaf8e0",
+          "history/data/2026-12-28.json": "71d50ff6ea1217fabd6cf52f64e00b9132b97f6e",
+          "history/manifest.json": "78a1b4836b952c93407b3979829b71531b289755"
+        },
+        "checked_at": "2026-12-28T10:20:33+08:00"
+      },
+      "production": {
+        "homepage": "https://premarketor.com/",
+        "archive": "https://premarketor.com/history/?date=2026-12-28",
+        "updated": "2026-12-28 10:17 CST",
+        "news_per_language": 12,
+        "overnight_per_language": 3,
+        "cards_per_language": 2,
+        "ranking_rows_per_language": 15,
+        "empty": false,
+        "manifest_count": 93,
+        "production_json_fingerprints": [
+          [
+            45006,
+            1340694254
+          ],
+          [
+            54085,
+            3525409670
+          ]
+        ],
+        "exact_data_fingerprints": true,
+        "checked_at": "2026-12-28T10:21:34+08:00"
       }
     }
   },
@@ -1735,10 +1781,11 @@
     "review_hard_validation": "2026-12-28T10:17:10+08:00",
     "review_candidate_commit": "2026-12-28T10:19:07+08:00",
     "review_main_ref_update": "2026-12-28T10:19:50+08:00",
-    "review_deployment_verification": "2026-12-28T10:20:13+08:00"
+    "review_deployment_verification": "2026-12-28T10:20:13+08:00",
+    "review_completed": "2026-12-28T10:21:35+08:00"
   },
-  "stage": "deployment_verification",
-  "heartbeat_at": "2026-12-28T10:20:13+08:00",
-  "lease_until": "2026-12-28T10:30:13+08:00",
+  "stage": "completed",
+  "heartbeat_at": "2026-12-28T10:21:35+08:00",
+  "lease_until": "2026-12-28T10:21:35+08:00",
   "candidate_commit": "3215091457276130792821155484827437204052"
 }
