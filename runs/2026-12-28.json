@@ -6,7 +6,7 @@
   "status": "running",
   "main_base_sha": "04fb92ad0bb29a27fce42f3eed29553632a90580",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "source_cutoff": "2026-12-28T08:31:44+08:00",
+  "source_cutoff": "2026-12-28T08:34:54+08:00",
   "pending_increment": [],
   "error": null,
   "published_commit": null,
@@ -53,14 +53,28 @@
       "https://xnews.jin10.com/details/238595",
       "https://finance.eastmoney.com/a/202612273965237423.html",
       "https://finance.eastmoney.com/a/202612273965258084.html"
-    ]
+    ],
+    "bilingual_draft": {
+      "news": 12,
+      "cards": [
+        [
+          "600312",
+          "conditional_watch"
+        ],
+        [
+          "688781",
+          "avoid"
+        ]
+      ]
+    }
   },
   "stage_timings": {
     "rankings_gate": "2026-12-28T08:29:27+08:00",
     "research": "2026-12-28T08:30:08+08:00",
-    "generation": "2026-12-28T08:31:44+08:00"
+    "generation": "2026-12-28T08:31:44+08:00",
+    "translation": "2026-12-28T08:34:54+08:00"
   },
-  "stage": "generation",
-  "heartbeat_at": "2026-12-28T08:31:44+08:00",
-  "lease_until": "2026-12-28T08:41:44+08:00"
+  "stage": "translation",
+  "heartbeat_at": "2026-12-28T08:34:54+08:00",
+  "lease_until": "2026-12-28T08:44:54+08:00"
 }
