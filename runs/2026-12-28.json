@@ -13,12 +13,28 @@
   "evidence": {
     "rules": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
     "rankings_initial": "25ba0607403334ff6b3ffebb72b8d58345e0c607",
-    "akshare_initial": "931c86de1be2910331485bebd104f2819743f07f"
+    "akshare_initial": "931c86de1be2910331485bebd104f2819743f07f",
+    "request": {
+      "request_id": "ah-20261228-082927",
+      "requested_at": "2026-12-28T08:29:55+08:00",
+      "expected_session_date": "2026-12-24",
+      "requester": "AH",
+      "B": "9e037e7526802839f534a99ad665892b4f059d3f",
+      "R": "fadbed9c6ab7eff15280b8f82f6206238e8400d1",
+      "T": "2020c2662271d465cc44e95767ea0cc629e99f95",
+      "commit": "06df0b7187ad3fd8be5b683c0828b4576c0fa65e"
+    },
+    "calendar": [
+      "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79",
+      "https://www.nyse.com/trade/hours-calendars",
+      "https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-29&sc_lang=en"
+    ]
   },
   "stage_timings": {
-    "rankings_gate": "2026-12-28T08:29:27+08:00"
+    "rankings_gate": "2026-12-28T08:29:27+08:00",
+    "research": "2026-12-28T08:30:08+08:00"
   },
-  "stage": "rankings_gate",
-  "heartbeat_at": "2026-12-28T08:29:27+08:00",
-  "lease_until": "2026-12-28T08:39:27+08:00"
+  "stage": "research",
+  "heartbeat_at": "2026-12-28T08:30:08+08:00",
+  "lease_until": "2026-12-28T08:40:08+08:00"
 }
