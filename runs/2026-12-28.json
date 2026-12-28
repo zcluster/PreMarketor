@@ -1004,14 +1004,341 @@
     },
     "review": {
       "previous_commit": "ef5dc844dbf12ad2b635d8ef764623913a3e5766",
-      "first_cutoff": "2026-12-28T08:34:54+08:00",
-      "opening_at": "2026-12-28T10:12:36+08:00",
-      "findings": [
-        "HK semiconductor and lidar weakness; A shares mixed",
-        "NBS profit divergence",
-        "Fengyuan filing and subsequent adverse reaction"
-      ],
-      "started_at": "2026-12-28T10:13:38+08:00"
+      "opening": {
+        "source": "https://quote.eastmoney.com/",
+        "market_at": "2026-12-28T10:12:36+08:00",
+        "quotes": {
+          "300308": [
+            364.66,
+            0.81
+          ],
+          "300502": [
+            154.66,
+            -1.09
+          ],
+          "399001": [
+            10254.85,
+            -0.54
+          ],
+          "399006": [
+            2179.89,
+            -0.43
+          ],
+          "600312": [
+            23.74,
+            -0.29
+          ],
+          "601005": [
+            1,
+            3.09
+          ],
+          "688652": [
+            104.1,
+            0.31
+          ],
+          "688781": [
+            31.2,
+            -6.17
+          ],
+          "688825": [
+            36.27,
+            -1.92
+          ],
+          "HSI": [
+            22488.29,
+            -0.92
+          ],
+          "000001": [
+            3552.18,
+            -0.16
+          ],
+          "000688": [
+            1221.12,
+            -1.09
+          ],
+          "002452": [
+            11.12,
+            -1.16
+          ],
+          "002371": [
+            491.58,
+            -0.31
+          ],
+          "00981": [
+            42.02,
+            -4.63
+          ],
+          "01347": [
+            64.85,
+            -4.28
+          ],
+          "02525": [
+            17.21,
+            -4.5
+          ],
+          "000153": [
+            4.18,
+            -9.91
+          ]
+        }
+      },
+      "overnight": {
+        "futures": [
+          {
+            "ticker": "NQH27",
+            "price": 28053.25,
+            "pct": -0.78,
+            "quote_at": "2026-12-28T10:03:28+08:00",
+            "delay": "delayed",
+            "source": "https://www.investing.com/indices/nq-100-futures"
+          },
+          {
+            "ticker": "ESH27",
+            "price": 7470.5,
+            "pct": -0.32,
+            "quote_at": "2026-12-28T10:02:00+08:00",
+            "delay": "delayed",
+            "source": "https://www.investing.com/indices/us-spx-500-futures"
+          },
+          {
+            "ticker": "YMH27",
+            "price": 50836,
+            "pct": -0.09,
+            "quote_at": "2026-12-28T10:03:50+08:00",
+            "delay": "delayed",
+            "source": "https://www.investing.com/indices/us-30-futures"
+          }
+        ],
+        "fetched_at": "2026-12-28T10:14:37+08:00",
+        "source_for_representatives": "https://quote.eastmoney.com/us/",
+        "representative_batch_at": "2026-12-28T10:12:36+08:00",
+        "quoteRows": [
+          {
+            "group": "industry",
+            "side": "top",
+            "rank": 1,
+            "name": "奢侈品",
+            "ticker": "SORA",
+            "cash_direction": "up",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/us/sector-industry"
+          },
+          {
+            "group": "industry",
+            "side": "top",
+            "rank": 2,
+            "name": "医药零售",
+            "ticker": "RDGT",
+            "cash_direction": "up",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/us/sector-industry"
+          },
+          {
+            "group": "industry",
+            "side": "top",
+            "rank": 3,
+            "name": "度假村与赌场",
+            "ticker": "FLL",
+            "cash_direction": "up",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/us/sector-industry"
+          },
+          {
+            "group": "industry",
+            "side": "top",
+            "rank": 4,
+            "name": "应用软件",
+            "ticker": "CMRC",
+            "cash_direction": "up",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/us/sector-industry"
+          },
+          {
+            "group": "industry",
+            "side": "top",
+            "rank": 5,
+            "name": "抵押贷款金融",
+            "ticker": "BETR",
+            "cash_direction": "up",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/us/sector-industry"
+          },
+          {
+            "group": "industry",
+            "side": "bottom",
+            "rank": 1,
+            "name": "电气设备及零件",
+            "ticker": "EOSE",
+            "cash_direction": "down",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/us/sector-industry"
+          },
+          {
+            "group": "industry",
+            "side": "bottom",
+            "rank": 2,
+            "name": "百货公司",
+            "ticker": "PLBL",
+            "cash_direction": "down",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/us/sector-industry"
+          },
+          {
+            "group": "industry",
+            "side": "bottom",
+            "rank": 3,
+            "name": "焦炭",
+            "ticker": "METC",
+            "cash_direction": "down",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/us/sector-industry"
+          },
+          {
+            "group": "industry",
+            "side": "bottom",
+            "rank": 4,
+            "name": "铝",
+            "ticker": "CENX",
+            "cash_direction": "down",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/us/sector-industry"
+          },
+          {
+            "group": "industry",
+            "side": "bottom",
+            "rank": 5,
+            "name": "半导体设备与材料",
+            "ticker": "ATOM",
+            "cash_direction": "down",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/us/sector-industry"
+          },
+          {
+            "group": "concept",
+            "side": "top",
+            "rank": 1,
+            "name": "加密储备概念",
+            "ticker": "GLXY",
+            "cash_direction": "up",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/sparks-us"
+          },
+          {
+            "group": "concept",
+            "side": "top",
+            "rank": 2,
+            "name": "以太坊储备概念",
+            "ticker": "BTCS",
+            "cash_direction": "up",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/sparks-us"
+          },
+          {
+            "group": "concept",
+            "side": "top",
+            "rank": 3,
+            "name": "SOL储备概念",
+            "ticker": "ARTL",
+            "cash_direction": "up",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/sparks-us"
+          },
+          {
+            "group": "concept",
+            "side": "top",
+            "rank": 4,
+            "name": "加密货币概念股",
+            "ticker": "CAN",
+            "cash_direction": "up",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/sparks-us"
+          },
+          {
+            "group": "concept",
+            "side": "top",
+            "rank": 5,
+            "name": "激光雷达概念",
+            "ticker": "HSAI",
+            "cash_direction": "up",
+            "current_direction": null,
+            "current_pct": null,
+            "quote_state": "unavailable",
+            "comparison": "indeterminate",
+            "observed_only_session": "2026-12-24",
+            "source": "https://www.moomoo.com/hans/quote/sparks-us"
+          }
+        ]
+      },
+      "delta": {
+        "cutoff": "2026-12-28T08:34:54+08:00",
+        "review_discovered": [
+          "NBS profits and sector divergence",
+          "A and H opening confirmation",
+          "futures follow-up and missing US stock prints",
+          "Fengyuan filing and sell-off"
+        ],
+        "in_body": 4,
+        "source_urls": [
+          "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261227_1966160.html",
+          "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745387.PDF"
+        ]
+      }
     }
   },
   "stage_timings": {
@@ -1024,10 +1351,11 @@
     "main_ref_update": "2026-12-28T08:39:51+08:00",
     "deployment_verification": "2026-12-28T08:40:12+08:00",
     "completed": "2026-12-28T08:41:08+08:00",
-    "review_generation": "2026-12-28T10:13:38+08:00"
+    "review_generation": "2026-12-28T10:13:38+08:00",
+    "review_translation": "2026-12-28T10:14:47+08:00"
   },
-  "stage": "generation",
-  "heartbeat_at": "2026-12-28T10:13:38+08:00",
-  "lease_until": "2026-12-28T10:23:38+08:00",
+  "stage": "translation",
+  "heartbeat_at": "2026-12-28T10:14:47+08:00",
+  "lease_until": "2026-12-28T10:24:47+08:00",
   "candidate_commit": "ef5dc844dbf12ad2b635d8ef764623913a3e5766"
 }
