@@ -1696,6 +1696,18 @@
             "pct": -6.17
           }
         ]
+      },
+      "validation": {
+        "files": 3,
+        "news_per_language": 12,
+        "overnight_per_language": 3,
+        "stock_cards_per_language": 2,
+        "risk_rows_per_language": 4,
+        "ranking_rows_per_language": 15,
+        "movement_decisions": 15,
+        "archive_selector": true,
+        "other_bytes_unchanged": true,
+        "source_time_checks": true
       }
     }
   },
@@ -1711,10 +1723,11 @@
     "completed": "2026-12-28T08:41:08+08:00",
     "review_generation": "2026-12-28T10:13:38+08:00",
     "review_translation": "2026-12-28T10:14:47+08:00",
-    "review_hard_validation": "2026-12-28T10:17:10+08:00"
+    "review_hard_validation": "2026-12-28T10:17:10+08:00",
+    "review_candidate_commit": "2026-12-28T10:19:07+08:00"
   },
-  "stage": "hard_validation",
-  "heartbeat_at": "2026-12-28T10:17:10+08:00",
-  "lease_until": "2026-12-28T10:27:10+08:00",
-  "candidate_commit": "ef5dc844dbf12ad2b635d8ef764623913a3e5766"
+  "stage": "candidate_commit",
+  "heartbeat_at": "2026-12-28T10:19:07+08:00",
+  "lease_until": "2026-12-28T10:29:07+08:00",
+  "candidate_commit": null
 }
