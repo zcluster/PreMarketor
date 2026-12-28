@@ -1708,6 +1708,15 @@
         "archive_selector": true,
         "other_bytes_unchanged": true,
         "source_time_checks": true
+      },
+      "candidate": {
+        "parent": "ef5dc844dbf12ad2b635d8ef764623913a3e5766",
+        "sha": "3215091457276130792821155484827437204052",
+        "files": [
+          "index.html",
+          "history/data/2026-12-28.json",
+          "history/manifest.json"
+        ]
       }
     }
   },
@@ -1724,10 +1733,11 @@
     "review_generation": "2026-12-28T10:13:38+08:00",
     "review_translation": "2026-12-28T10:14:47+08:00",
     "review_hard_validation": "2026-12-28T10:17:10+08:00",
-    "review_candidate_commit": "2026-12-28T10:19:07+08:00"
+    "review_candidate_commit": "2026-12-28T10:19:07+08:00",
+    "review_main_ref_update": "2026-12-28T10:19:50+08:00"
   },
-  "stage": "candidate_commit",
-  "heartbeat_at": "2026-12-28T10:19:07+08:00",
-  "lease_until": "2026-12-28T10:29:07+08:00",
-  "candidate_commit": null
+  "stage": "main_ref_update",
+  "heartbeat_at": "2026-12-28T10:19:50+08:00",
+  "lease_until": "2026-12-28T10:29:50+08:00",
+  "candidate_commit": "3215091457276130792821155484827437204052"
 }
