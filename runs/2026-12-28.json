@@ -4,9 +4,9 @@
   "run_id": "ah-20261228-082927",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "main_base_sha": "9e037e7526802839f534a99ad665892b4f059d3f",
+  "main_base_sha": "04fb92ad0bb29a27fce42f3eed29553632a90580",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "source_cutoff": null,
+  "source_cutoff": "2026-12-28T08:31:44+08:00",
   "pending_increment": [],
   "error": null,
   "published_commit": null,
@@ -28,13 +28,39 @@
       "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79",
       "https://www.nyse.com/trade/hours-calendars",
       "https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-29&sc_lang=en"
+    ],
+    "rankings": {
+      "sha": "c883c0eaeb23525bded1a2e04b76647378a6dadc",
+      "gate": {
+        "ready": true,
+        "expected_session_date": "2026-12-24",
+        "checked_at": "2026-12-28T08:30:35+08:00",
+        "request_id": "ah-20261228-082927",
+        "groups_sha256": "fca4744a706e5d289342a1d24b26fccf89258d3764d61c979db70f404f1dd85d",
+        "errors": []
+      },
+      "rows": [
+        10,
+        5
+      ]
+    },
+    "akshare": {
+      "sha": "931c86de1be2910331485bebd104f2819743f07f",
+      "fetchedAt": "2026-12-25T14:01:25+08:00",
+      "stale": true
+    },
+    "discovery": [
+      "https://xnews.jin10.com/details/238595",
+      "https://finance.eastmoney.com/a/202612273965237423.html",
+      "https://finance.eastmoney.com/a/202612273965258084.html"
     ]
   },
   "stage_timings": {
     "rankings_gate": "2026-12-28T08:29:27+08:00",
-    "research": "2026-12-28T08:30:08+08:00"
+    "research": "2026-12-28T08:30:08+08:00",
+    "generation": "2026-12-28T08:31:44+08:00"
   },
-  "stage": "research",
-  "heartbeat_at": "2026-12-28T08:30:08+08:00",
-  "lease_until": "2026-12-28T08:40:08+08:00"
+  "stage": "generation",
+  "heartbeat_at": "2026-12-28T08:31:44+08:00",
+  "lease_until": "2026-12-28T08:41:44+08:00"
 }
