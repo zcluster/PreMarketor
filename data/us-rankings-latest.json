@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-29T08:33:50+08:00",
+  "attemptedAt": "2026-12-29T11:43:19+08:00",
   "status": "ok",
   "groups": {
     "industry": {
@@ -9,7 +9,7 @@
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-29T08:33:50+08:00",
+      "fetchedAt": "2026-12-29T11:43:19+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -167,7 +167,7 @@
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-29T08:33:50+08:00",
+      "fetchedAt": "2026-12-29T11:43:19+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -254,9 +254,9 @@
   "publicationGate": {
     "ready": true,
     "expected_session_date": "2026-12-28",
-    "checked_at": "2026-12-29T08:34:00+08:00",
-    "request_id": "ah-20261229-083241",
-    "groups_sha256": "2ff0473c0f9ba3027a1faa7a8aa86046893cd48a59d705c15d08622fb190b6d3",
+    "checked_at": "2026-12-29T11:43:25+08:00",
+    "request_id": null,
+    "groups_sha256": "3471fe14c59bc2883d494422de096b34489afd7515d07aee9761278a427f6084",
     "errors": []
   }
 }
