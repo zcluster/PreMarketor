@@ -69,15 +69,927 @@
           "avoid"
         ]
       ]
+    },
+    "coverage": {
+      "discoveries": [
+        "https://xnews.jin10.com/",
+        "https://www.cls.cn/detail/2575021",
+        "https://www.yicai.com/news/103510138.html",
+        "https://finance.eastmoney.com/a/202612283965798120.html"
+      ],
+      "items": [
+        {
+          "event": "央行公告跨年逆回购安排",
+          "window": "2026-12-28 公告/收盘至 12-29 盘前",
+          "discovery": [
+            "https://www.yicai.com/news/103510138.html",
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.cls.cn/detail/2575021"
+          ],
+          "original": [
+            "https://qhweb.eastmoney.com/news/202612283965651249.html"
+          ],
+          "mapping": "12月28日17:00公告称，12月29日将开展2000亿元7天期逆回购。事前规模不是净投放或降息；关注到期量、成交利率及券商早盘承接。",
+          "important": true,
+          "included": true
+        },
+        {
+          "event": "金融法草案进入三审，营销规范不是即刻收入",
+          "window": "2026-12-28 公告/收盘至 12-29 盘前",
+          "discovery": [
+            "https://www.yicai.com/news/103510138.html",
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.cls.cn/detail/2575021"
+          ],
+          "original": [
+            "https://www.forestry.gov.cn/lyj/1/szxx/20261228/702640.html",
+            "https://society.people.com.cn/n1/2026/1228/c1008-40859102.html"
+          ],
+          "mapping": "全国人大常委会12月28日会议审议相关草案，三审稿进一步规范金融产品营销。属于审议，非已生效规则；对券商与银行合规为中期观察，不把它当作业绩增量。",
+          "important": true,
+          "included": true
+        },
+        {
+          "event": "统计局最终核实2025年GDP，实质增速不变",
+          "window": "2026-12-28 公告/收盘至 12-29 盘前",
+          "discovery": [
+            "https://www.yicai.com/news/103510138.html",
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.cls.cn/detail/2575021"
+          ],
+          "original": [
+            "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261228_1966164.html"
+          ],
+          "mapping": "12月28日发布：名义总量140.0573万亿元，较初核少1306亿元，实际同比仍为5.0%。这次修订不代表当前增长突然变动。",
+          "important": true,
+          "included": true
+        },
+        {
+          "event": "天赐材料签电解液框架协议，吨数以实际订单为准",
+          "window": "2026-12-28 公告/收盘至 12-29 盘前",
+          "discovery": [
+            "https://www.yicai.com/news/103510138.html",
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.cls.cn/detail/2575021"
+          ],
+          "original": [
+            "https://stock.cfi.cn/p20261228002284.html",
+            "https://cn.investing.com/equities/tinci-materials-a-historical-data"
+          ],
+          "mapping": "公告称宁德时代预计2027年至2029年采购225万吨电解液，另有六氟磷酸锂采购安排，数量以实际订单为准。订单、价格与原料成本影响利润，不把框架量一次性记作收入。",
+          "important": true,
+          "included": true
+        },
+        {
+          "event": "榕基软件澄清网络安全收入占比不超过1%",
+          "window": "2026-12-28 公告/收盘至 12-29 盘前",
+          "discovery": [
+            "https://www.yicai.com/news/103510138.html",
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.cls.cn/detail/2575021"
+          ],
+          "original": [
+            "https://www.cfi.net.cn/p20261228002282.html",
+            "https://cn.investing.com/equities/rongji-software-a-historical-data"
+          ],
+          "mapping": "12月28日晚异动公告称，前三季度网络安全收入占比不超1%，归母净亏损约4768万元。前收6.94元，但题材上涨不能替代收入和利润，回避追涨。",
+          "important": true,
+          "included": true
+        },
+        {
+          "event": "深演智能披露营销合作，股价大幅下挫",
+          "window": "2026-12-28 公告/收盘至 12-29 盘前",
+          "discovery": [
+            "https://www.yicai.com/news/103510138.html",
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.cls.cn/detail/2575021"
+          ],
+          "original": [
+            "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800068_c.pdf",
+            "https://www.nbd.com.cn/articles/2026-12-28/4689164.html"
+          ],
+          "mapping": "港交所12月28日公告显示，深演智能02723与BytePlus推出海外社交媒体AI营销方案；未披露量化收入承诺。该日收盘跌约43%，未获价格确认，按回避而非看多处理。",
+          "important": true,
+          "included": true
+        },
+        {
+          "event": "两类公告风险不同：实控人被刑拘与撤销风险警示",
+          "window": "2026-12-28 公告/收盘至 12-29 盘前",
+          "discovery": [
+            "https://www.yicai.com/news/103510138.html",
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.cls.cn/detail/2575021"
+          ],
+          "original": [
+            "https://static.cninfo.com.cn/finalpage/2026-12-29/1225748151.PDF",
+            "https://www.stcn.com/article/detail/4399096.html",
+            "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12787860"
+          ],
+          "mapping": "*ST高科披露两名实控人因涉嫌挪用资金被刑事拘留，公司称不在公司任职，经营治理保持运行；不等于治理风险消失。ST诺泰12月29日停牌，12月30日复牌并撤销其他风险警示，今日不作交易推演。",
+          "important": true,
+          "included": true
+        },
+        {
+          "event": "东方钽业资产转让",
+          "window": "12月28日晚间核查",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.yicai.com/news/103510138.html"
+          ],
+          "original": [
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.yicai.com/news/103510138.html"
+          ],
+          "important": false,
+          "included": false,
+          "reason": "个案资本开支、回购或旧政策背景，不改变本轮风险判断；未将拟投入作成订单"
+        },
+        {
+          "event": "晶赛科技泰国土地登记",
+          "window": "12月28日晚间核查",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.yicai.com/news/103510138.html"
+          ],
+          "original": [
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.yicai.com/news/103510138.html"
+          ],
+          "important": false,
+          "included": false,
+          "reason": "个案资本开支、回购或旧政策背景，不改变本轮风险判断；未将拟投入作成订单"
+        },
+        {
+          "event": "金徽股份选矿扩产",
+          "window": "12月28日晚间核查",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.yicai.com/news/103510138.html"
+          ],
+          "original": [
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.yicai.com/news/103510138.html"
+          ],
+          "important": false,
+          "included": false,
+          "reason": "个案资本开支、回购或旧政策背景，不改变本轮风险判断；未将拟投入作成订单"
+        },
+        {
+          "event": "兆新股份与西山科技回购",
+          "window": "12月28日晚间核查",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.yicai.com/news/103510138.html"
+          ],
+          "original": [
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.yicai.com/news/103510138.html"
+          ],
+          "important": false,
+          "included": false,
+          "reason": "个案资本开支、回购或旧政策背景，不改变本轮风险判断；未将拟投入作成订单"
+        },
+        {
+          "event": "光伏锂电产能调控",
+          "window": "12月28日晚间核查",
+          "discovery": [
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.yicai.com/news/103510138.html"
+          ],
+          "original": [
+            "https://finance.eastmoney.com/a/202612283965798120.html",
+            "https://www.yicai.com/news/103510138.html"
+          ],
+          "important": false,
+          "included": false,
+          "reason": "个案资本开支、回购或旧政策背景，不改变本轮风险判断；未将拟投入作成订单"
+        }
+      ],
+      "agencies": [
+        {
+          "site": "gov.cn",
+          "urls": [
+            "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/",
+            "https://myjj.ndrc.gov.cn/hqzczd/search.html?hqType=%E8%BD%AC%E5%9E%8B%E5%8D%87%E7%BA%A7&tab=7",
+            "https://www.mof.gov.cn/zhengwuxinxi/",
+            "https://fec.mofcom.gov.cn/list/zyfw/jrfw/jrfwzcwj/1/cateinfo.html"
+          ]
+        },
+        {
+          "site": "miit.gov.cn",
+          "urls": [
+            "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_88df4d0ff3c64be8992cf151556463b2.html",
+            "https://wap.miit.gov.cn/?eqid=815179bd0012b7d30000000664560818",
+            "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/index.html"
+          ]
+        },
+        {
+          "site": "ndrc.gov.cn",
+          "urls": [
+            "https://www.ndrc.gov.cn/xwdt/tzgg/index.html?state=123",
+            "https://www.ndrc.gov.cn/xxgk/zcfb/tz/"
+          ]
+        },
+        {
+          "site": "mofcom.gov.cn",
+          "urls": [
+            "https://www.mofcom.gov.cn/zwgk/zcfb/index.html",
+            "https://www.mofcom.gov.cn/zcfb/",
+            "https://hzf.mofcom.gov.cn/list/ggfw/zcfg/zcfgdwmy/zcfgdwmyxx/1/cateinfo.html",
+            "https://fec.mofcom.gov.cn/list/zyfw/jrfw/jrfwzcwj/1/cateinfo.html"
+          ]
+        },
+        {
+          "site": "mof.gov.cn",
+          "urls": [
+            "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/",
+            "https://gss.mof.gov.cn/gzdt/zhengcefabu/",
+            "https://szs.mof.gov.cn/zhengcefabu/index.htm",
+            "https://kjs.mof.gov.cn/zhengcefabu/"
+          ]
+        },
+        {
+          "site": "pbc.gov.cn",
+          "urls": [
+            "https://qhweb.eastmoney.com/news/202612283965651249.html",
+            "https://jzcg.pbc.gov.cn/freecms/site/templet/jzcggg/index.html?result=result",
+            "https://jzcg.pbc.gov.cn/freecms/site/rmyh/ggxx/info/2026/f8f504f563894cb48c8860bc5d7696a1.html?Type=fzjggg&noticeId=6ee0c8fc-fd09-11f1-88d4-b4055dfb2cc6&noticeType=001011"
+          ]
+        },
+        {
+          "site": "nfra.gov.cn",
+          "urls": [
+            "https://xkz.nfra.gov.cn/jr/tByQqR/showLicenceInfo.do?id=227277",
+            "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1269745&generaltype=1&itemId=861",
+            "https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1243819"
+          ]
+        },
+        {
+          "site": "csrc.gov.cn",
+          "urls": [
+            "https://www.csrc.gov.cn/?newsid=6NDhD%2Bb4eOY%3D",
+            "https://www.mee.gov.cn//ywdt/gsgg/",
+            "https://www.csrc.gov.cn/?branchCode=HTZQ",
+            "https://www.miit.gov.cn/xwfb/"
+          ]
+        },
+        {
+          "site": "sasac.gov.cn",
+          "urls": [
+            "https://wap.sasac.gov.cn/?trk=article-ssr-frontend-pulse_little-text-block",
+            "https://wap.sasac.gov.cn/n2588045/n27271785/n27271797/c25945828/content.html",
+            "https://wap.sasac.gov.cn/n2588025/n2643314/index.html",
+            "https://www.ndrc.gov.cn/xxgk/zcfb/tz/wap_index.html"
+          ]
+        },
+        {
+          "site": "stats.gov.cn",
+          "urls": [
+            "https://www.stats.gov.cn/sj/?qt=2026",
+            "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261228_1966164.html",
+            "https://www.stats.gov.cn/xxgk/sjfb/fbrcb/202612/t20261227_1966161.html",
+            "https://www.stats.gov.cn//sj/zxfb/"
+          ]
+        }
+      ],
+      "hk": {
+        "targeted": true,
+        "published": [
+          {
+            "ticker": "02723",
+            "title": "与BytePlus推出营销方案",
+            "published": "2026-12-28 开市前",
+            "source": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800068_c.pdf",
+            "terms": "未披露新增合同收入；正式商业合同须另议。",
+            "close": "12月28日收跌约43%，不构成看多",
+            "quote": "https://www.nbd.com.cn/articles/2026-12-28/4689164.html"
+          }
+        ],
+        "checked": [
+          "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=EN&market=SEHK",
+          "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800068_c.pdf",
+          "https://finance.eastmoney.com/a/202612283965610017.html",
+          "https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-29&sc_lang=en"
+        ]
+      }
+    },
+    "moves": [
+      {
+        "group": "industry",
+        "rank": 1,
+        "side": "top",
+        "name": "半导体设备与材料",
+        "pct": "+3.31%",
+        "ticker": "PLAB",
+        "ticker_pct": "+4.42%",
+        "quote": {
+          "pct": "+0.40%",
+          "at": "6:14 PM"
+        },
+        "conclusion": "confirmation",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "quote_source": "https://stockanalysis.com/stocks/plab/",
+        "business": "北方华创002371、中微688012和中芯00981，设备及晶圆制造链；PLAB掩膜版与境内设备不等价",
+        "confirmation": "开盘30分钟半导体宽度和成交扩散",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": [
+          "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+        ]
+      },
+      {
+        "group": "industry",
+        "rank": 2,
+        "side": "top",
+        "name": "百货公司",
+        "pct": "+2.95%",
+        "ticker": "PLBL",
+        "ticker_pct": "+8.26%",
+        "quote": {
+          "pct": null,
+          "at": null
+        },
+        "conclusion": "unavailable",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "quote_source": "https://stockanalysis.com/stocks/plbl/",
+        "business": "国内线下零售看同店收入和客流，PLBL不作可比直接驱动",
+        "confirmation": "港股零售及A股百货同店销售",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": []
+      },
+      {
+        "group": "industry",
+        "rank": 3,
+        "side": "top",
+        "name": "化学制品",
+        "pct": "+1.69%",
+        "ticker": "OLN",
+        "ticker_pct": "+3.34%",
+        "quote": {
+          "pct": "0.00%",
+          "at": "6:30 PM"
+        },
+        "conclusion": "flat/inconclusive",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "quote_source": "https://stockanalysis.com/stocks/oln/",
+        "business": "美国OLN化工供需并非电解液成本；天赐采购框架是独立境内催化",
+        "confirmation": "国内电解液实际订单与化工价格",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "conditional_watch",
+        "reason": "境内天赐独立框架支持条件关注，非美国化工直接映射",
+        "extra_sources": []
+      },
+      {
+        "group": "industry",
+        "rank": 4,
+        "side": "top",
+        "name": "电子与计算机分销",
+        "pct": "+1.62%",
+        "ticker": "NLST",
+        "ticker_pct": "+17.04%",
+        "quote": {
+          "pct": "-1.04%",
+          "at": "6:51 PM"
+        },
+        "conclusion": "potential reversal",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "quote_source": "https://stockanalysis.com/stocks/nlst/",
+        "business": "NLST存储相关敞口与境内分销渠道不同，且盘后背离",
+        "confirmation": "兆易、澜起与存储链开盘量价",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": []
+      },
+      {
+        "group": "industry",
+        "rank": 5,
+        "side": "top",
+        "name": "铝",
+        "pct": "+1.41%",
+        "ticker": "AA",
+        "ticker_pct": "+1.64%",
+        "quote": {
+          "pct": "0.00%",
+          "at": "7:00 PM"
+        },
+        "conclusion": "flat/inconclusive",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "quote_source": "https://stockanalysis.com/stocks/aa/",
+        "business": "中国铝业601600/02600铝及氧化铝；AA不代表中国内盘基差",
+        "confirmation": "沪铝、氧化铝、同业相对方向",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": []
+      },
+      {
+        "group": "industry",
+        "rank": 6,
+        "side": "bottom",
+        "name": "纺织制造",
+        "pct": "-1.25%",
+        "ticker": "SMJF",
+        "ticker_pct": "+0.41%",
+        "quote": {
+          "pct": "0.00%",
+          "at": "6:30 PM"
+        },
+        "conclusion": "flat/inconclusive",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "quote_source": "https://stockanalysis.com/stocks/smjf/",
+        "business": "SMJF美国成分股与A/H纺织没有核验一致驱动",
+        "confirmation": "订单、汇率和A股同业量价",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": []
+      },
+      {
+        "group": "industry",
+        "rank": 7,
+        "side": "bottom",
+        "name": "生物技术",
+        "pct": "-1.30%",
+        "ticker": "TCRX",
+        "ticker_pct": "+26.24%",
+        "quote": {
+          "pct": "0.00%",
+          "at": "4:14 PM"
+        },
+        "conclusion": "flat/inconclusive",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "quote_source": "https://stockanalysis.com/stocks/tcrx/",
+        "business": "TCRX逆势，创新药项目不等同；ST诺泰停牌",
+        "confirmation": "公告、临床及同业量价",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": []
+      },
+      {
+        "group": "industry",
+        "rank": 8,
+        "side": "bottom",
+        "name": "可再生能源公用事业",
+        "pct": "-1.37%",
+        "ticker": "BEP",
+        "ticker_pct": "+0.17%",
+        "quote": {
+          "pct": "0.00%",
+          "at": "7:00 PM"
+        },
+        "conclusion": "flat/inconclusive",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "quote_source": "https://stockanalysis.com/stocks/bep/",
+        "business": "BEP为可再生能源运营；JKS为组件，不可互换",
+        "confirmation": "境内电价与运营现金流",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": []
+      },
+      {
+        "group": "industry",
+        "rank": 9,
+        "side": "bottom",
+        "name": "医药零售",
+        "pct": "-1.46%",
+        "ticker": "RDGT",
+        "ticker_pct": "+0.84%",
+        "quote": {
+          "pct": null,
+          "at": null
+        },
+        "conclusion": "unavailable",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "quote_source": "https://stockanalysis.com/stocks/rdgt/",
+        "business": "益丰药房603939，国内零售药店与RDGT支付机制不同",
+        "confirmation": "客流与医保结算",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": []
+      },
+      {
+        "group": "industry",
+        "rank": 10,
+        "side": "bottom",
+        "name": "汽车制造",
+        "pct": "-1.79%",
+        "ticker": "GGR",
+        "ticker_pct": "+2.94%",
+        "quote": {
+          "pct": null,
+          "at": null
+        },
+        "conclusion": "unavailable",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/us/sector-industry",
+        "quote_source": "https://stockanalysis.com/stocks/ggr/",
+        "business": "比亚迪002594/01211、中国整车行业与GGR特定业务不一，弱宽度要重视",
+        "confirmation": "新能源整车、恒科汽车权重开盘相对强度",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": []
+      },
+      {
+        "group": "concept",
+        "rank": 1,
+        "side": "top",
+        "name": "稀土概念",
+        "pct": "+4.06%",
+        "ticker": "CRML",
+        "ticker_pct": "+19.39%",
+        "quote": {
+          "pct": "+4.27%",
+          "at": "7:02 PM"
+        },
+        "conclusion": "confirmation",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/sparks-us",
+        "quote_source": "https://stockanalysis.com/stocks/crml/",
+        "business": "北方稀土600111稀土分离和功能材料，海外项目因供应政策担忧而上涨，方向不同",
+        "confirmation": "境内挂牌、氧化物报价、同业成交",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": [
+          "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483017.PDF",
+          "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+        ]
+      },
+      {
+        "group": "concept",
+        "rank": 2,
+        "side": "top",
+        "name": "OLED概念",
+        "pct": "+2.11%",
+        "ticker": "AMAT",
+        "ticker_pct": "+2.17%",
+        "quote": {
+          "pct": "+0.20%",
+          "at": "7:03 PM"
+        },
+        "conclusion": "confirmation",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/sparks-us",
+        "quote_source": "https://stockanalysis.com/stocks/amat/",
+        "business": "京东方A000725面板和AMAT设备不同环节，订单与资本支出待证",
+        "confirmation": "OLED报价及下游出货验证",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": []
+      },
+      {
+        "group": "concept",
+        "rank": 3,
+        "side": "top",
+        "name": "光伏太阳能",
+        "pct": "+2.04%",
+        "ticker": "JKS",
+        "ticker_pct": "+4.71%",
+        "quote": {
+          "pct": "0.00%",
+          "at": "7:00 PM"
+        },
+        "conclusion": "flat/inconclusive",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/sparks-us",
+        "quote_source": "https://stockanalysis.com/stocks/jks/",
+        "business": "晶科能源688223与JKS同集团业务，市场结构不完全相同",
+        "confirmation": "组件价格和境内光伏链相对成交",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": [
+          "https://www.moomoo.com/hans/quote/sparks-us"
+        ]
+      },
+      {
+        "group": "concept",
+        "rank": 4,
+        "side": "top",
+        "name": "加密矿企",
+        "pct": "+1.57%",
+        "ticker": "CIFR",
+        "ticker_pct": "+5.66%",
+        "quote": {
+          "pct": "-0.14%",
+          "at": "7:05 PM"
+        },
+        "conclusion": "potential reversal",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/sparks-us",
+        "quote_source": "https://stockanalysis.com/stocks/cifr/",
+        "business": "CIFR矿业/算力与OSL00863交易平台、博雅00434持币并不等价；现金后已回吐",
+        "confirmation": "同币种与港股本地成交",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": [
+          "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+          "https://www.boyaa.com.hk/attachment/2026111900763.pdf",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900993.pdf"
+        ]
+      },
+      {
+        "group": "concept",
+        "rank": 5,
+        "side": "top",
+        "name": "枪械制造",
+        "pct": "+1.09%",
+        "ticker": "OLN",
+        "ticker_pct": "+3.34%",
+        "quote": {
+          "pct": "0.00%",
+          "at": "6:30 PM"
+        },
+        "conclusion": "flat/inconclusive",
+        "session": "2026-12-28 16:00 EST",
+        "source": "https://www.moomoo.com/hans/quote/sparks-us",
+        "quote_source": "https://stockanalysis.com/stocks/oln/",
+        "business": "无核验的A/H直接催化，OLN同时有化工股属性",
+        "confirmation": "不可用美国主题替代境内业务事实",
+        "invalidation": "境内订单或首小时相对强度未确认、价格出现反证则不纳入",
+        "decision": "no_candidate",
+        "reason": "未核验同驱动新增业务；同业暴露或定价机制不一，方向仅作观察",
+        "extra_sources": []
+      }
+    ],
+    "picks": [
+      {
+        "ticker": "002709",
+        "decision": "conditional_watch",
+        "quote": "12月28日晚披露电解液框架，预计225万吨；公告前现金收盘24.70元、+2.02%，高于深成指，未获公告后有效成交。",
+        "confirmation": "开盘30分钟守住前收且持续强于电解液与电池材料同业，后续核对订单、价格和回款。",
+        "invalidation": "框架非承诺采购，价格下滑、成本上升或开盘回落至前收以下，均削弱逻辑。",
+        "sources": [
+          "https://stock.cfi.cn/p20261228002284.html",
+          "https://cn.investing.com/equities/tinci-materials-a-historical-data"
+        ]
+      },
+      {
+        "ticker": "002474",
+        "decision": "avoid",
+        "quote": "网络安全前三季度收入占比≤1%，同期归母净亏损约4768万元；12月28日澄清前收6.94元、+9.98%，连板不等于业绩确认。",
+        "confirmation": "以新披露订单、收入与回款为先；开盘30分钟若同业扩散且相对强度企稳才复评，不以价格单独改判。",
+        "invalidation": "澄清削弱主题依据；急跌或拥挤资金撤出时维持回避。",
+        "sources": [
+          "https://www.cfi.net.cn/p20261228002282.html",
+          "https://cn.investing.com/equities/rongji-software-a-historical-data"
+        ]
+      },
+      {
+        "ticker": "02723",
+        "decision": "avoid",
+        "quote": "港交所12月28日披露BytePlus营销方案，正式商业合同仍待磋商；该日公告后收盘跌约43%，远弱于恒科。",
+        "confirmation": "只在正式合同可量化且首个有效半小时相对恒科与应用软件股走势修复后复评。",
+        "invalidation": "合作未承诺收入；下跌延续或流动性不足维持回避。",
+        "sources": [
+          "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800068_c.pdf",
+          "https://www.nbd.com.cn/articles/2026-12-28/4689164.html"
+        ]
+      }
+    ],
+    "overnight": {
+      "index": [
+        [
+          "NQ",
+          "+0.02%",
+          "18:56:07",
+          "https://www.investing.com/indices/nq-100-futures"
+        ],
+        [
+          "ES",
+          "-0.16%",
+          "18:36:06",
+          "https://www.investing.com/indices/us-spx-500-futures"
+        ],
+        [
+          "YM",
+          "+0.03%",
+          "18:52:49",
+          "https://www.investing.com/indices/us-30-futures"
+        ]
+      ],
+      "read": "2026-12-29T08:34:07+08:00",
+      "rows": [
+        [
+          "industry",
+          1,
+          "半导体设备与材料",
+          "PLAB",
+          "+3.31%",
+          {
+            "pct": "+0.40%",
+            "at": "6:14 PM"
+          }
+        ],
+        [
+          "industry",
+          2,
+          "百货公司",
+          "PLBL",
+          "+2.95%",
+          {
+            "pct": null,
+            "at": null
+          }
+        ],
+        [
+          "industry",
+          3,
+          "化学制品",
+          "OLN",
+          "+1.69%",
+          {
+            "pct": "0.00%",
+            "at": "6:30 PM"
+          }
+        ],
+        [
+          "industry",
+          4,
+          "电子与计算机分销",
+          "NLST",
+          "+1.62%",
+          {
+            "pct": "-1.04%",
+            "at": "6:51 PM"
+          }
+        ],
+        [
+          "industry",
+          5,
+          "铝",
+          "AA",
+          "+1.41%",
+          {
+            "pct": "0.00%",
+            "at": "7:00 PM"
+          }
+        ],
+        [
+          "industry",
+          6,
+          "纺织制造",
+          "SMJF",
+          "-1.25%",
+          {
+            "pct": "0.00%",
+            "at": "6:30 PM"
+          }
+        ],
+        [
+          "industry",
+          7,
+          "生物技术",
+          "TCRX",
+          "-1.30%",
+          {
+            "pct": "0.00%",
+            "at": "4:14 PM"
+          }
+        ],
+        [
+          "industry",
+          8,
+          "可再生能源公用事业",
+          "BEP",
+          "-1.37%",
+          {
+            "pct": "0.00%",
+            "at": "7:00 PM"
+          }
+        ],
+        [
+          "industry",
+          9,
+          "医药零售",
+          "RDGT",
+          "-1.46%",
+          {
+            "pct": null,
+            "at": null
+          }
+        ],
+        [
+          "industry",
+          10,
+          "汽车制造",
+          "GGR",
+          "-1.79%",
+          {
+            "pct": null,
+            "at": null
+          }
+        ],
+        [
+          "concept",
+          1,
+          "稀土概念",
+          "CRML",
+          "+4.06%",
+          {
+            "pct": "+4.27%",
+            "at": "7:02 PM"
+          }
+        ],
+        [
+          "concept",
+          2,
+          "OLED概念",
+          "AMAT",
+          "+2.11%",
+          {
+            "pct": "+0.20%",
+            "at": "7:03 PM"
+          }
+        ],
+        [
+          "concept",
+          3,
+          "光伏太阳能",
+          "JKS",
+          "+2.04%",
+          {
+            "pct": "0.00%",
+            "at": "7:00 PM"
+          }
+        ],
+        [
+          "concept",
+          4,
+          "加密矿企",
+          "CIFR",
+          "+1.57%",
+          {
+            "pct": "-0.14%",
+            "at": "7:05 PM"
+          }
+        ],
+        [
+          "concept",
+          5,
+          "枪械制造",
+          "OLN",
+          "+1.09%",
+          {
+            "pct": "0.00%",
+            "at": "6:30 PM"
+          }
+        ]
+      ],
+      "checked": [
+        "2026-12-29T08:34:36+08:00",
+        "2026-12-29T08:34:36+08:00"
+      ]
+    },
+    "timing": {
+      "refresh_requests": 1,
+      "rank_ready_at": "2026-12-29T08:34:00+08:00",
+      "cache": [
+        "规则固定 SHA",
+        "US正文既有标记"
+      ],
+      "discovery_sweeps": 10,
+      "unique_representative_requests": 14
+    },
+    "hard_validation": {
+      "bilingual": true,
+      "news": 12,
+      "overnight": 3,
+      "cards": 3,
+      "industry": 10,
+      "concept": 5,
+      "protected": true,
+      "archive": true,
+      "sourceProof": true
     }
   },
   "stage_timings": {
     "rankings_gate": "2026-12-29T08:32:41+08:00",
     "research": "2026-12-29T08:33:32+08:00",
     "generation": "2026-12-29T08:35:01+08:00",
-    "translation": "2026-12-29T08:37:29+08:00"
+    "translation": "2026-12-29T08:37:29+08:00",
+    "hard_validation": "2026-12-29T08:40:55+08:00"
   },
-  "stage": "translation",
-  "heartbeat_at": "2026-12-29T08:37:29+08:00",
-  "lease_until": "2026-12-29T08:47:29+08:00"
+  "stage": "hard_validation",
+  "heartbeat_at": "2026-12-29T08:40:55+08:00",
+  "lease_until": "2026-12-29T08:50:55+08:00"
 }
