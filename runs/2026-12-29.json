@@ -6,7 +6,7 @@
   "status": "running",
   "main_base_sha": "708dcb067b7353b1f9a7b6ce53531d735796eb66",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "source_cutoff": null,
+  "source_cutoff": "2026-12-29T08:37:29+08:00",
   "pending_increment": [],
   "error": null,
   "published_commit": null,
@@ -48,14 +48,36 @@
       "sha": "ae609bcd6028f2a9b866cece4c5b17543377b11b",
       "fetchedAt": "2026-12-28T14:37:14+08:00"
     },
-    "quotes_checked": "2026-12-29T08:34:07+08:00"
+    "quotes_checked": "2026-12-29T08:34:07+08:00",
+    "draft": {
+      "title": [
+        "设备材料与稀土逆势走强，A/H 科技先看承接；电解液长协不等于订单",
+        "Equipment and rare earths buck the US decline; A/H tech needs follow-through and electrolyte volumes are not orders"
+      ],
+      "news": 12,
+      "candidates": [
+        [
+          "002709",
+          "conditional_watch"
+        ],
+        [
+          "002474",
+          "avoid"
+        ],
+        [
+          "02723",
+          "avoid"
+        ]
+      ]
+    }
   },
   "stage_timings": {
     "rankings_gate": "2026-12-29T08:32:41+08:00",
     "research": "2026-12-29T08:33:32+08:00",
-    "generation": "2026-12-29T08:35:01+08:00"
+    "generation": "2026-12-29T08:35:01+08:00",
+    "translation": "2026-12-29T08:37:29+08:00"
   },
-  "stage": "generation",
-  "heartbeat_at": "2026-12-29T08:35:01+08:00",
-  "lease_until": "2026-12-29T08:45:01+08:00"
+  "stage": "translation",
+  "heartbeat_at": "2026-12-29T08:37:29+08:00",
+  "lease_until": "2026-12-29T08:47:29+08:00"
 }
