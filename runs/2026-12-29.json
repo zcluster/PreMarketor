@@ -987,9 +987,10 @@
     "research": "2026-12-29T08:33:32+08:00",
     "generation": "2026-12-29T08:35:01+08:00",
     "translation": "2026-12-29T08:37:29+08:00",
-    "hard_validation": "2026-12-29T08:40:55+08:00"
+    "hard_validation": "2026-12-29T08:40:55+08:00",
+    "candidate_commit": "2026-12-29T08:41:11+08:00"
   },
-  "stage": "hard_validation",
-  "heartbeat_at": "2026-12-29T08:40:55+08:00",
-  "lease_until": "2026-12-29T08:50:55+08:00"
+  "stage": "candidate_commit",
+  "heartbeat_at": "2026-12-29T08:41:11+08:00",
+  "lease_until": "2026-12-29T08:51:11+08:00"
 }
