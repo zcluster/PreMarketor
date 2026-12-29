@@ -4,7 +4,7 @@
   "run_id": "ah-20261229-083241",
   "owner": "MarketAhead A/H weekday morning brief",
   "status": "running",
-  "main_base_sha": "1367b53c19d67ddddfa08c77bd54cbb62522407b",
+  "main_base_sha": "708dcb067b7353b1f9a7b6ce53531d735796eb66",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "source_cutoff": null,
   "pending_increment": [],
@@ -28,13 +28,34 @@
       "https://www.nyse.com/trade/hours-calendars",
       "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79",
       "https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-29&sc_lang=en"
-    ]
+    ],
+    "rankings": {
+      "sha": "d15b5268eb2c3aab8cd94fc69f9b088f57b967f4",
+      "gate": {
+        "ready": true,
+        "expected_session_date": "2026-12-28",
+        "checked_at": "2026-12-29T08:34:00+08:00",
+        "request_id": "ah-20261229-083241",
+        "groups_sha256": "2ff0473c0f9ba3027a1faa7a8aa86046893cd48a59d705c15d08622fb190b6d3",
+        "errors": []
+      },
+      "counts": [
+        10,
+        5
+      ]
+    },
+    "akshare": {
+      "sha": "ae609bcd6028f2a9b866cece4c5b17543377b11b",
+      "fetchedAt": "2026-12-28T14:37:14+08:00"
+    },
+    "quotes_checked": "2026-12-29T08:34:07+08:00"
   },
   "stage_timings": {
     "rankings_gate": "2026-12-29T08:32:41+08:00",
-    "research": "2026-12-29T08:33:32+08:00"
+    "research": "2026-12-29T08:33:32+08:00",
+    "generation": "2026-12-29T08:35:01+08:00"
   },
-  "stage": "research",
-  "heartbeat_at": "2026-12-29T08:33:32+08:00",
-  "lease_until": "2026-12-29T08:43:32+08:00"
+  "stage": "generation",
+  "heartbeat_at": "2026-12-29T08:35:01+08:00",
+  "lease_until": "2026-12-29T08:45:01+08:00"
 }
