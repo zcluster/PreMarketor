@@ -1,15 +1,15 @@
 {
   "date": "2026-12-29",
   "schema_version": 1,
-  "run_id": "ah-20261229-083241",
-  "owner": "MarketAhead A/H weekday morning brief",
-  "status": "published",
-  "main_base_sha": "708dcb067b7353b1f9a7b6ce53531d735796eb66",
+  "run_id": "ah-review-20261229-0953",
+  "owner": "MarketAhead A/H incremental review",
+  "status": "running",
+  "main_base_sha": "7a9f89292b37ae1d2567b541dc36f326c07ddd6d",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "source_cutoff": "2026-12-29T08:37:29+08:00",
   "pending_increment": [],
   "error": null,
-  "published_commit": "7a9f89292b37ae1d2567b541dc36f326c07ddd6d",
+  "published_commit": null,
   "evidence": {
     "rules": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
     "initial_rankings": "c883c0eaeb23525bded1a2e04b76647378a6dadc",
@@ -1051,6 +1051,16 @@
       "industry": 10,
       "concept": 5,
       "elapsed_seconds": 628
+    },
+    "review": {
+      "prior": "7a9f89292b37ae1d2567b541dc36f326c07ddd6d",
+      "cutoff": "2026-12-29T08:37:29+08:00",
+      "material": [
+        "HK technology rebounds vs mixed mainland equipment; rare-earth and solar divergence",
+        "Tinci loses prior close after disclosure; Rongji and DeepZero remain weak",
+        "Hormuz shipping risk and early Asian oil stabilisation",
+        "US futures shift from mixed to broadly softer"
+      ]
     }
   },
   "stage_timings": {
@@ -1062,10 +1072,11 @@
     "candidate_commit": "2026-12-29T08:41:11+08:00",
     "main_ref_update": "2026-12-29T08:41:46+08:00",
     "deployment_verification": "2026-12-29T08:42:07+08:00",
-    "completed": "2026-12-29T08:43:09+08:00"
+    "completed": "2026-12-29T08:43:09+08:00",
+    "review_generation": "2026-12-29T09:55:43+08:00"
   },
-  "stage": "completed",
-  "heartbeat_at": "2026-12-29T08:43:09+08:00",
-  "lease_until": "2026-12-29T08:43:09+08:00",
-  "candidate_commit": "7a9f89292b37ae1d2567b541dc36f326c07ddd6d"
+  "stage": "generation",
+  "heartbeat_at": "2026-12-29T09:55:43+08:00",
+  "lease_until": "2026-12-29T10:05:43+08:00",
+  "candidate_commit": null
 }
