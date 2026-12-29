@@ -3,7 +3,7 @@
   "schema_version": 1,
   "run_id": "ah-20261229-083241",
   "owner": "MarketAhead A/H weekday morning brief",
-  "status": "running",
+  "status": "published",
   "main_base_sha": "708dcb067b7353b1f9a7b6ce53531d735796eb66",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "source_cutoff": "2026-12-29T08:37:29+08:00",
@@ -990,6 +990,67 @@
         "history/manifest.json",
         "history/data/2026-12-29.json"
       ]
+    },
+    "github": {
+      "head": "7a9f89292b37ae1d2567b541dc36f326c07ddd6d",
+      "sha": "7a9f89292b37ae1d2567b541dc36f326c07ddd6d",
+      "paths": [
+        "index.html",
+        "history/manifest.json",
+        "history/data/2026-12-29.json"
+      ],
+      "delta": [
+        [
+          "history",
+          "index.html"
+        ],
+        [
+          "data",
+          "manifest.json"
+        ],
+        [
+          "2026-12-29.json"
+        ]
+      ],
+      "checks": {
+        "bilingual": true,
+        "news": 12,
+        "overnight": 3,
+        "cards": 3,
+        "industry": 10,
+        "concept": 5,
+        "protected": true,
+        "archive": true,
+        "sourceProof": true
+      },
+      "at": "2026-12-29T08:42:25+08:00",
+      "ts": "2026-12-29 08:40 CST"
+    },
+    "production": {
+      "at": "2026-12-29T08:43:09+08:00",
+      "links": [
+        "https://premarketor.com/",
+        "https://premarketor.com/history/?date=2026-12-29",
+        "https://premarketor.com/history/data/2026-12-29.json",
+        "https://premarketor.com/history/manifest.json"
+      ],
+      "archive": [
+        41848,
+        "214414c0"
+      ],
+      "manifest": [
+        45635,
+        "ff254923"
+      ],
+      "time": "2026-12-29 08:40 CST",
+      "zh_en": true,
+      "history_render": true,
+      "news": 12,
+      "overnight": 3,
+      "cards": 3,
+      "industry": 10,
+      "concept": 5,
+      "elapsed_seconds": 628
     }
   },
   "stage_timings": {
@@ -1000,10 +1061,11 @@
     "hard_validation": "2026-12-29T08:40:55+08:00",
     "candidate_commit": "2026-12-29T08:41:11+08:00",
     "main_ref_update": "2026-12-29T08:41:46+08:00",
-    "deployment_verification": "2026-12-29T08:42:07+08:00"
+    "deployment_verification": "2026-12-29T08:42:07+08:00",
+    "completed": "2026-12-29T08:43:09+08:00"
   },
-  "stage": "deployment_verification",
-  "heartbeat_at": "2026-12-29T08:42:07+08:00",
-  "lease_until": "2026-12-29T08:52:07+08:00",
+  "stage": "completed",
+  "heartbeat_at": "2026-12-29T08:43:09+08:00",
+  "lease_until": "2026-12-29T08:43:09+08:00",
   "candidate_commit": "7a9f89292b37ae1d2567b541dc36f326c07ddd6d"
 }
