@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-29T09:58:46+08:00",
+  "generatedAt": "2026-12-29 20:29 CST",
   "records": [
     {
       "date": "2026-12-29",
-      "title": "恒科反弹、A股设备分化；天赐材料高开转跌",
-      "summary": "恒科早盘上涨0.99%，中芯和华虹走强，A股设备样本强弱分化；北方稀土和天赐材料走弱。",
-      "updated": "2026-12-29 09:58 CST",
+      "title": "美股盘前：美债收益率升至约5.10%，期指小跌；IonQ因纳入指数逆势上涨",
+      "summary": "06:09 ET，道指、标普500、纳指100期货分别跌0.19%、0.15%、0.33%。10年期美债收益率约5.10%，芯片股仍偏弱；IonQ获纳入标普中型股400指数，油价走高带动油股相对抗跌。",
+      "updated": "2026-12-29 20:29 CST",
       "types": [
-        "AH"
+        "AH",
+        "US"
       ],
       "file": "history/data/2026-12-29.json",
-      "title_en": "Hong Kong tech rebounds as mainland equipment splits; Tinci gives up its higher open",
-      "summary_en": "Hang Seng Tech gained 0.99% in the early snapshot as SMIC and Hua Hong strengthened; mainland equipment showed mixed performance, while Northern Rare Earth and Tinci weakened."
+      "title_en": "US premarket: Futures slip as Treasury yield nears 5.10%; IonQ rises on index inclusion",
+      "summary_en": "At 6:09 a.m. ET, Dow, S&P 500 and Nasdaq-100 futures fell 0.19%, 0.15% and 0.33%, respectively. The 10-year Treasury yield was near 5.10% and chip shares remained soft; IonQ rose on S&P MidCap 400 inclusion and stronger oil supported major producers."
     },
     {
       "date": "2026-12-28",
@@ -1054,5 +1055,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-29 09:58 CST"
+  "updated": "2026-12-29 20:29 CST"
 }
