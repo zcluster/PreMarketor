@@ -9,7 +9,7 @@
   "source_cutoff": "2026-12-29T08:37:29+08:00",
   "pending_increment": [],
   "error": null,
-  "published_commit": null,
+  "published_commit": "d8f3a6b873e5ea88ed065c92f322cb8e966b58bb",
   "evidence": {
     "rules": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
     "initial_rankings": "c883c0eaeb23525bded1a2e04b76647378a6dadc",
@@ -1901,10 +1901,11 @@
     "review_translation": "2026-12-29T09:56:54+08:00",
     "review_hard_validation": "2026-12-29T09:58:54+08:00",
     "review_candidate_commit": "2026-12-29T10:00:29+08:00",
-    "review_main_ref_update": "2026-12-29T10:01:20+08:00"
+    "review_main_ref_update": "2026-12-29T10:01:20+08:00",
+    "review_deployment_verification": "2026-12-29T10:01:52+08:00"
   },
-  "stage": "main_ref_update",
-  "heartbeat_at": "2026-12-29T10:01:20+08:00",
-  "lease_until": "2026-12-29T10:11:20+08:00",
+  "stage": "deployment_verification",
+  "heartbeat_at": "2026-12-29T10:01:52+08:00",
+  "lease_until": "2026-12-29T10:11:52+08:00",
   "candidate_commit": "d8f3a6b873e5ea88ed065c92f322cb8e966b58bb"
 }
