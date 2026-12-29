@@ -1873,7 +1873,18 @@
           "published": false,
           "reason": "复核中未取得新结果；首报仅为招标公告，不推算实际净投放"
         }
-      ]
+      ],
+      "validation": {
+        "news": 12,
+        "overnight": 3,
+        "cards": 3,
+        "ranks": 15,
+        "archive": true,
+        "us_unchanged": true,
+        "coverage": 5,
+        "material": 3,
+        "stamp": "2026-12-29 09:58 CST"
+      }
     }
   },
   "stage_timings": {
@@ -1888,10 +1899,11 @@
     "completed": "2026-12-29T08:43:09+08:00",
     "review_generation": "2026-12-29T09:55:43+08:00",
     "review_translation": "2026-12-29T09:56:54+08:00",
-    "review_hard_validation": "2026-12-29T09:58:54+08:00"
+    "review_hard_validation": "2026-12-29T09:58:54+08:00",
+    "review_candidate_commit": "2026-12-29T10:00:29+08:00"
   },
-  "stage": "hard_validation",
-  "heartbeat_at": "2026-12-29T09:58:54+08:00",
-  "lease_until": "2026-12-29T10:08:54+08:00",
+  "stage": "candidate_commit",
+  "heartbeat_at": "2026-12-29T10:00:29+08:00",
+  "lease_until": "2026-12-29T10:10:29+08:00",
   "candidate_commit": null
 }
