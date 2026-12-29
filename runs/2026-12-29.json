@@ -1887,10 +1887,11 @@
     "deployment_verification": "2026-12-29T08:42:07+08:00",
     "completed": "2026-12-29T08:43:09+08:00",
     "review_generation": "2026-12-29T09:55:43+08:00",
-    "review_translation": "2026-12-29T09:56:54+08:00"
+    "review_translation": "2026-12-29T09:56:54+08:00",
+    "review_hard_validation": "2026-12-29T09:58:54+08:00"
   },
-  "stage": "translation",
-  "heartbeat_at": "2026-12-29T09:56:54+08:00",
-  "lease_until": "2026-12-29T10:06:54+08:00",
+  "stage": "hard_validation",
+  "heartbeat_at": "2026-12-29T09:58:54+08:00",
+  "lease_until": "2026-12-29T10:08:54+08:00",
   "candidate_commit": null
 }
