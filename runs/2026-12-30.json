@@ -2,9 +2,9 @@
   "run_id": "AH-2026-12-30-20261230002829800",
   "owner": "work-cloud-ah-first",
   "status": "running",
-  "stage": "candidate_commit",
-  "lease_until": "2026-12-30T00:51:18.150Z",
-  "heartbeat_at": "2026-12-30T00:41:18.150Z",
+  "stage": "main_ref_update",
+  "lease_until": "2026-12-30T00:52:11.818Z",
+  "heartbeat_at": "2026-12-30T00:42:11.818Z",
   "source_cutoff": "2026-12-30T00:33:19.825Z",
   "main_base_sha": "88c030f6930e05f4a6c094c5dd6c5fe0962fdd10",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -1865,7 +1865,8 @@
       "rank_retries": 0,
       "rank_cache_hits": 1,
       "publish_retries": 0
-    }
+    },
+    "candidate_commit": "f574884a3a89dcfb893e5bcd4eaa55578936caa5"
   },
   "pending_increment": [],
   "published_commit": null,
@@ -1889,7 +1890,12 @@
     {
       "stage": "candidate_commit",
       "at": "2026-12-30T00:41:18.150Z"
+    },
+    {
+      "stage": "main_ref_update",
+      "at": "2026-12-30T00:42:11.818Z"
     }
   ],
-  "error": null
+  "error": null,
+  "candidate_commit": "f574884a3a89dcfb893e5bcd4eaa55578936caa5"
 }
