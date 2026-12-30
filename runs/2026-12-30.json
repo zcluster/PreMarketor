@@ -2,9 +2,9 @@
   "run_id": "AH-2026-12-30-20261230002829800",
   "owner": "work-cloud-ah-first",
   "status": "running",
-  "stage": "hard_validation",
-  "lease_until": "2026-12-30T00:47:20.514Z",
-  "heartbeat_at": "2026-12-30T00:37:20.514Z",
+  "stage": "candidate_commit",
+  "lease_until": "2026-12-30T00:51:18.150Z",
+  "heartbeat_at": "2026-12-30T00:41:18.150Z",
   "source_cutoff": "2026-12-30T00:33:19.825Z",
   "main_base_sha": "88c030f6930e05f4a6c094c5dd6c5fe0962fdd10",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -1065,15 +1065,26 @@
         "需要披露客户／订单证据",
         "无直接传导",
         "不以分类标签替代业务证据。"
+      ],
+      [
+        "US crypto platforms and treasury",
+        [],
+        "no_candidate",
+        "A/H internet and computing not comparable; licensed HK brokers may have indirect activity exposure",
+        "https://stockanalysis.com/stocks/coin/",
+        "COIN -1.71%, MSTR -1.56%, HOOD -2.38% cash; AH -0.41% 19:34, +0.22% 19:22, -0.33% 19:18 EST",
+        "Disclosure of verified transaction volumes or treasury exposure",
+        "No direct holdings or earnings transmission",
+        "No material business link verified; not an A/H candidate."
       ]
     ],
     "futures": [
       {
         "name": "Nasdaq-100",
-        "pct": "-0.08%",
-        "time": "19:20:23",
+        "pct": "-0.09%",
+        "time": "19:27:04",
         "url": "https://www.investing.com/indices/nq-100-futures",
-        "retrieved": "2026-12-30 08:33 CST",
+        "retrieved": "2026-12-30 08:38 CST",
         "quality": "delayed; December 29 US evening; not synchronized"
       },
       {
@@ -1081,7 +1092,7 @@
         "pct": "-0.08%",
         "time": "19:10:03",
         "url": "https://www.investing.com/indices/us-spx-500-futures",
-        "retrieved": "2026-12-30 08:33 CST",
+        "retrieved": "2026-12-30 08:38 CST",
         "quality": "delayed; December 29 US evening; not synchronized"
       },
       {
@@ -1089,7 +1100,7 @@
         "pct": "+0.02%",
         "time": "18:34:29",
         "url": "https://www.investing.com/indices/us-30-futures",
-        "retrieved": "2026-12-30 08:33 CST",
+        "retrieved": "2026-12-30 08:38 CST",
         "quality": "delayed; December 29 US evening; not synchronized"
       }
     ],
@@ -1337,7 +1348,524 @@
           "https://data.cfi.cn/000725.html"
         ]
       ]
-    ]
+    ],
+    "validation": {
+      "ok": true,
+      "news": 12,
+      "cards": 4,
+      "rank": [
+        10,
+        5
+      ],
+      "keywords": 14,
+      "markers": [
+        "A_H_BRIEF",
+        "A_H_TIME",
+        "A_H_UPDATED",
+        "US_SECTOR_PANEL",
+        "US_SECTOR_PANEL_EN"
+      ],
+      "archive": "2026-12-30",
+      "matchedEntries": 1,
+      "rankRowsMapped": 15,
+      "nightReadings": [
+        [
+          "IEP",
+          "reverse",
+          "-2.62%"
+        ],
+        [
+          "NCT",
+          "reverse",
+          "-3.59%"
+        ],
+        [
+          "REAL",
+          "missing",
+          null
+        ],
+        [
+          "SVC",
+          "missing",
+          null
+        ],
+        [
+          "KGEI",
+          "confirm",
+          "+0.64%"
+        ],
+        [
+          "GRML",
+          "reverse",
+          "+0.66%"
+        ],
+        [
+          "ASYS",
+          "missing",
+          null
+        ],
+        [
+          "KSS",
+          "reverse",
+          "+0.48%"
+        ],
+        [
+          "BLNE",
+          "confirm",
+          "-4.04%"
+        ],
+        [
+          "HL",
+          "flat",
+          "0.00%"
+        ],
+        [
+          "RPD",
+          "confirm",
+          "+0.40%"
+        ],
+        [
+          "PSX",
+          "flat",
+          "0.00%"
+        ],
+        [
+          "MUR",
+          "flat",
+          "0.00%"
+        ],
+        [
+          "CRML",
+          "confirm",
+          "+3.11%"
+        ],
+        [
+          "FFIV",
+          "reverse",
+          "-0.10%"
+        ]
+      ]
+    },
+    "final_overnight_comparison": [
+      {
+        "name": "油气炼制与销售",
+        "nameEn": "Oil & Gas Refining & Marketing",
+        "code": "BK2060",
+        "changePct": "+3.06%",
+        "leaderName": "伊坎企业",
+        "leaderTicker": "IEP",
+        "leaderChangePct": "+10.62%",
+        "breadth": {
+          "advancers": 16,
+          "decliners": 3,
+          "unchanged": 0
+        },
+        "side": "industry_top",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "19:04",
+          "pct": "-2.62%",
+          "url": "https://stockanalysis.com/stocks/iep/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "-2.62%",
+        "decision": "reverse"
+      },
+      {
+        "name": "海运",
+        "nameEn": "Marine Shipping",
+        "code": "BK2485",
+        "changePct": "+2.47%",
+        "leaderName": "Intercont",
+        "leaderTicker": "NCT",
+        "leaderChangePct": "+35.51%",
+        "breadth": {
+          "advancers": 29,
+          "decliners": 6,
+          "unchanged": 1
+        },
+        "side": "industry_top",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "17:11",
+          "pct": "-3.59%",
+          "url": "https://stockanalysis.com/stocks/nct/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "-3.59%",
+        "decision": "reverse"
+      },
+      {
+        "name": "奢侈品",
+        "nameEn": "Luxury Goods",
+        "code": "BK2276",
+        "changePct": "+1.39%",
+        "leaderName": "TheRealReal",
+        "leaderTicker": "REAL",
+        "leaderChangePct": "+3.93%",
+        "breadth": {
+          "advancers": 5,
+          "decliners": 5,
+          "unchanged": 1
+        },
+        "side": "industry_top",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "16:00",
+          "pct": null,
+          "url": "https://stockanalysis.com/stocks/real/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": null,
+        "decision": "missing"
+      },
+      {
+        "name": "酒店与旅馆REITs",
+        "nameEn": "REIT - Hotel & Motel",
+        "code": "BK2475",
+        "changePct": "+1.29%",
+        "leaderName": "Service Properties Trust",
+        "leaderTicker": "SVC",
+        "leaderChangePct": "+2.48%",
+        "breadth": {
+          "advancers": 12,
+          "decliners": 1,
+          "unchanged": 1
+        },
+        "side": "industry_top",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "16:00",
+          "pct": null,
+          "url": "https://stockanalysis.com/stocks/svc/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": null,
+        "decision": "missing"
+      },
+      {
+        "name": "油气勘探与开发",
+        "nameEn": "Oil & Gas E&P",
+        "code": "BK2058",
+        "changePct": "+1.20%",
+        "leaderName": "Kolibri Global Energy",
+        "leaderTicker": "KGEI",
+        "leaderChangePct": "+5.15%",
+        "breadth": {
+          "advancers": 64,
+          "decliners": 13,
+          "unchanged": 4
+        },
+        "side": "industry_top",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "17:51",
+          "pct": "0.64%",
+          "url": "https://stockanalysis.com/stocks/kgei/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "+0.64%",
+        "decision": "confirm"
+      },
+      {
+        "name": "其他贵金属和采矿",
+        "nameEn": "Other Precious Metals & Mining",
+        "code": "BK2507",
+        "changePct": "-1.84%",
+        "leaderName": "Greenland Mines",
+        "leaderTicker": "GRML",
+        "leaderChangePct": "+11.33%",
+        "breadth": {
+          "advancers": 1,
+          "decliners": 13,
+          "unchanged": 1
+        },
+        "side": "industry_bottom",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "18:30",
+          "pct": "0.66%",
+          "url": "https://stockanalysis.com/stocks/grml/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "+0.66%",
+        "decision": "reverse"
+      },
+      {
+        "name": "半导体设备与材料",
+        "nameEn": "Semiconductor Equipment & Materials",
+        "code": "BK2016",
+        "changePct": "-2.07%",
+        "leaderName": "Amtech Systems",
+        "leaderTicker": "ASYS",
+        "leaderChangePct": "+2.54%",
+        "breadth": {
+          "advancers": 3,
+          "decliners": 28,
+          "unchanged": 0
+        },
+        "side": "industry_bottom",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "16:00",
+          "pct": null,
+          "url": "https://stockanalysis.com/stocks/asys/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": null,
+        "decision": "missing"
+      },
+      {
+        "name": "百货公司",
+        "nameEn": "Department Stores",
+        "code": "BK2080",
+        "changePct": "-2.23%",
+        "leaderName": "柯尔百货",
+        "leaderTicker": "KSS",
+        "leaderChangePct": "+1.19%",
+        "breadth": {
+          "advancers": 3,
+          "decliners": 2,
+          "unchanged": 0
+        },
+        "side": "industry_bottom",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "18:30",
+          "pct": "0.48%",
+          "url": "https://stockanalysis.com/stocks/kss/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "+0.48%",
+        "decision": "reverse"
+      },
+      {
+        "name": "抵押贷款金融",
+        "nameEn": "Mortgage Finance",
+        "code": "BK2479",
+        "changePct": "-2.39%",
+        "leaderName": "Beeline Holdings",
+        "leaderTicker": "BLNE",
+        "leaderChangePct": "+10.72%",
+        "breadth": {
+          "advancers": 5,
+          "decliners": 7,
+          "unchanged": 1
+        },
+        "side": "industry_bottom",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "16:26",
+          "pct": "-4.04%",
+          "url": "https://stockanalysis.com/stocks/blne/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "-4.04%",
+        "decision": "confirm"
+      },
+      {
+        "name": "白银",
+        "nameEn": "Silver",
+        "code": "BK2093",
+        "changePct": "-2.90%",
+        "leaderName": "赫克拉矿业",
+        "leaderTicker": "HL",
+        "leaderChangePct": "-2.42%",
+        "breadth": {
+          "advancers": 0,
+          "decliners": 7,
+          "unchanged": 0
+        },
+        "side": "industry_bottom",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "19:00",
+          "pct": "0.00%",
+          "url": "https://stockanalysis.com/stocks/hl/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "0.00%",
+        "decision": "flat"
+      },
+      {
+        "name": "网络安全概念",
+        "nameEn": "Cybersecurity",
+        "code": "BK2570",
+        "changePct": "+1.78%",
+        "leaderName": "Rapid7",
+        "leaderTicker": "RPD",
+        "leaderChangePct": "+5.71%",
+        "breadth": {
+          "advancers": 31,
+          "decliners": 1,
+          "unchanged": 1
+        },
+        "side": "concept_top",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "18:56",
+          "pct": "0.40%",
+          "url": "https://stockanalysis.com/stocks/rpd/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "+0.40%",
+        "decision": "confirm"
+      },
+      {
+        "name": "天然气",
+        "nameEn": "Natural Gas",
+        "code": "BK2582",
+        "changePct": "+1.08%",
+        "leaderName": "Phillips 66",
+        "leaderTicker": "PSX",
+        "leaderChangePct": "+3.11%",
+        "breadth": {
+          "advancers": 12,
+          "decliners": 0,
+          "unchanged": 0
+        },
+        "side": "concept_top",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "19:00",
+          "pct": "0.00%",
+          "url": "https://stockanalysis.com/stocks/psx/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "0.00%",
+        "decision": "flat"
+      },
+      {
+        "name": "页岩油",
+        "nameEn": "Shale Oil",
+        "code": "BK2585",
+        "changePct": "+1.01%",
+        "leaderName": "墨菲石油",
+        "leaderTicker": "MUR",
+        "leaderChangePct": "+2.15%",
+        "breadth": {
+          "advancers": 13,
+          "decliners": 0,
+          "unchanged": 0
+        },
+        "side": "concept_top",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "18:30",
+          "pct": "0.00%",
+          "url": "https://stockanalysis.com/stocks/mur/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "0.00%",
+        "decision": "flat"
+      },
+      {
+        "name": "稀土概念",
+        "nameEn": "Rare Earth Stocks",
+        "code": "BK23700",
+        "changePct": "+0.83%",
+        "leaderName": "Critical Metals",
+        "leaderTicker": "CRML",
+        "leaderChangePct": "+19.09%",
+        "breadth": {
+          "advancers": 8,
+          "decliners": 6,
+          "unchanged": 0
+        },
+        "side": "concept_top",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "18:58",
+          "pct": "3.11%",
+          "url": "https://stockanalysis.com/stocks/crml/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "+3.11%",
+        "decision": "confirm"
+      },
+      {
+        "name": "软件外包",
+        "nameEn": "Software Outsourcing",
+        "code": "BK2586",
+        "changePct": "+0.70%",
+        "leaderName": "F5 Inc",
+        "leaderTicker": "FFIV",
+        "leaderChangePct": "+1.83%",
+        "breadth": {
+          "advancers": 6,
+          "decliners": 3,
+          "unchanged": 0
+        },
+        "side": "concept_top",
+        "marketDate": "2026-12-29",
+        "quote": {
+          "time": "17:01",
+          "pct": "-0.10%",
+          "url": "https://stockanalysis.com/stocks/ffiv/",
+          "retrieved": "2026-12-30T08:30:00+08:00"
+        },
+        "pct": "-0.10%",
+        "decision": "reverse"
+      }
+    ],
+    "sources": {
+      "two": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918_ext.html",
+      "fin": "https://m.mof.gov.cn/czxw/202612/t20261229_4007619.htm",
+      "sas": "https://www.xinhuanet.com/fortune/20261229/80279980fbd744a28a19b67743bdd27c/c.html",
+      "ny": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "oil": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
+      "gold": "https://www.reuters.com/world/india/gold-inches-higher-investors-await-fed-minutes-rate-clues-2026-12-29/",
+      "global": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+      "ind": "https://www.moomoo.com/hans/quote/us/sector-industry",
+      "concept": "https://www.moomoo.com/hans/quote/sparks-us",
+      "tcl": "https://www.cfi.net.cn/p20261229004481.html",
+      "boe": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12792205&stockid=000725",
+      "yy": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80497251&gather=1&id=12792008",
+      "ipo": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901446_c.pdf",
+      "qm": "https://m.cls.cn/detail/2575721",
+      "ch": "https://qhweb.eastmoney.com/news/202612293967205684.html",
+      "em": "https://finance.eastmoney.com/a/202612293967219623.html",
+      "cls": "https://www.cls.cn/telegraph",
+      "jin": "https://xnews.jin10.com/",
+      "stcn": "https://stcn.com/",
+      "ak": "https://github.com/zcluster/PreMarketor/blob/88c030f6930e05f4a6c094c5dd6c5fe0962fdd10/data/akshare-latest.json",
+      "partial": "https://news.rthk.hk/rthk/en/component/k2/1883267-20261229.htm?archive_date=2026-12-29",
+      "tclcls": "https://www.cls.cn/detail/2576128",
+      "qianxin": "https://www.qianxin.com",
+      "naura": "https://www.naura.com/about/",
+      "boe_q": "https://data.cfi.cn/000725.html",
+      "yy_q": "https://cn.investing.com/equities/beijing-integrity-tech-historical-data",
+      "qi_q": "https://data.cfi.cn/688561.html",
+      "yue": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80406545&gather=1&id=12789374",
+      "yue_q": "https://data.cfi.cn/301111.html",
+      "yue_d": "https://finance.eastmoney.com/a/202612293966987352.html",
+      "song": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12791868&stockid=603863",
+      "song_d": "https://www.yicai.com/news/103512230.html",
+      "trade": "https://finance.eastmoney.com/a/202612293966972981.html",
+      "nas": "https://www.investing.com/indices/nq-100-futures",
+      "sp": "https://www.investing.com/indices/us-spx-500-futures",
+      "dow": "https://www.investing.com/indices/us-30-futures",
+      "hk": "https://www.hkexnews.hk/",
+      "ae": "https://www.ndrc.gov.cn/",
+      "amt": "https://www.naura.com/about/",
+      "hs": "https://www.cls.cn/our?nav=copyrightNotice",
+      "yt": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000121&gather=1&id=12791938",
+      "asml": "https://nexqual.com/ASML/financials",
+      "crwd": "https://stockanalysis.com/stocks/crwd/",
+      "sndk": "https://stockanalysis.com/stocks/sndk/",
+      "fx": "https://finance.eastmoney.com/a/202612293966813710.html",
+      "coin": "https://stockanalysis.com/stocks/coin/",
+      "mstr": "https://stockanalysis.com/stocks/mstr/",
+      "hood": "https://stockanalysis.com/stocks/hood/"
+    },
+    "source_cutoff": "2026-12-30T08:39:00+08:00",
+    "metrics": {
+      "mode": "batched independent retrieval; phase wall clock via state checkpoints",
+      "rank_requests": 1,
+      "rank_retries": 0,
+      "rank_cache_hits": 1,
+      "publish_retries": 0
+    }
   },
   "pending_increment": [],
   "published_commit": null,
@@ -1357,6 +1885,10 @@
     {
       "stage": "hard_validation",
       "at": "2026-12-30T00:37:20.514Z"
+    },
+    {
+      "stage": "candidate_commit",
+      "at": "2026-12-30T00:41:18.150Z"
     }
   ],
   "error": null
