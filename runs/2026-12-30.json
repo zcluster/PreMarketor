@@ -1,0 +1,16 @@
+{
+  "run_id": "AH-2026-12-30-20261230002829800",
+  "owner": "work-cloud-ah-first",
+  "status": "running",
+  "stage": "source_collection",
+  "lease_until": "2026-12-30T00:38:29.801Z",
+  "heartbeat_at": "2026-12-30T00:28:29.800Z",
+  "source_cutoff": null,
+  "main_base_sha": "afd32a77ac4cf28c4fc00018ef28beb446ababbf",
+  "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+  "evidence": {},
+  "pending_increment": [],
+  "published_commit": null,
+  "stage_timings": [],
+  "error": null
+}
