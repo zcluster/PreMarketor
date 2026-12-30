@@ -2,9 +2,9 @@
   "run_id": "AH-2026-12-30-20261230002829800",
   "owner": "work-cloud-ah-first",
   "status": "running",
-  "stage": "translation",
-  "lease_until": "2026-12-30T00:45:14.091Z",
-  "heartbeat_at": "2026-12-30T00:35:14.091Z",
+  "stage": "hard_validation",
+  "lease_until": "2026-12-30T00:47:20.514Z",
+  "heartbeat_at": "2026-12-30T00:37:20.514Z",
   "source_cutoff": "2026-12-30T00:33:19.825Z",
   "main_base_sha": "88c030f6930e05f4a6c094c5dd6c5fe0962fdd10",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -929,7 +929,415 @@
         ]
       ]
     },
-    "first_scan_cutoff": "2026-12-30T00:33:19.825Z"
+    "first_scan_cutoff": "2026-12-30T00:33:19.825Z",
+    "ranked_movement_mapping": [
+      [
+        "Oil & Gas Refining & Marketing; E&P; Natural Gas; Shale Oil",
+        [
+          "BK2060",
+          "BK2058",
+          "BK2582",
+          "BK2585"
+        ],
+        "conditional_watch",
+        "中国石化 600028；中国海油 00883",
+        "https://data.cfi.cn/600028.html",
+        "中国石化炼油与销售直接，5.83元 -0.85% 12/29 15:00 CST；中国海油上游间接类比，不等同美页岩类型。IEP -2.62% after-hours vs +3.06% industry; PSX and MUR flat",
+        "布伦特、炼销价差与本地同业宽度同步走强",
+        "价差收窄、原油再跌或相对沪深300走弱",
+        "现金盘炼销领先、代表股反向，非看多。"
+      ],
+      [
+        "Marine Shipping",
+        [
+          "BK2485"
+        ],
+        "conditional_watch",
+        "中远海控 601919/01919",
+        "https://lines.coscoshipping.com/",
+        "直接集装箱货运，非NCT一对一；12/29多股报价批量接口不可访问，单股历史页已尝试，未采信未经日期核验的新报价",
+        "有效运价、险费及港口股协同",
+        "运费走弱或险费明显吞噬利润",
+        "NCT -3.59% after-hours after +2.47% US basket, avoid one-print extrapolation."
+      ],
+      [
+        "Luxury; Hotel REIT",
+        [
+          "BK2276",
+          "BK2475"
+        ],
+        "no_candidate",
+        "未挑选",
+        "https://finance.eastmoney.com/a/202612293966972981.html",
+        "REAL是二手奢侈品交易；SVC是酒店地产信托，不等同中国酒店经营；均无确认的盘后报价。",
+        "本地同业台阶与消费数据",
+        "无合同或经营传导",
+        "本地以旧换新不映射这些品种。"
+      ],
+      [
+        "Precious metals; silver",
+        [
+          "BK2507",
+          "BK2093"
+        ],
+        "avoid",
+        "白银及贵金属主题，避免用黄金矿企当银的纯代理",
+        "https://www.reuters.com/world/india/gold-inches-higher-investors-await-fed-minutes-rate-clues-2026-12-29/",
+        "GRML +0.66%、HL 0.00% after-hours; sector -1.84%, -2.90%; US gold settlement -1.1%",
+        "美元、实际收益率和银价回稳",
+        "新低或本地矿商弱于同行",
+        "代表股不改变现金盘普跌结论。"
+      ],
+      [
+        "Semiconductor equipment and memory",
+        [
+          "BK2016"
+        ],
+        "conditional_watch",
+        "北方华创 002371；中微公司 688012；中芯 00981 华虹 01347",
+        "https://www.naura.com/about/",
+        "设备制造直接同行；后两家是下游晶圆厂间接映射。北方华创12/29 15:00 CST 498.30元 +0.61%；ASYS无盘后，MU -0.37% NVDA -0.41% after-hours",
+        "比科创50强、设备材料宽度转正；中芯和华虹对照恒科",
+        "跌破前收或半导体普跌",
+        "美国设备材料普跌优先，前收局部支持不足。"
+      ],
+      [
+        "Department Stores",
+        [
+          "BK2080"
+        ],
+        "no_candidate",
+        "未挑选",
+        "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918_ext.html",
+        "KSS +0.48% after-hours vs industry -2.23%; operating models and country demand differ",
+        "本地客流、地方细则与同店销售",
+        "没有收入/客流改善",
+        "拒绝用美股百货个股反转推演本地销量。"
+      ],
+      [
+        "Mortgage Finance",
+        [
+          "BK2479"
+        ],
+        "no_candidate",
+        "未挑选",
+        "https://m.mof.gov.cn/czxw/202612/t20261229_4007619.htm",
+        "BLNE -4.04% after-hours vs industry -2.39%; specialty US mortgage originator sensitivity not comparable to funding of Chinese lenders",
+        "国内本地按揭投放单独核验",
+        "不形成美国按揭直接传导",
+        "地区资产与利率结构不同。"
+      ],
+      [
+        "Cybersecurity",
+        [
+          "BK2570"
+        ],
+        "conditional_watch",
+        "奇安信 688561；永信至诚 688244 单独回避",
+        "https://data.cfi.cn/688561.html",
+        "奇安信12/29 15:00 CST 37.62 +20.00%，早于美股映射；RPD +0.40%, CRWD -0.05% after-hours; no post-catalyst A price. 永信负面公告 https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80497251&gather=1&id=12792008",
+        "本地网安宽度、量价与科创50，分离治理风险",
+        "涨停后跌破前收或持续背离",
+        "业务直接但拥挤、盘后非同向。"
+      ],
+      [
+        "Rare earth",
+        [
+          "BK23700"
+        ],
+        "no_candidate",
+        "北方稀土 600111 作为价格参照",
+        "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483017.PDF",
+        "CRML +19.09% cash +3.11% after-hours; 北方稀土国内冶炼分离业务，非CRML项目链，未取得同期本地报价",
+        "境内氧化物报价与同业成交改善",
+        "本地报价不动或股价走弱",
+        "证据支持行业观察，不支持新增卡片。"
+      ],
+      [
+        "Software outsourcing",
+        [
+          "BK2586"
+        ],
+        "no_candidate",
+        "未挑选",
+        "https://www.moomoo.com/hans/quote/sparks-us",
+        "FFIV -0.10% after-hours vs +0.70% sector; US application delivery/security business does not establish Chinese software outsourcing order linkage",
+        "需要披露客户／订单证据",
+        "无直接传导",
+        "不以分类标签替代业务证据。"
+      ]
+    ],
+    "futures": [
+      {
+        "name": "Nasdaq-100",
+        "pct": "-0.08%",
+        "time": "19:20:23",
+        "url": "https://www.investing.com/indices/nq-100-futures",
+        "retrieved": "2026-12-30 08:33 CST",
+        "quality": "delayed; December 29 US evening; not synchronized"
+      },
+      {
+        "name": "S&P 500",
+        "pct": "-0.08%",
+        "time": "19:10:03",
+        "url": "https://www.investing.com/indices/us-spx-500-futures",
+        "retrieved": "2026-12-30 08:33 CST",
+        "quality": "delayed; December 29 US evening; not synchronized"
+      },
+      {
+        "name": "Dow",
+        "pct": "+0.02%",
+        "time": "18:34:29",
+        "url": "https://www.investing.com/indices/us-30-futures",
+        "retrieved": "2026-12-30 08:33 CST",
+        "quality": "delayed; December 29 US evening; not synchronized"
+      }
+    ],
+    "akshare_use": "1.18.94; prior Dec 29 A latest_close 3471/1954/156 median 0.549%; HK intraday 1040/743/1020 median 0.00%; 14:57:31 CST; not Dec 30 refresh",
+    "draft_en": {
+      "title": "China’s trade-in and SOE support cushions markets as cybersecurity rises and chip equipment falls",
+      "summary": "US cybersecurity and semiconductor equipment diverged, and leading refinery and shipping stocks turned lower after hours. Mainland breadth improved in the prior session, but Hong Kong technology gains narrowed. Watch cybersecurity follow-through, chip equipment peers and trading volume in trade-in beneficiaries.",
+      "asset": [
+        "S&P 500 cash",
+        "Nasdaq cash",
+        "US 10-year intraday high",
+        "Brent settlement",
+        "US gold futures settlement",
+        "Shanghai Composite close",
+        "Hang Seng TECH close"
+      ],
+      "cloud": [
+        [
+          "Cybersecurity",
+          "The US basket had 31 gainers and one decliner. Mainland positioning looks crowded; watch breadth instead of one stock."
+        ],
+        [
+          "Chip equipment",
+          "Equipment and materials had 28 decliners and three gainers. Micron fell both in cash trading and after hours; distinguish tools from materials capex."
+        ],
+        [
+          "Refining and oil & gas",
+          "Refiners led cash trading, but IEP fell after hours and oil settled lower. Avoid chasing the oil narrative."
+        ],
+        [
+          "Shipping and freight",
+          "US shipping rallied; NCT slid after hours. Routes, insurance and freight rates drive earnings."
+        ],
+        [
+          "Silver and precious metals",
+          "Silver had seven decliners and no gainers. Gold fell; look for relief in the dollar and real yields."
+        ],
+        [
+          "Rare earth divergence",
+          "CRML’s jump does not imply a change in mainland supply and demand. Watch oxide prices first."
+        ],
+        [
+          "2027 trade-ins",
+          "Scope is set for equipment, household safety and replacement purchases; local rules and orders are outstanding."
+        ],
+        [
+          "SOE market support",
+          "Buybacks for cancellation and loans for share purchases may ease valuation pressure without guaranteeing a floor."
+        ],
+        [
+          "Interest subsidies",
+          "Four subsidies run to end-2027. Watch rollout and actual loan demand."
+        ],
+        [
+          "Wafer capital spending",
+          "Zhonghuan’s project requires funding and approvals; it disclosed neither committed orders nor near-term revenue."
+        ],
+        [
+          "Display delivery risk",
+          "A fire at BOE’s Mexican assembly factory leaves net losses and delivery impact unresolved."
+        ],
+        [
+          "Chip IPO concentration",
+          "CVA drew heavy subscriptions, but ownership is concentrated. Do not extrapolate its opening to the sector."
+        ],
+        [
+          "Soft Nasdaq futures",
+          "The latest verifiable delayed quote is softer. Validate it against actual A/H breadth at the open."
+        ]
+      ],
+      "news": [
+        [
+          "Global",
+          "Hormuz shipping risk fails to prevent a drop in crude",
+          "On December 29, Reuters reported attacks on commercial vessels near Hormuz, raising supply concern. Brent nevertheless settled down 0.87% at $89.37 and WTI down 1.20% at $78.93. Higher insurance and freight are not a pure shipping benefit. For upstream producers, follow settlement prices rather than assuming risk premiums convert into earnings."
+        ],
+        [
+          "Policy",
+          "NDRC and Ministry of Finance outline 2027 trade-in support",
+          "Released December 29. Ultra-long special treasury bonds continue to fund equipment renewal and consumer trade-ins. The scope includes old elevators, secondary water supply, education and medical equipment and new-energy buses; consumer categories include eligible new-energy vehicle trade-ins and kitchen gas safety. Watch A-share elevator and equipment orders and local rules and sales for vehicles and appliances. The notice is not same-day disbursement."
+        ],
+        [
+          "Policy",
+          "Four domestic-demand interest subsidies extended through end-2027",
+          "The Ministry of Finance and other agencies announced the extension December 29, effective January 1, 2027. Subsidies for smaller firms, equipment upgrades, service businesses and personal consumption loans run through December 31, 2027 under revised eligibility. Separate these from purchase incentives; watch loan applications and spending, and bank margins and credit quality."
+        ],
+        [
+          "Policy",
+          "SASAC pushes regular share buybacks and increases at central SOEs",
+          "Xinhua published SASAC’s Q&A December 29 at 19:29 CST. It promotes buybacks for cancellation and advises China Chengtong, China Reform and eligible SOEs to use buyback and share-purchase loans, with changes to performance assessment. This may support the valuation of some SOEs, but it sets neither purchase amounts nor an index floor."
+        ],
+        [
+          "US technology",
+          "Cybersecurity leads; equipment and materials rank near the bottom",
+          "In December 29 US cash trading, cybersecurity gained 1.78% (31 up, one down); Rapid7 (RPD) gained 5.71% and CrowdStrike (CRWD) 1.48%. Equipment and materials fell 2.07% (three up, 28 down). Amtech Systems (ASYS) +2.54% was an exception; ASML lost 1.91%, Micron (MU) about 4.5%, Nvidia (NVDA) about 1.2%, Broadcom (AVGO) about 1.5%, and Sandisk (SNDK) 1.35%. Chip stocks weakened amid higher yields; no single catalyst was verified for the cybersecurity basket. Watch Qi-An Xin, NAURA and AMEC in A-shares. SMIC and Hua Hong in Hong Kong are downstream foundry sentiment proxies, not equipment peers. Compare relative performance with peers, STAR 50 and Hang Seng TECH at the open; do not generalize the cyber rally to chips."
+        ],
+        [
+          "US sectors",
+          "Refining and shipping lead as rare-earth names and precious metals diverge",
+          "Refining and marketing gained 3.06% (IEP +10.62%), shipping 2.47% (NCT +35.51%). Natural gas +1.08% (PSX +3.11%) and shale oil +1.01% (MUR +2.15%) are stock baskets, not spot crude. Rare earths +0.83% (CRML +19.09%) and silver -2.90% (HL -2.42%) reflect different supply and demand. Check Sinopec’s refining and marketing spread, COSCO Shipping Holdings’ freight rates and Northern Rare Earth’s product prices; leader moves are not order evidence."
+        ],
+        [
+          "China technology filing",
+          "TCL Zhonghuan proposes a 12-inch wafer project",
+          "Disclosed December 29 evening. The Hefei project is estimated to cost RMB 8.2 billion. The JV would initially have RMB 3.1 billion in registered capital, with controlling subsidiary Zhonghuan Advanced contributing RMB 1.7 billion. It targets wafers for logic, memory and other applications, but approvals, funding and volume production are outstanding. No locked-in orders, definite start date or full funding package were disclosed. Do not treat planned capacity as revenue or a positive stock pick."
+        ],
+        [
+          "China technology filing",
+          "Fire at BOE’s Mexican plant leaves insurance and delivery impact open",
+          "Disclosed December 29 evening. The fire at the second-phase assembly plant in Mexico was extinguished and no injuries were reported. Preliminary direct damage is capped at US$65 million; insurance coverage and recovery are not yet known. Monitor assembly deliveries and the damage assessment. This is not a final group net loss estimate. Avoid the stock."
+        ],
+        [
+          "China technology filing",
+          "Integrity Tech’s controller and chair placed under investigative detention",
+          "Disclosed December 29 evening. The company says control has not changed and other managers are performing their duties. The December 29 15:00 CST close of RMB 19.07 (+20.01%) preceded the adverse announcement, so it does not show the risk was priced in. A cybersecurity rally does not cancel governance risk."
+        ],
+        [
+          "China technology filing",
+          "Lifestrong subsidiary signs computing-services agreement estimated at RMB 246 million",
+          "Disclosed December 29. Wanhong Zhisu signed with a party identified as Company B. Services are activated and billed in batches after delivery and run for 60 months from billing. The RMB 246 million tax-inclusive estimate is not current recognized revenue. Check equipment, funding, acceptance and collections. The pharmaceutical parent is not a pure-play computing company."
+        ],
+        [
+          "Hong Kong filing",
+          "CVA priced at HK$38.88 and due to list today",
+          "The December 29 HKEX allotment results price code 06155 at HK$38.88 per H share. The Hong Kong public offer was subscribed 6,378.59 times, with trading expected December 30. Automotive and edge chips are relevant, but the filing warns of highly concentrated ownership. Grey-market moves and subscriptions do not establish exchange trading or earnings."
+        ],
+        [
+          "Company risk",
+          "Songyang controller investigated; Wintime flags below-par delisting risk",
+          "Songyang disclosed December 29 that its controller was placed under investigation on suspicion of securities market manipulation and that the roughly RMB 414 million share transfer was terminated the same day. The investigation is not a finding; the company says operations remain normal. Wintime closed at RMB 0.95, its first close below RMB 1; the rule requires 20 consecutive closes below RMB 1, so no delisting has been decided. These governance and trading risks are not offset by SOE support or energy-sector gains."
+        ]
+      ],
+      "nights": [
+        "Overnight indices",
+        "Sector cross-check",
+        "A/H read-through"
+      ],
+      "night3": "Refining and shipping representatives turned lower (IEP, NCT). First use Brent and freight rates to test Sinopec and COSCO Shipping Holdings; one stock cannot establish a sector reversal. RPD still rose slightly, but CRWD reversed and FFIV slipped, so mainland cybersecurity remains a conditional watch. Micron and Nvidia remained weak after hours: watch large constituents and breadth in A-share equipment and materials and Hang Seng TECH. Upgrade the opening recovery only if from 09:30–10:00 CST local breadth widens, sectors beat their benchmarks and hold their opening ranges; withdraw it below the prior close or if price and volume diverge.",
+      "take": [
+        "Mainland shares are more likely to open flat to modestly higher with sector divergence. In December 29 AKShare data, Shanghai Composite closed +0.25%; A-share breadth was 3,471 up, 1,954 down and 156 flat, with a +0.549% median. Zhisheng Information and Aisikai ranked high while Kaida Catalyst fell more than 23%: improvement was uneven. Trade-ins and interest subsidies can help equipment and eligible consumer names; SOE share purchases may improve expectations for some low-valued state firms.",
+        "Hong Kong and Hang Seng TECH are more exposed to higher US yields and chip weakness. Hang Seng TECH closed +0.48% on December 29. The 14:57:31 CST AKShare Hong Kong sample was 1,040 up, 743 down and 1,020 flat, with a 0.00% median; YaoXin Micro and DeepAI diverged. The earlier +0.987% index reading and individual IPO gains do not establish a broad recovery. Micron and Nvidia remained weak after hours. Do not chase mainland equipment or Hong Kong foundries on one local capex announcement.",
+        "Watch cybersecurity instead of chasing. The after-hours divergence in IEP and NCT reduces the weight of cash-market refining and shipping strength, but crude, freight and local peers remain the main tests. If from 09:30–10:00 CST cyber retains relative strength and Hang Seng TECH leaders and breadth strengthen together, confidence improves. Stay cautious if the dollar and Treasury yields surge again or the prior close breaks."
+      ],
+      "cards": [
+        [
+          "Qi-An Xin",
+          "Its mainland cybersecurity business is directly comparable with the RPD theme, not a shared customer or order pipeline. It closed at RMB 37.62 (+20.00%) on December 29 at 15:00 CST, limit-up before the US catalyst, with no post-catalyst quote yet.",
+          "From 09:30–10:00 CST compare cybersecurity peers and STAR 50; require the stock and most peers to hold opening ranges on improving volume and remain above prior closes.",
+          "The limit-up close indicates crowding and profit-taking risk. Do not chase if it drops below the previous close or keeps lagging peers."
+        ],
+        [
+          "Guangdong Lifestrong",
+          "The disclosed computing agreement has an estimated tax-inclusive RMB 246 million value, a 60-month term from billing, and payment tied to delivered service. December 29 at 15:00 CST: RMB 14.87 (-0.07%), before the major contract disclosure; no post-filing quote yet.",
+          "Verify resources available for delivery, billing and collections. Compare with domestic computing-service peers and ChiNext from 09:30–10:00 CST; require relative strength and a hold above the previous close.",
+          "Company B is unnamed. Execution depends on equipment and funding; failure to secure acceptance, high costs or a fall below the prior close invalidates the setup."
+        ],
+        [
+          "Integrity Technology",
+          "The controller and chair has been placed under investigative detention; the company says other managers continue to perform their duties. The December 29 15:00 CST close at RMB 19.07 (+20.01%) preceded disclosure, with no subsequent trade verified.",
+          "Reassess only after formal clarification on governance and operations, plus stability relative to cyber peers after the open.",
+          "Unchanged control does not resolve the investigation. Further adverse disclosures or material peer underperformance support avoidance."
+        ],
+        [
+          "BOE Technology A",
+          "Preliminary direct fire damage at the assembly plant was capped at US$65 million. The December 29 15:00 CST close of RMB 4.17 (+1.71%) preceded disclosure, so it is not feedback on the fire.",
+          "Wait for the insurance assessment, customer delivery plans and alternate capacity. Compare display peers from 09:30–10:00 CST, but a price bounce alone does not change the status.",
+          "Coverage, downtime and final net loss are unknown. Delivery delays would add risk; stay out pending clarification."
+        ]
+      ],
+      "sectors": [
+        [
+          "Potential beneficiaries | equipment and eligible consumption",
+          "Trade-ins and interest subsidies cover elevators, energy-saving equipment, eligible new-energy cars and services. Prior mainland breadth was stronger, but follow local implementation and new orders."
+        ],
+        [
+          "Watch | cybersecurity, refining and shipping",
+          "Qi-An Xin is a business read-through for cybersecurity; do not let Integrity Tech’s limit-up close obscure its adverse disclosure. Sinopec has direct refining and marketing exposure; with IEP reversing and crude lower, it is not a bullish pick. COSCO Shipping Holdings is tied to container freight; softer NCT and routes or insurance alone do not determine freight profit. Gas and shale equities offer an indirect sentiment read for CNOOC, not mainland wellhead prices."
+        ],
+        [
+          "Pressure | equipment and materials, silver, long-duration equities",
+          "US chip equipment and materials weakened. NAURA and AMEC need local peer confirmation; watch SMIC and Hua Hong versus Hang Seng TECH heavyweights. Silver and gold miners share dollar and rate risk, but their exposures differ. No positive picks for precious metals or the US mortgage theme."
+        ],
+        [
+          "Checks | breadth, HK heavyweights and underlying prices",
+          "Hang Seng TECH gave back some intraday gains and the Hong Kong sample median was flat. Do not extrapolate CVA’s IPO. Even while CRML gained after hours, use domestic rare-earth prices rather than copying overseas miners. FFIV reversed after hours and has no proven local order link. For retail, use China policy, not KSS after-hours trades."
+        ]
+      ],
+      "logic": [
+        "Trade-ins, interest subsidies and SOE market support → prior A-share breadth 3,471 up, 1,954 down and a +0.549% median → verify with opening volume and orders instead of assuming a broad rally.",
+        "RPD gained 5.71% in cash trading, but cyber positioning is crowded; equipment and materials fell 2.07% → separate mainland cyber from chip tools and watch SMIC and Hua Hong in Hong Kong → require peer breadth and relative strength versus prior closes.",
+        "Refining and shipping led the cash session; IEP and NCT reversed after hours → Sinopec and COSCO Shipping Holdings are business references only → require settlement prices, freight rates and local peer confirmation rather than treating leaders as sectors.",
+        "Hong Kong’s AKShare sample had 1,040 gainers and 743 decliners with a 0.00% median; Hang Seng TECH closed +0.48% → hot IPOs do not confirm broad heavyweight strength → lower risk without broadening volume."
+      ],
+      "risks": [
+        "The US 10-year yield touched 5.105% intraday and the dollar index was 106.79 (+0.4% at Reuters’ observation). Another rise would pressure high-multiple technology and precious metals.",
+        "Hormuz shipping risk increased while crude fell. One geopolitical headline cannot quantify freight, insurance or delivery disruptions. Track BOE’s insurance and factory deliveries separately.",
+        "Sector strength does not offset company-specific risks: Integrity Tech’s detention disclosure, BOE’s fire, Songyang’s investigation and Wintime’s below-par risk. Lygend’s overseas nickel deal is proposed and still requires diligence and approvals.",
+        "Year-end liquidity and mismatched snapshot times: AKShare is a December 29 baseline only, not the opening auction. Concentrated IPO ownership and individual after-hours prints may amplify moves."
+      ]
+    },
+    "cards": [
+      [
+        "688561",
+        "conditional_watch",
+        "A股网络安全业务是RPD主题的直接行业对照，不是同一家客户或订单链。12月29日15:00 CST收37.62元（+20.00%），在本轮美股催化前已涨停，尚无催化后报价。",
+        "09:30–10:00 CST比较网络安全同行与科创50；个股和多数同行放量守住开盘区间，且不低于各自前收，再验证。",
+        "前收涨停意味着拥挤和兑现风险；若回到前收下或持续落后同业，不追涨。",
+        [
+          "https://data.cfi.cn/688561.html",
+          "https://www.qianxin.com",
+          "https://www.moomoo.com/hans/quote/sparks-us"
+        ]
+      ],
+      [
+        "301111",
+        "conditional_watch",
+        "盘后可核算力协议预估含税2.46亿元，计费后60个月、按交付；12月29日15:00 CST收14.87元（-0.07%），在重大合同披露前，尚无公告后报价。",
+        "先核实可交付资源、计费上线和回款；09:30–10:00 CST同国产算力服务板块及创业板指比较，相对强势且守住前收才算价格验证。",
+        "B公司未具名，交付依赖设备、资金及订单执行；未验收、费用过高、股价跌破前收时不加仓。",
+        [
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80406545&gather=1&id=12789374",
+          "https://finance.eastmoney.com/a/202612293966987352.html",
+          "https://data.cfi.cn/301111.html"
+        ]
+      ],
+      [
+        "688244",
+        "avoid",
+        "实控人、董事长被留置；公司称其他高管正常履职。12月29日15:00 CST收19.07元（+20.01%），早于公告，盘前未取得公告后交易。",
+        "需有后续正式披露澄清治理与经营，并在开盘后相对网安同行稳定，才重新评估。",
+        "控制权未变不代表调查影响已排除；若再有负面披露或明显弱于同业，维持回避。",
+        [
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80497251&gather=1&id=12792008",
+          "https://cn.investing.com/equities/beijing-integrity-tech-historical-data"
+        ]
+      ],
+      [
+        "000725",
+        "avoid",
+        "整机厂火灾初估直接损失上限6500万美元；12月29日15:00 CST收4.17元（+1.71%），早于公告，不能作为事故后反馈。",
+        "等保险核损、客户交付安排和替代产能披露；09:30–10:00 CST比较显示同行，但仅有反弹不足以改变状态。",
+        "赔偿比例、停工时间和最终净损失未知；交付延迟属进一步风险，未澄清前不参与。",
+        [
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12792205&stockid=000725",
+          "https://data.cfi.cn/000725.html"
+        ]
+      ]
+    ]
   },
   "pending_increment": [],
   "published_commit": null,
@@ -945,6 +1353,10 @@
     {
       "stage": "translation",
       "at": "2026-12-30T00:35:14.091Z"
+    },
+    {
+      "stage": "hard_validation",
+      "at": "2026-12-30T00:37:20.514Z"
     }
   ],
   "error": null
