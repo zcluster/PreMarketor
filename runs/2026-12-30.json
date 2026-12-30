@@ -1,11 +1,11 @@
 {
   "run_id": "AH-2026-12-30-20261230002829800",
   "owner": "work-cloud-ah-first",
-  "status": "running",
-  "stage": "deployment_verification",
-  "lease_until": "2026-12-30T00:52:33.836Z",
-  "heartbeat_at": "2026-12-30T00:42:33.836Z",
-  "source_cutoff": "2026-12-30T00:33:19.825Z",
+  "status": "published",
+  "stage": "published",
+  "lease_until": "2026-12-30T00:44:43.216Z",
+  "heartbeat_at": "2026-12-30T00:44:43.216Z",
+  "source_cutoff": "2026-12-30T08:39:00+08:00",
   "main_base_sha": "88c030f6930e05f4a6c094c5dd6c5fe0962fdd10",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -1867,7 +1867,156 @@
       "publish_retries": 0
     },
     "candidate_commit": "f574884a3a89dcfb893e5bcd4eaa55578936caa5",
-    "main_ref_update_at": "2026-12-30T00:42:32.542Z"
+    "main_ref_update_at": "2026-12-30T00:42:32.542Z",
+    "production": {
+      "verified_at": "2026-12-30T00:44:42.274Z",
+      "homepage": {
+        "url": "https://premarketor.com/",
+        "time": "2026-12-30 08:41 CST",
+        "en": 12,
+        "zh": 12,
+        "overnight_items": 3,
+        "tickers": [
+          "688561",
+          "301111",
+          "688244",
+          "000725"
+        ],
+        "rows": [
+          10,
+          5
+        ],
+        "empty": false,
+        "bilingual_rankings_equal": true
+      },
+      "history": {
+        "url": "https://premarketor.com/history/?date=2026-12-30",
+        "title": "两新政策与央企稳市托底，网安走强、芯片设备承压",
+        "time": "2026-12-30 08:41 CST",
+        "cards": 4,
+        "major": 12,
+        "overnight_items": 3,
+        "empty": false
+      },
+      "json": {
+        "value_fingerprint": "13208b5",
+        "length": 53185
+      },
+      "manifest": {
+        "value_fingerprint": "5c681a62",
+        "length": 46379,
+        "records": 95
+      }
+    },
+    "remote": {
+      "B": "f574884a3a89dcfb893e5bcd4eaa55578936caa5",
+      "c": "f574884a3a89dcfb893e5bcd4eaa55578936caa5",
+      "time": "2026-12-30 08:41 CST",
+      "v": {
+        "ok": true,
+        "news": 12,
+        "cards": 4,
+        "rank": [
+          10,
+          5
+        ],
+        "keywords": 14,
+        "markers": [
+          "A_H_BRIEF",
+          "A_H_TIME",
+          "A_H_UPDATED",
+          "US_SECTOR_PANEL",
+          "US_SECTOR_PANEL_EN"
+        ],
+        "archive": "2026-12-30",
+        "matchedEntries": 1,
+        "rankRowsMapped": 15,
+        "nightReadings": [
+          [
+            "IEP",
+            "reverse",
+            "-2.62%"
+          ],
+          [
+            "NCT",
+            "reverse",
+            "-3.59%"
+          ],
+          [
+            "REAL",
+            "missing",
+            null
+          ],
+          [
+            "SVC",
+            "missing",
+            null
+          ],
+          [
+            "KGEI",
+            "confirm",
+            "+0.64%"
+          ],
+          [
+            "GRML",
+            "reverse",
+            "+0.66%"
+          ],
+          [
+            "ASYS",
+            "missing",
+            null
+          ],
+          [
+            "KSS",
+            "reverse",
+            "+0.48%"
+          ],
+          [
+            "BLNE",
+            "confirm",
+            "-4.04%"
+          ],
+          [
+            "HL",
+            "flat",
+            "0.00%"
+          ],
+          [
+            "RPD",
+            "confirm",
+            "+0.40%"
+          ],
+          [
+            "PSX",
+            "flat",
+            "0.00%"
+          ],
+          [
+            "MUR",
+            "flat",
+            "0.00%"
+          ],
+          [
+            "CRML",
+            "confirm",
+            "+3.11%"
+          ],
+          [
+            "FFIV",
+            "reverse",
+            "-0.10%"
+          ]
+        ]
+      },
+      "tree": "bac88027bbad2e83e658e00eb2f74b558d735b6e",
+      "paths": [
+        "index.html",
+        "history/data/2026-12-30.json",
+        "history/manifest.json"
+      ]
+    },
+    "verification": "GitHub remote byte equality and baseline whitelist; production rendered in both languages, compared normalized JSON payloads"
   },
   "pending_increment": [],
   "published_commit": "f574884a3a89dcfb893e5bcd4eaa55578936caa5",
@@ -1899,6 +2048,10 @@
     {
       "stage": "deployment_verification",
       "at": "2026-12-30T00:42:33.836Z"
+    },
+    {
+      "stage": "published",
+      "at": "2026-12-30T00:44:43.216Z"
     }
   ],
   "error": null,
