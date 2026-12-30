@@ -3,14 +3,43 @@
   "owner": "work-cloud-ah-first",
   "status": "running",
   "stage": "source_collection",
-  "lease_until": "2026-12-30T00:38:29.801Z",
-  "heartbeat_at": "2026-12-30T00:28:29.800Z",
+  "lease_until": "2026-12-30T00:39:47.211Z",
+  "heartbeat_at": "2026-12-30T00:29:47.211Z",
   "source_cutoff": null,
   "main_base_sha": "afd32a77ac4cf28c4fc00018ef28beb446ababbf",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "evidence": {},
+  "evidence": {
+    "rankings_request": {
+      "B": "afd32a77ac4cf28c4fc00018ef28beb446ababbf",
+      "T": "928a6d51492b9daa005d6d5fbb0965dde4999472",
+      "R": "648c87139f0042b034d2e3456ba41d3a704e7bd8",
+      "C": "fc9bde5d490f61cb76316bd5d7a1b33c09d588f7",
+      "req": {
+        "request_id": "AH-2026-12-30-20261230002829800",
+        "requested_at": "2026-12-30T00:29:05.497Z",
+        "expected_session_date": "2026-12-29",
+        "requester": "AH"
+      }
+    },
+    "expected_us_session": "2026-12-29",
+    "calendars": [
+      "https://www.nyse.com/trade/hours-calendars",
+      "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "https://www.hkex.com.hk/-/media/HKEX-Market/Mutual-Market/Stock-Connect/Reference-Materials/Trading-Hour%2C-Trading-and-Settlement-Calendar/2026-Calendar_pdf_c.pdf"
+    ],
+    "initial_akshare": {
+      "sha": "5ecc602ff1749ae86ff5b05f8e1efb64ec3d047e",
+      "fetchedAt": "2026-12-29T15:09:06+08:00",
+      "note": "previous session; not Dec 30 intraday"
+    }
+  },
   "pending_increment": [],
   "published_commit": null,
-  "stage_timings": [],
+  "stage_timings": [
+    {
+      "stage": "source_collection",
+      "at": "2026-12-30T00:29:47.211Z"
+    }
+  ],
   "error": null
 }
