@@ -3,18 +3,50 @@
   "owner": "Work Cloud AH",
   "stage": "sources",
   "status": "running",
-  "heartbeat_at": "2026-12-31T00:27:52.533Z",
-  "lease_until": "2026-12-31T00:37:52.533Z",
+  "heartbeat_at": "2026-12-31T00:29:24.084Z",
+  "lease_until": "2026-12-31T00:39:24.084Z",
   "source_cutoff": null,
-  "main_base_sha": "bab0d4b7ce67015ef73c8cbc762922c3e6b657ef",
+  "main_base_sha": "3623697e042fabdf15d63af79a847eb28068af97",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
-  "evidence": {},
+  "evidence": {
+    "request": {
+      "B": "bab0d4b7ce67015ef73c8cbc762922c3e6b657ef",
+      "T": "b6ecc94cdac9622c3f0002e2f7e3c62d2c8c47b8",
+      "R": "fc9bde5d490f61cb76316bd5d7a1b33c09d588f7",
+      "C": "75cacfa4dd66e1b281da79c16a3d43e8d8b311a6",
+      "req": {
+        "requester": "AH",
+        "request_id": "AH-2026-12-31-1798676872533",
+        "expected_session_date": "2026-12-30",
+        "requested_at": "2026-12-31T00:28:15.930Z"
+      }
+    },
+    "gate": {
+      "ready": true,
+      "expected_session_date": "2026-12-30",
+      "checked_at": "2026-12-31T08:28:47+08:00",
+      "request_id": "AH-2026-12-31-1798676872533",
+      "groups_sha256": "f03639fd517c97e8d5f47327ed7f87be09b2d1d7740d2f4ab91bd93c24eafd05",
+      "errors": []
+    },
+    "ak_fetchedAt": "2026-12-29T15:09:06+08:00",
+    "calendars": [
+      "https://www.nyse.com/trade/hours-calendars",
+      "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule?year=2026",
+      "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf",
+      "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml"
+    ]
+  },
   "pending_increment": [],
   "published_commit": null,
   "stage_timings": [
     {
       "stage": "sources",
       "at": "2026-12-31T00:27:52.533Z"
+    },
+    {
+      "stage": "sources",
+      "at": "2026-12-31T00:29:24.084Z"
     }
   ],
   "error": null
