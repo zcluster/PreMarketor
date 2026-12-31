@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-29T11:43:19+08:00",
+  "attemptedAt": "2026-12-30T09:53:03+08:00",
   "status": "ok",
   "groups": {
     "industry": {
@@ -9,7 +9,7 @@
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-29T11:43:19+08:00",
+      "fetchedAt": "2026-12-30T09:53:03+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -17,16 +17,102 @@
       },
       "top": [
         {
+          "name": "油气炼制与销售",
+          "nameEn": "Oil & Gas Refining & Marketing",
+          "code": "BK2060",
+          "changePct": "+3.06%",
+          "leaderName": "伊坎企业",
+          "leaderTicker": "IEP",
+          "leaderChangePct": "+10.62%",
+          "breadth": {
+            "advancers": 16,
+            "decliners": 3,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "海运",
+          "nameEn": "Marine Shipping",
+          "code": "BK2485",
+          "changePct": "+2.47%",
+          "leaderName": "Intercont",
+          "leaderTicker": "NCT",
+          "leaderChangePct": "+35.51%",
+          "breadth": {
+            "advancers": 29,
+            "decliners": 6,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "奢侈品",
+          "nameEn": "Luxury Goods",
+          "code": "BK2276",
+          "changePct": "+1.39%",
+          "leaderName": "TheRealReal",
+          "leaderTicker": "REAL",
+          "leaderChangePct": "+3.93%",
+          "breadth": {
+            "advancers": 5,
+            "decliners": 5,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "酒店与旅馆REITs",
+          "nameEn": "REIT - Hotel & Motel",
+          "code": "BK2475",
+          "changePct": "+1.29%",
+          "leaderName": "Service Properties Trust",
+          "leaderTicker": "SVC",
+          "leaderChangePct": "+2.48%",
+          "breadth": {
+            "advancers": 12,
+            "decliners": 1,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "油气勘探与开发",
+          "nameEn": "Oil & Gas E&P",
+          "code": "BK2058",
+          "changePct": "+1.20%",
+          "leaderName": "Kolibri Global Energy",
+          "leaderTicker": "KGEI",
+          "leaderChangePct": "+5.15%",
+          "breadth": {
+            "advancers": 64,
+            "decliners": 13,
+            "unchanged": 4
+          }
+        }
+      ],
+      "bottom": [
+        {
+          "name": "其他贵金属和采矿",
+          "nameEn": "Other Precious Metals & Mining",
+          "code": "BK2507",
+          "changePct": "-1.84%",
+          "leaderName": "Greenland Mines",
+          "leaderTicker": "GRML",
+          "leaderChangePct": "+11.33%",
+          "breadth": {
+            "advancers": 1,
+            "decliners": 13,
+            "unchanged": 1
+          }
+        },
+        {
           "name": "半导体设备与材料",
           "nameEn": "Semiconductor Equipment & Materials",
           "code": "BK2016",
-          "changePct": "+3.31%",
-          "leaderName": "福尼克斯",
-          "leaderTicker": "PLAB",
-          "leaderChangePct": "+4.42%",
+          "changePct": "-2.07%",
+          "leaderName": "Amtech Systems",
+          "leaderTicker": "ASYS",
+          "leaderChangePct": "+2.54%",
           "breadth": {
-            "advancers": 22,
-            "decliners": 9,
+            "advancers": 3,
+            "decliners": 28,
             "unchanged": 0
           }
         },
@@ -34,128 +120,42 @@
           "name": "百货公司",
           "nameEn": "Department Stores",
           "code": "BK2080",
-          "changePct": "+2.95%",
-          "leaderName": "Polibeli",
-          "leaderTicker": "PLBL",
-          "leaderChangePct": "+8.26%",
-          "breadth": {
-            "advancers": 4,
-            "decliners": 1,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "化学制品",
-          "nameEn": "Chemicals",
-          "code": "BK2020",
-          "changePct": "+1.69%",
-          "leaderName": "欧林",
-          "leaderTicker": "OLN",
-          "leaderChangePct": "+3.34%",
-          "breadth": {
-            "advancers": 10,
-            "decliners": 5,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "电子与计算机分销",
-          "nameEn": "Electronics & Computer Distribution",
-          "code": "BK2506",
-          "changePct": "+1.62%",
-          "leaderName": "Netlist",
-          "leaderTicker": "NLST",
-          "leaderChangePct": "+17.04%",
-          "breadth": {
-            "advancers": 8,
-            "decliners": 1,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "铝",
-          "nameEn": "Aluminum",
-          "code": "BK2211",
-          "changePct": "+1.41%",
-          "leaderName": "美国铝业公司",
-          "leaderTicker": "AA",
-          "leaderChangePct": "+1.64%",
-          "breadth": {
-            "advancers": 4,
-            "decliners": 0,
-            "unchanged": 0
-          }
-        }
-      ],
-      "bottom": [
-        {
-          "name": "纺织制造",
-          "nameEn": "Textile Manufacturing",
-          "code": "BK2499",
-          "changePct": "-1.25%",
-          "leaderName": "SMJ International Holdings",
-          "leaderTicker": "SMJF",
-          "leaderChangePct": "+0.41%",
-          "breadth": {
-            "advancers": 1,
-            "decliners": 4,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "生物技术",
-          "nameEn": "Biotechnology",
-          "code": "BK2069",
-          "changePct": "-1.30%",
-          "leaderName": "TScan Therapeutics",
-          "leaderTicker": "TCRX",
-          "leaderChangePct": "+26.24%",
-          "breadth": {
-            "advancers": 180,
-            "decliners": 406,
-            "unchanged": 22
-          }
-        },
-        {
-          "name": "可再生能源公用事业",
-          "nameEn": "Utilities - Renewable",
-          "code": "BK2461",
-          "changePct": "-1.37%",
-          "leaderName": "Brookfield Renewable Partners",
-          "leaderTicker": "BEP",
-          "leaderChangePct": "+0.17%",
-          "breadth": {
-            "advancers": 1,
-            "decliners": 13,
-            "unchanged": 5
-          }
-        },
-        {
-          "name": "医药零售",
-          "nameEn": "Pharmaceutical Retailers",
-          "code": "BK2092",
-          "changePct": "-1.46%",
-          "leaderName": "Ridgetech",
-          "leaderTicker": "RDGT",
-          "leaderChangePct": "+0.84%",
-          "breadth": {
-            "advancers": 1,
-            "decliners": 4,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "汽车制造",
-          "nameEn": "Auto Manufacturers",
-          "code": "BK2468",
-          "changePct": "-1.79%",
-          "leaderName": "Gogoro",
-          "leaderTicker": "GGR",
-          "leaderChangePct": "+2.94%",
+          "changePct": "-2.23%",
+          "leaderName": "柯尔百货",
+          "leaderTicker": "KSS",
+          "leaderChangePct": "+1.19%",
           "breadth": {
             "advancers": 3,
-            "decliners": 22,
-            "unchanged": 3
+            "decliners": 2,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "抵押贷款金融",
+          "nameEn": "Mortgage Finance",
+          "code": "BK2479",
+          "changePct": "-2.39%",
+          "leaderName": "Beeline Holdings",
+          "leaderTicker": "BLNE",
+          "leaderChangePct": "+10.72%",
+          "breadth": {
+            "advancers": 5,
+            "decliners": 7,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "白银",
+          "nameEn": "Silver",
+          "code": "BK2093",
+          "changePct": "-2.90%",
+          "leaderName": "赫克拉矿业",
+          "leaderTicker": "HL",
+          "leaderChangePct": "-2.42%",
+          "breadth": {
+            "advancers": 0,
+            "decliners": 7,
+            "unchanged": 0
           }
         }
       ],
@@ -167,7 +167,7 @@
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-29T11:43:19+08:00",
+      "fetchedAt": "2026-12-30T09:53:03+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -176,72 +176,72 @@
       },
       "top": [
         {
+          "name": "网络安全概念",
+          "nameEn": "Cybersecurity",
+          "code": "BK2570",
+          "changePct": "+1.78%",
+          "leaderName": "Rapid7",
+          "leaderTicker": "RPD",
+          "leaderChangePct": "+5.71%",
+          "breadth": {
+            "advancers": 31,
+            "decliners": 1,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "天然气",
+          "nameEn": "Natural Gas",
+          "code": "BK2582",
+          "changePct": "+1.08%",
+          "leaderName": "Phillips 66",
+          "leaderTicker": "PSX",
+          "leaderChangePct": "+3.11%",
+          "breadth": {
+            "advancers": 12,
+            "decliners": 0,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "页岩油",
+          "nameEn": "Shale Oil",
+          "code": "BK2585",
+          "changePct": "+1.01%",
+          "leaderName": "墨菲石油",
+          "leaderTicker": "MUR",
+          "leaderChangePct": "+2.15%",
+          "breadth": {
+            "advancers": 13,
+            "decliners": 0,
+            "unchanged": 0
+          }
+        },
+        {
           "name": "稀土概念",
           "nameEn": "Rare Earth Stocks",
           "code": "BK23700",
-          "changePct": "+4.06%",
+          "changePct": "+0.83%",
           "leaderName": "Critical Metals",
           "leaderTicker": "CRML",
-          "leaderChangePct": "+19.39%",
+          "leaderChangePct": "+19.09%",
           "breadth": {
-            "advancers": 12,
-            "decliners": 2,
+            "advancers": 8,
+            "decliners": 6,
             "unchanged": 0
           }
         },
         {
-          "name": "OLED概念",
-          "nameEn": "OLED Technology",
-          "code": "BK2448",
-          "changePct": "+2.11%",
-          "leaderName": "应用材料",
-          "leaderTicker": "AMAT",
-          "leaderChangePct": "+2.17%",
+          "name": "软件外包",
+          "nameEn": "Software Outsourcing",
+          "code": "BK2586",
+          "changePct": "+0.70%",
+          "leaderName": "F5 Inc",
+          "leaderTicker": "FFIV",
+          "leaderChangePct": "+1.83%",
           "breadth": {
-            "advancers": 3,
-            "decliners": 1,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "光伏太阳能",
-          "nameEn": "Solar Power",
-          "code": "BK2450",
-          "changePct": "+2.04%",
-          "leaderName": "晶科控股",
-          "leaderTicker": "JKS",
-          "leaderChangePct": "+4.71%",
-          "breadth": {
-            "advancers": 11,
-            "decliners": 1,
-            "unchanged": 3
-          }
-        },
-        {
-          "name": "加密矿企",
-          "nameEn": "Crypto Mining",
-          "code": "BK23921",
-          "changePct": "+1.57%",
-          "leaderName": "Cipher Digital",
-          "leaderTicker": "CIFR",
-          "leaderChangePct": "+5.66%",
-          "breadth": {
-            "advancers": 9,
-            "decliners": 5,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "枪械制造",
-          "nameEn": "Firearm Manufacturers",
-          "code": "BK2581",
-          "changePct": "+1.09%",
-          "leaderName": "欧林",
-          "leaderTicker": "OLN",
-          "leaderChangePct": "+3.34%",
-          "breadth": {
-            "advancers": 2,
-            "decliners": 2,
+            "advancers": 6,
+            "decliners": 3,
             "unchanged": 0
           }
         }
@@ -253,10 +253,10 @@
   },
   "publicationGate": {
     "ready": true,
-    "expected_session_date": "2026-12-28",
-    "checked_at": "2026-12-29T11:43:25+08:00",
+    "expected_session_date": "2026-12-29",
+    "checked_at": "2026-12-30T09:53:08+08:00",
     "request_id": null,
-    "groups_sha256": "3471fe14c59bc2883d494422de096b34489afd7515d07aee9761278a427f6084",
+    "groups_sha256": "66cc1fa6f4f0a7f8bbc36ccd80edddbac1a1f7a12ff31f52573b7401dd86b6fc",
     "errors": []
   }
 }
