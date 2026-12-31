@@ -2,6 +2,18 @@
   "generatedAt": "2026-12-30 20:37 CST",
   "records": [
     {
+      "date": "2026-12-31",
+      "title": "年末宽度偏弱，油跌利于航空，网安与算力走势分化",
+      "summary": "美联储纪要偏鹰，原油大跌；美股网安盘后有承接，芯片、直播和SOL储备信号偏弱。A股看宽度能否改善，港股半日市关注权重与流动性。",
+      "updated": "2026-12-31 08:37 CST",
+      "types": [
+        "AH"
+      ],
+      "file": "history/data/2026-12-31.json",
+      "title_en": "Thin year-end breadth: cheaper crude helps airlines as cybersecurity and AI infrastructure diverge",
+      "summary_en": "Hawkish Fed minutes and a sharp oil selloff frame the open. US cybersecurity held up after hours while chips, livestreaming and SOL-reserve proxies weakened. Watch mainland breadth and heavyweight liquidity in Hong Kong’s half-day session."
+    },
+    {
       "date": "2026-12-30",
       "title": "美股盘前：纳指期货涨约0.5%，网络安全股领涨，静候联储纪要",
       "summary": "07:16 ET，纳指100期货涨0.48%，标普500涨0.13%，道指涨0.09%。Alphabet披露Gemini代码失窃后股价走弱，网络安全股逆势走强。10年期美债收益率约5.08%，联储纪要定于14:00 ET。",
@@ -1068,5 +1080,5 @@
       "summary": "隔夜纳指下跌1.3%，Micron、Nvidia和Broadcom分别跌7.0%、2.3%和3.2%，高利率继续压制AI估值；百度二季度营收同比降4%，但AI云基础设施收入增长50%。A/H开盘重点验证百度负反馈、国产算力与能源对冲的相对强弱。 标普期指近乎持平、道指期指涨0.1%、纳指期指跌0.1%；布油升至约91.91美元、10年期美债收益率约4.70%，高利率与AI估值压力仍是主线。ADI财报、MRK/MRNA三期癌症疫苗事件和EL财报形成逆势正反馈；今晚关注BILL、BULL、WOLF的盘后业绩。"
     }
   ],
-  "updated": "2026-12-30 20:37 CST"
+  "updated": "2026-12-31 08:37 CST"
 }
