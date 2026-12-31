@@ -1,10 +1,10 @@
 {
   "run_id": "AH-2026-12-31-1798676872533",
   "owner": "Work Cloud AH",
-  "stage": "deployment_verification",
-  "status": "running",
-  "heartbeat_at": "2026-12-31T00:38:38.573Z",
-  "lease_until": "2026-12-31T00:48:38.573Z",
+  "stage": "published",
+  "status": "published",
+  "heartbeat_at": "2026-12-31T00:39:42.508Z",
+  "lease_until": "2026-12-31T00:39:42.508Z",
   "source_cutoff": "2026-12-31T08:33:23+08:00",
   "main_base_sha": "3623697e042fabdf15d63af79a847eb28068af97",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -1372,7 +1372,94 @@
     },
     "atomic_attempt": 1,
     "candidate_commit": "febec5a00c20eb9b910b09628da968889d742cb6",
-    "cas_at": "2026-12-31T00:38:37.742Z"
+    "cas_at": "2026-12-31T00:38:37.742Z",
+    "remote": {
+      "B": "febec5a00c20eb9b910b09628da968889d742cb6",
+      "commit": "febec5a00c20eb9b910b09628da968889d742cb6",
+      "time": "2026-12-31 08:37 CST",
+      "v": {
+        "ok": true,
+        "news": 12,
+        "overnight": 3,
+        "cards": 4,
+        "ranks": [
+          10,
+          5
+        ],
+        "markers": [
+          "A_H_BRIEF",
+          "A_H_TIME",
+          "A_H_UPDATED",
+          "US_SECTOR_PANEL",
+          "US_SECTOR_PANEL_EN"
+        ],
+        "date": "2026-12-31",
+        "time": "2026-12-31 08:37 CST",
+        "mapped": 15
+      },
+      "historyFp": [
+        49675,
+        "977aebdd"
+      ],
+      "manifestFp": [
+        46946,
+        "c3ea5dad"
+      ]
+    },
+    "production": {
+      "verified_at": "2026-12-31T00:39:41.811Z",
+      "home": {
+        "url": "https://premarketor.com/",
+        "title": "年末宽度偏弱，油跌利于航空，网安与算力走势分化",
+        "time": "2026-12-31 08:37 CST",
+        "zh_news": 12,
+        "en_news": 12,
+        "night_items": 3,
+        "tickers": [
+          "603311",
+          "600111",
+          "000725",
+          "003029"
+        ],
+        "dual_rank": [
+          10,
+          5
+        ],
+        "rank_parity": true,
+        "empty": false
+      },
+      "history": {
+        "url": "https://premarketor.com/history/?date=2026-12-31",
+        "date": "2026-12-31",
+        "time": "2026-12-31 08:37 CST",
+        "matches": true,
+        "zh": true,
+        "en": true
+      },
+      "manifest": {
+        "date": "2026-12-31",
+        "types": [
+          "AH"
+        ],
+        "time": "2026-12-31 08:37 CST",
+        "matches": true
+      },
+      "archive_fp": [
+        49675,
+        "977aebdd"
+      ],
+      "manifest_fp": [
+        46946,
+        "c3ea5dad"
+      ]
+    },
+    "metrics": {
+      "rank_refresh_count": 1,
+      "rank_refresh_retries": 0,
+      "ranking_snapshot_cas": true,
+      "main_commit_retries": 0,
+      "verification": "remote exact files / production JSON fingerprints and live bilingual DOM"
+    }
   },
   "pending_increment": [],
   "published_commit": "febec5a00c20eb9b910b09628da968889d742cb6",
@@ -1408,6 +1495,10 @@
     {
       "stage": "deployment_verification",
       "at": "2026-12-31T00:38:38.573Z"
+    },
+    {
+      "stage": "published",
+      "at": "2026-12-31T00:39:42.508Z"
     }
   ],
   "error": null,
