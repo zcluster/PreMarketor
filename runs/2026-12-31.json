@@ -1,11 +1,11 @@
 {
   "run_id": "AH-2026-12-31-1798676872533",
   "owner": "Work Cloud AH",
-  "stage": "sources",
+  "stage": "generation",
   "status": "running",
-  "heartbeat_at": "2026-12-31T00:29:24.084Z",
-  "lease_until": "2026-12-31T00:39:24.084Z",
-  "source_cutoff": null,
+  "heartbeat_at": "2026-12-31T00:31:47.581Z",
+  "lease_until": "2026-12-31T00:41:47.581Z",
+  "source_cutoff": "2026-12-31T00:31:46.845Z",
   "main_base_sha": "3623697e042fabdf15d63af79a847eb28068af97",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -35,7 +35,651 @@
       "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule?year=2026",
       "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf",
       "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml"
-    ]
+    ],
+    "qrows": [
+      {
+        "name": "基础设施运营",
+        "nameEn": "Infrastructure Operations",
+        "code": "BK2477",
+        "changePct": "+1.95%",
+        "leaderName": "Mobile Infrastructure",
+        "leaderTicker": "BEEP",
+        "leaderChangePct": "+1.95%",
+        "breadth": {
+          "advancers": 1,
+          "decliners": 0,
+          "unchanged": 0
+        },
+        "group": "industry",
+        "rank": 1,
+        "quote": {
+          "p": null,
+          "at": null,
+          "url": "https://stockanalysis.com/stocks/beep/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "missing"
+      },
+      {
+        "name": "航空服务",
+        "nameEn": "Airlines",
+        "code": "BK2090",
+        "changePct": "+1.48%",
+        "leaderName": "Frontier Group",
+        "leaderTicker": "ULCC",
+        "leaderChangePct": "+6.66%",
+        "breadth": {
+          "advancers": 14,
+          "decliners": 4,
+          "unchanged": 0
+        },
+        "group": "industry",
+        "rank": 2,
+        "quote": {
+          "p": "+0.58%",
+          "at": "18:21 EST",
+          "url": "https://stockanalysis.com/stocks/ulcc/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "confirm"
+      },
+      {
+        "name": "电子与计算机分销",
+        "nameEn": "Electronics & Computer Distribution",
+        "code": "BK2506",
+        "changePct": "+1.01%",
+        "leaderName": "Netlist",
+        "leaderTicker": "NLST",
+        "leaderChangePct": "+2.45%",
+        "breadth": {
+          "advancers": 6,
+          "decliners": 3,
+          "unchanged": 0
+        },
+        "group": "industry",
+        "rank": 3,
+        "quote": {
+          "p": "0.00%",
+          "at": "19:02 EST",
+          "url": "https://stockanalysis.com/stocks/nlst/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "divergence"
+      },
+      {
+        "name": "软件基础设施",
+        "nameEn": "Software - Infrastructure",
+        "code": "BK2508",
+        "changePct": "+0.89%",
+        "leaderName": "Intrusion",
+        "leaderTicker": "INTZ",
+        "leaderChangePct": "+72.22%",
+        "breadth": {
+          "advancers": 78,
+          "decliners": 99,
+          "unchanged": 4
+        },
+        "group": "industry",
+        "rank": 4,
+        "quote": {
+          "p": "-0.19%",
+          "at": "18:56 EST",
+          "url": "https://stockanalysis.com/stocks/intz/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "reverse"
+      },
+      {
+        "name": "通讯设备",
+        "nameEn": "Communication Equipment",
+        "code": "BK2098",
+        "changePct": "+0.89%",
+        "leaderName": "康姆泰克通讯",
+        "leaderTicker": "CMTL",
+        "leaderChangePct": "+4.00%",
+        "breadth": {
+          "advancers": 11,
+          "decliners": 31,
+          "unchanged": 3
+        },
+        "group": "industry",
+        "rank": 5,
+        "quote": {
+          "p": "-3.49%",
+          "at": "16:22 EST",
+          "url": "https://stockanalysis.com/stocks/cmtl/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "reverse"
+      },
+      {
+        "name": "住宅施工",
+        "nameEn": "Residential Construction",
+        "code": "BK2005",
+        "changePct": "-2.78%",
+        "leaderName": "Springview Holdings",
+        "leaderTicker": "SPHL",
+        "leaderChangePct": "-0.86%",
+        "breadth": {
+          "advancers": 0,
+          "decliners": 20,
+          "unchanged": 0
+        },
+        "group": "industry",
+        "rank": 6,
+        "quote": {
+          "p": null,
+          "at": null,
+          "url": "https://stockanalysis.com/stocks/sphl/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "missing"
+      },
+      {
+        "name": "博彩",
+        "nameEn": "Gambling",
+        "code": "BK2094",
+        "changePct": "-3.06%",
+        "leaderName": "Sports Entertainment Gaming Gl",
+        "leaderTicker": "SEGG",
+        "leaderChangePct": "+3.83%",
+        "breadth": {
+          "advancers": 2,
+          "decliners": 10,
+          "unchanged": 1
+        },
+        "group": "industry",
+        "rank": 7,
+        "quote": {
+          "p": null,
+          "at": null,
+          "url": "https://stockanalysis.com/stocks/segg/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "missing"
+      },
+      {
+        "name": "铝",
+        "nameEn": "Aluminum",
+        "code": "BK2211",
+        "changePct": "-3.34%",
+        "leaderName": "Constellium",
+        "leaderTicker": "CSTM",
+        "leaderChangePct": "-2.19%",
+        "breadth": {
+          "advancers": 0,
+          "decliners": 4,
+          "unchanged": 0
+        },
+        "group": "industry",
+        "rank": 8,
+        "quote": {
+          "p": "0.00%",
+          "at": "18:30 EST",
+          "url": "https://stockanalysis.com/stocks/cstm/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "divergence"
+      },
+      {
+        "name": "焦炭",
+        "nameEn": "Coking Coal",
+        "code": "BK2505",
+        "changePct": "-3.53%",
+        "leaderName": "Alpha Metallurgical",
+        "leaderTicker": "AMR",
+        "leaderChangePct": "-3.01%",
+        "breadth": {
+          "advancers": 0,
+          "decliners": 5,
+          "unchanged": 0
+        },
+        "group": "industry",
+        "rank": 9,
+        "quote": {
+          "p": "0.00%",
+          "at": "19:00 EST",
+          "url": "https://stockanalysis.com/stocks/amr/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "divergence"
+      },
+      {
+        "name": "抵押贷款金融",
+        "nameEn": "Mortgage Finance",
+        "code": "BK2479",
+        "changePct": "-3.88%",
+        "leaderName": "Beeline Holdings",
+        "leaderTicker": "BLNE",
+        "leaderChangePct": "+4.80%",
+        "breadth": {
+          "advancers": 3,
+          "decliners": 9,
+          "unchanged": 1
+        },
+        "group": "industry",
+        "rank": 10,
+        "quote": {
+          "p": null,
+          "at": null,
+          "url": "https://stockanalysis.com/stocks/blne/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "missing"
+      },
+      {
+        "name": "网络安全概念",
+        "nameEn": "Cybersecurity",
+        "code": "BK2570",
+        "changePct": "+3.08%",
+        "leaderName": "Rubrik",
+        "leaderTicker": "RBRK",
+        "leaderChangePct": "+10.17%",
+        "breadth": {
+          "advancers": 29,
+          "decliners": 3,
+          "unchanged": 1
+        },
+        "group": "concept",
+        "rank": 1,
+        "quote": {
+          "p": "+0.97%",
+          "at": "19:14 EST",
+          "url": "https://stockanalysis.com/stocks/rbrk/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "confirm"
+      },
+      {
+        "name": "SOL储备概念",
+        "nameEn": "SOL reserve concept",
+        "code": "BK23797",
+        "changePct": "+2.81%",
+        "leaderName": "Defi Technologies",
+        "leaderTicker": "DEFT",
+        "leaderChangePct": "+12.55%",
+        "breadth": {
+          "advancers": 2,
+          "decliners": 6,
+          "unchanged": 1
+        },
+        "group": "concept",
+        "rank": 2,
+        "quote": {
+          "p": "-2.53%",
+          "at": "18:45 EST",
+          "url": "https://stockanalysis.com/stocks/deft/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "reverse"
+      },
+      {
+        "name": "直播概念",
+        "nameEn": "Live Streaming",
+        "code": "BK2438",
+        "changePct": "+2.55%",
+        "leaderName": "哔哩哔哩",
+        "leaderTicker": "BILI",
+        "leaderChangePct": "+4.04%",
+        "breadth": {
+          "advancers": 3,
+          "decliners": 2,
+          "unchanged": 0
+        },
+        "group": "concept",
+        "rank": 3,
+        "quote": {
+          "p": "-0.57%",
+          "at": "18:14 EST",
+          "url": "https://stockanalysis.com/stocks/bili/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "reverse"
+      },
+      {
+        "name": "WSB热门概念",
+        "nameEn": "WallStreetBets",
+        "code": "BK2555",
+        "changePct": "+1.39%",
+        "leaderName": "黑莓",
+        "leaderTicker": "BB",
+        "leaderChangePct": "+11.66%",
+        "breadth": {
+          "advancers": 5,
+          "decliners": 17,
+          "unchanged": 0
+        },
+        "group": "concept",
+        "rank": 4,
+        "quote": {
+          "p": "+0.48%",
+          "at": "19:23 EST",
+          "url": "https://stockanalysis.com/stocks/bb/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "confirm"
+      },
+      {
+        "name": "固态电池",
+        "nameEn": "Solid State Battery",
+        "code": "BK2544",
+        "changePct": "+1.12%",
+        "leaderName": "丰田汽车",
+        "leaderTicker": "TM",
+        "leaderChangePct": "+1.17%",
+        "breadth": {
+          "advancers": 2,
+          "decliners": 6,
+          "unchanged": 0
+        },
+        "group": "concept",
+        "rank": 5,
+        "quote": {
+          "p": "0.00%",
+          "at": "18:30 EST",
+          "url": "https://stockanalysis.com/stocks/tm/"
+        },
+        "close": "2026-12-30 16:00 EST",
+        "judgement": "divergence"
+      }
+    ],
+    "mapping": [
+      [
+        "BK2477",
+        "no_candidate",
+        "BEEP is a US parking-asset operator, single constituent; Nansha is a separate domestic policy, not a comparable equity trade",
+        "https://ir.mobileit.com/news-events/press-releases/detail/54/mobile-infrastructure-reports-third-quarter-2026-financial",
+        "No post-close quote; verify local traffic and projects"
+      ],
+      [
+        "BK2090",
+        "conditional_watch",
+        "春秋航空601021 low-cost passenger aviation, ULCC analogous; 45.14元 -0.09% prior close 15:00 CST, not post-oil confirmation",
+        "https://gg.cfi.cn/quote.aspx?client=pc&lm=cgtj&stockid=19659",
+        "Compare peers and jet fuel; invalidate if oil retraces or breadth fades"
+      ],
+      [
+        "BK2506",
+        "no_candidate",
+        "Netlist memory products not a clean comparable for a domestic distributor; no synchronized extension",
+        "https://stockanalysis.com/stocks/nlst/",
+        "Compare domestic storage quotes and distributor margins"
+      ],
+      [
+        "BK2508",
+        "no_candidate",
+        "INTZ extreme but sector 99 decliners; cyber controls may be relevant, not whole software sector",
+        "https://stockanalysis.com/stocks/intz/",
+        "No direct order link, require wider gains"
+      ],
+      [
+        "BK2098",
+        "conditional_watch",
+        "CMTL US communications equipment is narrower than China optical modules. 中际旭创300308 indirect demand mapping; co-movement not established; no independently synced quote",
+        "https://stockanalysis.com/stocks/cmtl/",
+        "CMTL reversal weakens signal; require local optical peers, do not claim direct orders"
+      ],
+      [
+        "BK2005",
+        "no_candidate",
+        "US residential weakness not transmission to mainland developers; Nansha is local plan",
+        "https://news.southcn.com/node_54a44f01a2/854410d9fc.shtml",
+        "No individual pick"
+      ],
+      [
+        "BK2094",
+        "no_candidate",
+        "US betting vehicle is not a Macau concession operator; no verified comparable exposure",
+        "https://stockanalysis.com/stocks/segg/",
+        "Use independent Macau GGR or issuer data"
+      ],
+      [
+        "BK2211",
+        "avoid",
+        "China Hongqiao 01378 direct broad aluminium industry only; no synchronized quote, use domestic aluminium and costs",
+        "https://stockanalysis.com/stocks/cstm/",
+        "Do not extend to rare earths"
+      ],
+      [
+        "BK2505",
+        "avoid",
+        "山西焦煤000983 comparable product but distinct benchmarks; no synchronized quote",
+        "https://stockanalysis.com/stocks/amr/",
+        "Watch coking-coal quotes and steel mill margins"
+      ],
+      [
+        "BK2479",
+        "no_candidate",
+        "BLNE US mortgage origination risk not a local bank earnings proxy; state recap is separate",
+        "https://stockanalysis.com/stocks/blne/",
+        "No narrow equivalent; verify domestic loan data"
+      ],
+      [
+        "BK2570",
+        "conditional_watch",
+        "奇安信688561 direct security categories, Rubrik not direct customer exposure; 吉大正元003029 and 三未信安 separate warnings",
+        "https://finance.eastmoney.com/a/202612303968060080.html",
+        "Require peer breadth and +relative return. No bullish card for adverse filings; 28.56 +10.02% before notice"
+      ],
+      [
+        "BK23797",
+        "no_candidate",
+        "DEFT reverses; OSL licensed HK platform indirect volume exposure only, not a verified equity SOL treasury proxy",
+        "https://stockanalysis.com/stocks/deft/",
+        "Verify licensed volume and direct treasury disclosure; no pick"
+      ],
+      [
+        "BK2438",
+        "conditional_watch",
+        "Bilibili H 09626 same issuer; ADR +4.04% close then -0.57% 18:14 EST. Do not copy ADR percentage to HK",
+        "https://stockanalysis.com/stocks/bili/",
+        "Wait for same issuer HK turnover and relative HSTECH; cancel if prior close fails"
+      ],
+      [
+        "BK2555",
+        "no_candidate",
+        "BB meme basket only; no local order/financial linkage",
+        "https://stockanalysis.com/stocks/bb/",
+        "No durable signal without peer and order proof"
+      ],
+      [
+        "BK2544",
+        "conditional_watch",
+        "Toyota solid state theme: domestic battery manufacturers analogous technically but not proven Toyota supply chain or orders",
+        "https://www.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_e7f31039357f49189fa0feb0b7e8f51c.html",
+        "Check actual pre-production and validation; no pick for Toyota flat print"
+      ]
+    ],
+    "domestic": [
+      [
+        "南沙规划",
+        "12-30 19:23 CST",
+        "https://finance.eastmoney.com/a/202612303968237769.html",
+        "https://news.southcn.com/node_54a44f01a2/854410d9fc.shtml",
+        "交通与大湾区",
+        "high",
+        "included"
+      ],
+      [
+        "汽车账期督导",
+        "12-30 17:00 CST",
+        "https://finance.eastmoney.com/a/202612303968237769.html",
+        "https://www.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_e7f31039357f49189fa0feb0b7e8f51c.html",
+        "汽车与电池",
+        "high",
+        "included"
+      ],
+      [
+        "平台补贴规范",
+        "12-30 20:01 CST coverage",
+        "https://xnews.jin10.com/30",
+        "https://www.samr.gov.cn/xw/zj/art/2026/art_351c7447805047c38ab0ac4e529852a0.html",
+        "香港互联网",
+        "high",
+        "included"
+      ],
+      [
+        "中小企业基金二期",
+        "12-30",
+        "https://finance.eastmoney.com/a/202612303968237769.html",
+        "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_67ac1a4ae18a4007855736c949f1b97b.html",
+        "产业资金",
+        "high",
+        "included"
+      ],
+      [
+        "工农行增发认购披露",
+        "12-30 evening",
+        "https://xnews.jin10.com/30",
+        "https://cn.investing.com/news/stock-market-news/article-3732720",
+        "银行",
+        "high",
+        "included; distinguish capital registration/announced issuance"
+      ],
+      [
+        "金海算力／杭钢投资",
+        "12-30 17:28 onward",
+        "https://api3.cls.cn/share/subject/1555?os=andr&sv=846",
+        "https://www.cfi.net.cn/p20261230001984.html",
+        "算力",
+        "high",
+        "included; Hangsteel separate no contract"
+      ],
+      [
+        "京东方增持",
+        "12-30 evening",
+        "https://finance.eastmoney.com/a/202612303968120885.html",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001040&gather=1&id=12793549",
+        "显示",
+        "high",
+        "included"
+      ],
+      [
+        "奥来德少数股权",
+        "12-30 evening",
+        "https://finance.eastmoney.com/a/202612303968120885.html",
+        "https://www.cls.cn/detail/2577368",
+        "显示/TGV",
+        "medium",
+        "included in same segment"
+      ],
+      [
+        "北方稀土已增持",
+        "12-30 evening",
+        "https://api3.cls.cn/share/subject/1555?os=andr&sv=846",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000084&gather=1&id=12793657",
+        "稀土",
+        "high",
+        "included"
+      ],
+      [
+        "吉大正元与三未信安风险",
+        "12-30 evening",
+        "https://xnews.jin10.com/30",
+        "https://finance.eastmoney.com/a/202612303968060080.html",
+        "网安",
+        "high",
+        "included"
+      ],
+      [
+        "豫园、江南高纤、绿通回购",
+        "12-30 evening",
+        "https://finance.eastmoney.com/a/202612303968120885.html",
+        "https://finance.eastmoney.com/a/202612303968120885.html",
+        "公司层面",
+        "medium",
+        "no material sector-level effect; no stock cards"
+      ],
+      [
+        "三六零闲置资金理财",
+        "12-30 evening",
+        "https://finance.eastmoney.com/a/202612303968120885.html",
+        "https://finance.eastmoney.com/a/202612303968120885.html",
+        "网安",
+        "medium",
+        "not an order or earnings catalyst"
+      ],
+      [
+        "中国诚通与中国国新",
+        "12-30 evening",
+        "https://finance.eastmoney.com/a/202612303968237769.html",
+        "https://finance.eastmoney.com/a/202612303968237769.html",
+        "央企风格",
+        "medium",
+        "context; cumulative figures not fresh buying"
+      ],
+      [
+        "五一视界大跌",
+        "12-30 close",
+        "https://www.chnfund.com/article/AR8f62f58c-50e7-fc88-4de3-3a25d85c5d4a",
+        "https://www.chnfund.com/article/AR8f62f58c-50e7-fc88-4de3-3a25d85c5d4a",
+        "港股新科技",
+        "high",
+        "included as price not as filing"
+      ]
+    ],
+    "ak_use": "prior Dec 29; December 30 cash separately corroborated",
+    "hk_search": {
+      "targets": [
+        "00700",
+        "09988",
+        "03690",
+        "01810",
+        "00981",
+        "01347",
+        "09626"
+      ],
+      "earnings": "No material verified comparable release",
+      "mode": "targeted; not full market"
+    },
+    "urls": {
+      "energy": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+      "us": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+      "stocks": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
+      "nansha": "https://news.southcn.com/node_54a44f01a2/854410d9fc.shtml",
+      "auto": "https://www.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_e7f31039357f49189fa0feb0b7e8f51c.html",
+      "platform": "https://www.samr.gov.cn/xw/zj/art/2026/art_351c7447805047c38ab0ac4e529852a0.html",
+      "platformtime": "https://www.chinanews.com/sh/2026/12-30/10757499.shtml",
+      "ind": "https://www.moomoo.com/hans/quote/us/sector-industry",
+      "sparks": "https://www.moomoo.com/hans/quote/sparks-us",
+      "fin": "https://finance.eastmoney.com/a/202612303968120885.html",
+      "cls": "https://api3.cls.cn/share/subject/1555?os=andr&sv=846",
+      "jin": "https://xnews.jin10.com/30",
+      "st": "https://www.stcn.com/article/detail/4402378.html",
+      "jinha": "https://www.cfi.net.cn/p20261230001984.html",
+      "boe": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001040&gather=1&id=12793549",
+      "boefire": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12792205&stockid=000725",
+      "rare": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000084&gather=1&id=12793657",
+      "jd": "https://finance.eastmoney.com/a/202612303968060080.html",
+      "aq": "https://finance.eastmoney.com/a/202612303967937253.html?jumph5=1",
+      "hkq": "https://www.chnfund.com/article/AR8f62f58c-50e7-fc88-4de3-3a25d85c5d4a",
+      "ah": "https://www.cls.cn/detail/2577526",
+      "hkcal": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf",
+      "acal": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
+      "ak": "https://github.com/zcluster/PreMarketor/blob/3623697e042fabdf15d63af79a847eb28068af97/data/akshare-latest.json",
+      "beep": "https://ir.mobileit.com/news-events/press-releases/detail/54/mobile-infrastructure-reports-third-quarter-2026-financial",
+      "air": "https://gg.cfi.cn/quote.aspx?client=pc&lm=cgtj&stockid=19659",
+      "csm": "https://data.cfi.cn/603311.html",
+      "boeq": "https://data.cfi.cn/000725.html",
+      "rareq": "https://data.cfi.cn/600111.html",
+      "jdq": "https://data.cfi.cn/003029.html",
+      "rbrk": "https://stockanalysis.com/stocks/rbrk/",
+      "crwd": "https://stockanalysis.com/stocks/crwd/",
+      "panw": "https://stockanalysis.com/stocks/panw/",
+      "nvda": "https://stockanalysis.com/stocks/nvda/",
+      "avgo": "https://stockanalysis.com/stocks/avgo/",
+      "mu": "https://stockanalysis.com/stocks/mu/",
+      "sndk": "https://stockanalysis.com/stocks/sndk/",
+      "deft": "https://stockanalysis.com/stocks/deft/",
+      "bili": "https://stockanalysis.com/stocks/bili/",
+      "asys": "https://www.naura.com/about/",
+      "fx": "https://m.21jingji.com/article/20261230/herald/aa00cd579b0ad9ecaf2a5745c82dbcb7.html",
+      "fund": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_67ac1a4ae18a4007855736c949f1b97b.html",
+      "bank": "https://cn.investing.com/news/stock-market-news/article-3732720",
+      "qwarn": "https://emwap.eastmoney.com/a/202612303968403435.html",
+      "al": "https://www.cls.cn/detail/2577368",
+      "brief": "https://finance.eastmoney.com/a/202612303968237769.html"
+    }
   },
   "pending_increment": [],
   "published_commit": null,
@@ -47,6 +691,10 @@
     {
       "stage": "sources",
       "at": "2026-12-31T00:29:24.084Z"
+    },
+    {
+      "stage": "generation",
+      "at": "2026-12-31T00:31:47.581Z"
     }
   ],
   "error": null
