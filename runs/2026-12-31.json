@@ -1,10 +1,10 @@
 {
   "run_id": "AH-2026-12-31-1798676872533",
   "owner": "Work Cloud AH",
-  "stage": "generation",
+  "stage": "translation",
   "status": "running",
-  "heartbeat_at": "2026-12-31T00:31:47.581Z",
-  "lease_until": "2026-12-31T00:41:47.581Z",
+  "heartbeat_at": "2026-12-31T00:33:23.379Z",
+  "lease_until": "2026-12-31T00:43:23.379Z",
   "source_cutoff": "2026-12-31T00:31:46.845Z",
   "main_base_sha": "3623697e042fabdf15d63af79a847eb28068af97",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -679,7 +679,103 @@
       "qwarn": "https://emwap.eastmoney.com/a/202612303968403435.html",
       "al": "https://www.cls.cn/detail/2577368",
       "brief": "https://finance.eastmoney.com/a/202612303968237769.html"
-    }
+    },
+    "draft_outline": [
+      [
+        "原油急跌，供给扰动仍未解除",
+        [
+          "energy"
+        ]
+      ],
+      [
+        "美联储纪要偏鹰，美股年末走弱",
+        [
+          "us"
+        ]
+      ],
+      [
+        "南沙合作规划获原则同意，中小企业基金二期成立",
+        [
+          "nansha",
+          "fund"
+        ]
+      ],
+      [
+        "两部门督导车企和电池企业账期",
+        [
+          "auto"
+        ]
+      ],
+      [
+        "外卖补贴规范限制强制分摊",
+        [
+          "platform",
+          "platformtime"
+        ]
+      ],
+      [
+        "网安逆势领涨，芯片与通讯设备未同步",
+        [
+          "stocks",
+          "ind",
+          "sparks",
+          "rbrk",
+          "crwd",
+          "panw",
+          "nvda",
+          "mu",
+          "avgo",
+          "sndk"
+        ]
+      ],
+      [
+        "SOL储备与直播走强，但代表股盘后反向",
+        [
+          "sparks",
+          "deft",
+          "bili"
+        ]
+      ],
+      [
+        "金海高科签算力服务协议，杭钢项目是资本开支",
+        [
+          "jinha",
+          "st",
+          "fin"
+        ]
+      ],
+      [
+        "京东方拟获股东增持，火灾风险仍待核实",
+        [
+          "boe",
+          "boeq",
+          "boefire",
+          "al"
+        ]
+      ],
+      [
+        "北方稀土控股股东已完成首次增持",
+        [
+          "rare",
+          "rareq"
+        ]
+      ],
+      [
+        "抗量子密码题材公告提示商业化缺口",
+        [
+          "jd",
+          "qwarn",
+          "fin"
+        ]
+      ],
+      [
+        "银行资本补充披露不等于新增一轮注资",
+        [
+          "bank",
+          "brief"
+        ]
+      ]
+    ]
   },
   "pending_increment": [],
   "published_commit": null,
@@ -695,6 +791,10 @@
     {
       "stage": "generation",
       "at": "2026-12-31T00:31:47.581Z"
+    },
+    {
+      "stage": "translation",
+      "at": "2026-12-31T00:33:23.379Z"
     }
   ],
   "error": null
