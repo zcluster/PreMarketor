@@ -1,11 +1,11 @@
 {
   "run_id": "AH-2026-12-31-1798676872533",
   "owner": "Work Cloud AH",
-  "stage": "hard_validation",
+  "stage": "candidate_commit",
   "status": "running",
-  "heartbeat_at": "2026-12-31T00:34:49.445Z",
-  "lease_until": "2026-12-31T00:44:49.445Z",
-  "source_cutoff": "2026-12-31T00:31:46.845Z",
+  "heartbeat_at": "2026-12-31T00:37:44.677Z",
+  "lease_until": "2026-12-31T00:47:44.677Z",
+  "source_cutoff": "2026-12-31T08:33:23+08:00",
   "main_base_sha": "3623697e042fabdf15d63af79a847eb28068af97",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
   "evidence": {
@@ -1349,7 +1349,28 @@
         "pct": "-0.07%",
         "t": "19:07:09"
       }
-    ]
+    ],
+    "hard_validation": {
+      "ok": true,
+      "news": 12,
+      "overnight": 3,
+      "cards": 4,
+      "ranks": [
+        10,
+        5
+      ],
+      "markers": [
+        "A_H_BRIEF",
+        "A_H_TIME",
+        "A_H_UPDATED",
+        "US_SECTOR_PANEL",
+        "US_SECTOR_PANEL_EN"
+      ],
+      "date": "2026-12-31",
+      "time": "2026-12-31 08:37 CST",
+      "mapped": 15
+    },
+    "atomic_attempt": 1
   },
   "pending_increment": [],
   "published_commit": null,
@@ -1373,6 +1394,10 @@
     {
       "stage": "hard_validation",
       "at": "2026-12-31T00:34:49.445Z"
+    },
+    {
+      "stage": "candidate_commit",
+      "at": "2026-12-31T00:37:44.677Z"
     }
   ],
   "error": null
