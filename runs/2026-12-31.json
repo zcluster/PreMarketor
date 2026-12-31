@@ -1,10 +1,10 @@
 {
   "run_id": "AH-2026-12-31-1798676872533",
   "owner": "Work Cloud AH",
-  "stage": "candidate_commit",
+  "stage": "main_ref_update",
   "status": "running",
-  "heartbeat_at": "2026-12-31T00:37:44.677Z",
-  "lease_until": "2026-12-31T00:47:44.677Z",
+  "heartbeat_at": "2026-12-31T00:38:17.521Z",
+  "lease_until": "2026-12-31T00:48:17.521Z",
   "source_cutoff": "2026-12-31T08:33:23+08:00",
   "main_base_sha": "3623697e042fabdf15d63af79a847eb28068af97",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -1370,7 +1370,8 @@
       "time": "2026-12-31 08:37 CST",
       "mapped": 15
     },
-    "atomic_attempt": 1
+    "atomic_attempt": 1,
+    "candidate_commit": "febec5a00c20eb9b910b09628da968889d742cb6"
   },
   "pending_increment": [],
   "published_commit": null,
@@ -1398,7 +1399,12 @@
     {
       "stage": "candidate_commit",
       "at": "2026-12-31T00:37:44.677Z"
+    },
+    {
+      "stage": "main_ref_update",
+      "at": "2026-12-31T00:38:17.521Z"
     }
   ],
-  "error": null
+  "error": null,
+  "candidate_commit": "febec5a00c20eb9b910b09628da968889d742cb6"
 }
