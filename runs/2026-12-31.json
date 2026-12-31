@@ -1,10 +1,10 @@
 {
   "run_id": "AH-2026-12-31-1798676872533",
   "owner": "Work Cloud AH",
-  "stage": "translation",
+  "stage": "hard_validation",
   "status": "running",
-  "heartbeat_at": "2026-12-31T00:33:23.379Z",
-  "lease_until": "2026-12-31T00:43:23.379Z",
+  "heartbeat_at": "2026-12-31T00:34:49.445Z",
+  "lease_until": "2026-12-31T00:44:49.445Z",
   "source_cutoff": "2026-12-31T00:31:46.845Z",
   "main_base_sha": "3623697e042fabdf15d63af79a847eb28068af97",
   "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
@@ -775,6 +775,580 @@
           "brief"
         ]
       ]
+    ],
+    "draft_zh": {
+      "title": "年末宽度偏弱，油跌利于航空，网安与算力走势分化",
+      "summary": "美联储纪要偏鹰，原油大跌；美股网安盘后有承接，芯片、直播和SOL储备信号偏弱。A股看宽度能否改善，港股半日市关注权重与流动性。",
+      "assets": [
+        [
+          "标普500现金盘",
+          "-0.84%"
+        ],
+        [
+          "纳指现金盘",
+          "-0.83%"
+        ],
+        [
+          "布伦特结算",
+          "-2.62%"
+        ],
+        [
+          "WTI结算",
+          "-3.26%"
+        ],
+        [
+          "美国黄金期货结算",
+          "-0.90%"
+        ],
+        [
+          "沪指12月30日前收",
+          "+0.59%"
+        ],
+        [
+          "恒生科技12月30日前收",
+          "+0.37%"
+        ]
+      ],
+      "cloud": [
+        [
+          "网安相对强",
+          "w5",
+          "bull",
+          "RBRK与主要网安股盘后延续，A股仍须避开异常波动股。"
+        ],
+        [
+          "半导体压力",
+          "w5",
+          "bear",
+          "英伟达和美光现金、盘后均跌，不以局部算力合同推断全面反转。"
+        ],
+        [
+          "海外通讯设备",
+          "w4",
+          "bear",
+          "CMTL盘后转跌；板块现金盘上涨但下跌家数更多。"
+        ],
+        [
+          "SOL储备背离",
+          "w5",
+          "bear",
+          "DEFT盘后转跌，且现金盘概念多数成分下跌；香港交易平台并非持币代理。"
+        ],
+        [
+          "直播相对强弱",
+          "w4",
+          "neutral",
+          "BILI由现金盘涨转盘后跌；以港股同一发行人的开盘交易验证。"
+        ],
+        [
+          "航空与航油",
+          "w5",
+          "bull",
+          "油价下跌或缓解成本，需观察航油、客座率与汇率。"
+        ],
+        [
+          "基础设施对照",
+          "w4",
+          "neutral",
+          "BEEP单一样本是停车资产，不等同中国港口基建。"
+        ],
+        [
+          "铝和焦煤",
+          "w4",
+          "bear",
+          "美股相关行业普跌，国内现货与海外市场仍需分开。"
+        ],
+        [
+          "美国按揭",
+          "w4",
+          "bear",
+          "按揭金融位居榜尾，不外推到中资银行本轮资本补充。"
+        ],
+        [
+          "汽车电池账期",
+          "w4",
+          "neutral",
+          "账期监管利于供应商回款，对主机厂短期资金并非单向利好。"
+        ],
+        [
+          "大湾区产业",
+          "w4",
+          "neutral",
+          "南沙规划获原则同意，不等于已形成项目收入。"
+        ],
+        [
+          "年末半日市",
+          "w5",
+          "neutral",
+          "香港无午盘，若开市量价不同步，不把早盘拉升外推。"
+        ],
+        [
+          "低宽度",
+          "w5",
+          "bear",
+          "12月30日A股下跌约为上涨三倍，沪指涨不等于风险偏好普升。"
+        ]
+      ],
+      "news": [
+        [
+          "geo",
+          "国际",
+          "原油急跌，供给扰动仍未解除",
+          "12月30日美国能源信息署数据显示原油库存增加500万桶；路透报道布伦特结算87.03美元（-2.62%）、WTI结算76.36美元（-3.26%），中东供应风险并未消失。油价下行有利于航油成本预期，油气上游承压，但二者都要看本地价格和持续性。",
+          [
+            "energy"
+          ]
+        ],
+        [
+          "geo",
+          "宏观",
+          "美联储纪要偏鹰，美股年末走弱",
+          "12月30日纽约公布的纪要显示，多数与会者预计2027年还需加息，不等于确定下次行动。道指-0.98%、标普500 -0.84%、纳指-0.83%；路透截点美元指数+0.19%，美国黄金期货结算-0.90%。利率再定价仍不利高久期资产，即便主要美债收益率在纪要后回落。",
+          [
+            "us"
+          ]
+        ],
+        [
+          "geo",
+          "政策",
+          "南沙合作规划获原则同意，中小企业基金二期成立",
+          "12月30日19:23 CST发布国务院办公厅函，要求广东和有关部门落实南沙深化粤港澳合作规划；工信部同日披露，国家中小企业发展基金二期先期签约规模超400亿元。前者观察港口物流和项目进度，后者偏中长期硬科技融资；均不当作上市公司即期订单。",
+          [
+            "nansha",
+            "fund"
+          ]
+        ],
+        [
+          "tech",
+          "国内产业政策",
+          "两部门督导车企和电池企业账期",
+          "工信部12月30日17:00 CST披露，会同市场监管总局赴比亚迪、赛力斯、上汽、欣旺达、中创新航等核查实际付款周期。对供应商回款可能有利，但主机厂营运资金或承压；这是执行督导，不是新增销量补贴。",
+          [
+            "auto"
+          ]
+        ],
+        [
+          "tech",
+          "国内平台政策",
+          "外卖补贴规范限制强制分摊",
+          "市场监管总局公告要求不得强制或变相强制商家、骑手承担补贴，不得用长期大额补贴限制竞争。12月30日晚续获权威报道。美团、阿里及京东影响取决于补贴结构、每单贡献和商家流失率，不预设利润立即改善。",
+          [
+            "platform",
+            "platformtime"
+          ]
+        ],
+        [
+          "tech",
+          "隔夜科技",
+          "网安逆势领涨，芯片与通讯设备未同步",
+          "美股现金盘网安+3.08%（29涨3跌），RBRK +10.17%、CRWD +3.41%、PANW +3.00%。路透将网安需求预期与近期安全事件相联系。NVDA -2.46%、MU -1.98%、AVGO -1.08%、SNDK -1.12%，AI估值与资本回报仍受质疑。软件基础设施+0.89%，INTZ +72.22%但99家下跌；通讯设备+0.89%，CMTL +4.00%但31家下跌。A股只观察奇安信、国产算力及光通信的相对强度；港股区分平台与中芯、华虹代工。 行业两强为基础设施运营+1.95%（BEEP +1.95%，仅一家公司）与航空+1.48%（ULCC +6.66%）；榜尾按揭金融-3.88%（BLNE +4.80%，逆势）及焦炭-3.53%（AMR -3.01%）。航空看低油价和本地成交，停车资产、美国按揭不做A/H等价映射。",
+          [
+            "stocks",
+            "ind",
+            "sparks",
+            "rbrk",
+            "crwd",
+            "panw",
+            "nvda",
+            "mu",
+            "avgo",
+            "sndk"
+          ]
+        ],
+        [
+          "tech",
+          "美股概念",
+          "SOL储备与直播走强，但代表股盘后反向",
+          "SOL储备+2.81%，DEFT +12.55%，仅2涨6跌；直播+2.55%，BILI +4.04%。盘后分别转为-2.53%和-0.57%。港股哔哩哔哩09626是同一发行人，观察港股成交并对照恒生科技；香港持牌平台的交易量并非SOL储备敞口，不列直接候选。",
+          [
+            "sparks",
+            "deft",
+            "bili"
+          ]
+        ],
+        [
+          "tech",
+          "国内公司公告",
+          "金海高科签算力服务协议，杭钢项目是资本开支",
+          "12月30日晚间，金海高科子公司披露约27.42亿元具约束力合同及另约4.192亿元预计协议，均含税、期限60个月，依交付和验收确认；并非当期收入。杭钢股份约19.26亿元（不含服务器）项目拟建，装机约70.4MW，建成后再接洽客户，不等于签单。",
+          [
+            "jinha",
+            "st",
+            "fin"
+          ]
+        ],
+        [
+          "earn",
+          "公司公告",
+          "京东方拟获股东增持，火灾风险仍待核实",
+          "12月30日京东方A披露北京电控计划在6个月内增持15亿–30亿元，资金为自有及自筹；未披露本计划已执行。12月30日15:00 CST收4.07元、-2.40%，发生在新公告前、旧火灾公告后；此前墨西哥整机厂初估直接损失不超过6500万美元、保险未定。奥来德拟以2.48亿元取得圭华智能31.05%股权，不并表，也不宜按整线营收直接外推。",
+          [
+            "boe",
+            "boeq",
+            "boefire",
+            "al"
+          ]
+        ],
+        [
+          "earn",
+          "公司公告",
+          "北方稀土控股股东已完成首次增持",
+          "12月30日集中竞价增持144.07万股，占总股本约0.04%，金额约5184.26万元。收36.08元、+2.09%，是12月30日现金时段涨幅，不是晚间披露后确认。区分实际增持和计划余额，观察氧化物价格，不把美股铝或焦煤普跌当成稀土现货信号。",
+          [
+            "rare",
+            "rareq"
+          ]
+        ],
+        [
+          "earn",
+          "公司风险",
+          "抗量子密码题材公告提示商业化缺口",
+          "12月30日晚吉大正元提示连续两日收盘涨幅偏离累计21.01%，前三季度净亏3622.49万元，暂无抗量子密码收入；三未信安称相关产品前三季度收入仅百万级，尚未规模化。美国网安主线不能覆盖本地收入、亏损和拥挤风险，回避用涨停作基本面确认。",
+          [
+            "jd",
+            "qwarn",
+            "fin"
+          ]
+        ],
+        [
+          "earn",
+          "公司与金融",
+          "银行资本补充披露不等于新增一轮注资",
+          "12月30日晚间报道披露财政部认购工行和农行定增股份，分别700亿元和1300亿元。应与此前已披露的发行安排区分，不能重复计入新增支持；资金补充核心资本不等于息差或利润立即改善。",
+          [
+            "bank",
+            "brief"
+          ]
+        ]
+      ],
+      "read": "RBRK、CRWD、PANW盘后同向，网安比泛科技可靠；INTZ与CMTL反向，压低软件、光通信追涨权重。BILI和DEFT盘后走弱，香港直播与数字资产不能只看美国收盘。航空ULCC延续，但A股开盘看春秋航空与同行相对沪深300、航油能否延续下降；美股基础设施仅停车资产一股，南沙仍由本地政策与订单验证。若A/H科技权重和同业09:30–10:00 CST不能同时站稳前收，不提高修复预期。",
+      "take": [
+        [
+          "negative",
+          "A股倾向震荡偏弱、指数强于多数个股。12月30日沪指+0.59%、创业板-0.19%，仅1,365涨／4,131跌；弱宽度比更旧的AKShare正宽度更有解释力。航空油耗成本弹性、已执行增持与监管订单需求是局部线索，而非普涨信号。"
+        ],
+        [
+          "watch",
+          "港股仅上午交易，恒指12月30日+1.01%，恒生科技仅+0.37%；五一视界-62.27%显示局部高波动，不代表恒科全线下跌。网安有跨市场相对证据，BILI、DEFT和芯片盘后偏弱，先按更弱的盘后方向谨慎处理，再用恒科权重与前收比较。"
+        ],
+        [
+          "positive",
+          "只有沪深市场宽度明显放大、恒科与核心同业同时守住前收，并维持至开盘后30分钟，才上调修复判断；若缩量冲高后回到前收下，撤回。港股半日市不等午后验证。"
+        ]
+      ],
+      "cards": [
+        [
+          "金海高科",
+          "603311",
+          "watch",
+          "签署两份五年期算力服务协议，较大一份约27.42亿元有约束力。12月30日15:00 CST约26.13元（-2.68%），弱于沪指，早于披露，无公告后成交确认。",
+          "09:30–10:00 CST站稳前收且强于算力服务同业，后续还要核对逐批验收、回款与债务。",
+          "资金、交付与回款风险未清；弱于同业或跌破前收则撤回关注。",
+          [
+            "jinha",
+            "csm"
+          ]
+        ],
+        [
+          "北方稀土",
+          "600111",
+          "watch",
+          "控股股东已增持约5184.26万元。12月30日15:00 CST约36.08元（+2.09%）是披露前价格，不作事后确认。",
+          "09:30–10:00 CST与稀土同行同向走强并跑赢沪深300，再看氧化物成交和后续实买。",
+          "若价格走弱、买盘未扩散或实买不延续，不追高。",
+          [
+            "rare",
+            "rareq"
+          ]
+        ],
+        [
+          "京东方A",
+          "000725",
+          "avoid",
+          "股东计划增持15亿–30亿元，但墨西哥火灾保险和交付未定；12月30日15:00 CST收4.07元（-2.40%），是事故披露后、增持计划披露前，不能称已修复。",
+          "等待核损、交付替代和实买披露，并观察09:30–10:00 CST相对显示同行；单次拉升不改判。",
+          "直接财产损失只是初估上限，保险和客户交付恶化则维持回避。",
+          [
+            "boe",
+            "boefire",
+            "boeq"
+          ]
+        ],
+        [
+          "吉大正元",
+          "003029",
+          "avoid",
+          "公告披露前三季净亏且暂无抗量子密码收入；12月30日15:00 CST收28.56元（+10.02%），是晚间风险公告前。",
+          "须有可核收入、订单及风险澄清，再观察开盘成交能否持续相对网安行业走强。",
+          "空头反证来自披露而非报价缺失；若冲高回落或量价背离，维持回避。",
+          [
+            "jd",
+            "jdq"
+          ]
+        ]
+      ],
+      "sectors": [
+        [
+          "受益观察｜航空与供应商回款",
+          "能源价格回落、ULCC收盘与盘后同向。春秋航空12月30日收45.14元（-0.09%），弱于沪指；仅条件观察，需油价、汇率与同行共振。车企账期督导利于验证供应商现金回款。"
+        ],
+        [
+          "选择性观察｜网安、算力、南沙",
+          "跨市场网安有同向延续，不能与亏损题材混为一谈。金海已有协议，杭钢尚属投资；BEEP是停车资产单一成分，港口物流看南沙实施，不能套用其涨幅。"
+        ],
+        [
+          "压力｜芯片、通讯、金属及高杠杆",
+          "美国筹资与AI回报担忧压制芯片；CMTL转弱，光通信不外推。铝-3.34%、焦煤-3.53%、按揭金融-3.88%，等待国内商品和相对收益；美式按揭不选A/H直接候选。"
+        ],
+        [
+          "验证｜港股半日、SOL与平台",
+          "BILI映射同一发行人但盘后反向。SOL无可核本轮直接候选；实体银行与港股平台分别看资本效率和补贴成本。固态电池与WSB样本不支持新增候选。"
+        ]
+      ],
+      "logic": [
+        "沪指上涨但涨跌1,365／4,131 → 确认指数集中度偏高 → 只有09:30–10:00 CST宽度扩张才信修复。",
+        "网安现金涨且核心盘后延续，但芯片与通讯偏弱 → 各自核对奇安信、中芯、华虹及光通信同业 → 不追失去前收的题材。",
+        "美油下跌、ULCC盘后确认 → A/H航空成本情景观察 → 以航油、汇率和相对收益验证。",
+        "恒科前收仅+0.37%，港股半日市 → 缩短验证窗口 → 警惕权重拉升但中位数不改善。"
+      ],
+      "risk": [
+        [
+          "high",
+          "美联储纪要与风险溢价波动，芯片和高估值科技对收益率敏感。"
+        ],
+        [
+          "high",
+          "平台补贴、汽车付款和油价利好均有成本反面，不能由单一主题推导个股净利。"
+        ],
+        [
+          "high",
+          "股东增持不消除工厂火灾，算力合同不消除履约和负债风险。"
+        ],
+        [
+          "low",
+          "香港半日市与元旦流动性偏薄；旧AKShare只作历史对照，不作当日盘口。"
+        ]
+      ]
+    },
+    "draft_en": {
+      "title": "Thin year-end breadth: cheaper crude helps airlines as cybersecurity and AI infrastructure diverge",
+      "summary": "Hawkish Fed minutes and a sharp oil selloff frame the open. US cybersecurity held up after hours while chips, livestreaming and SOL-reserve proxies weakened. Watch mainland breadth and heavyweight liquidity in Hong Kong’s half-day session.",
+      "assets": [
+        "S&P 500 cash",
+        "Nasdaq cash",
+        "Brent settlement",
+        "WTI settlement",
+        "US gold futures settlement",
+        "Shanghai Composite Dec 30 close",
+        "Hang Seng TECH Dec 30 close"
+      ],
+      "cloud": [
+        [
+          "Cybersecurity strength",
+          "Rubrik and large security peers extended gains after hours. Screen out mainland stocks with abnormal trading warnings."
+        ],
+        [
+          "Semiconductor pressure",
+          "Nvidia and Micron fell in both sessions. Individual computing contracts do not establish a broad reversal."
+        ],
+        [
+          "US communications equipment",
+          "CMTL reversed after hours and decliners had led the cash-session breadth."
+        ],
+        [
+          "SOL-reserve divergence",
+          "DEFT reversed after hours, most constituents fell during cash trading, and Hong Kong exchanges are not treasury proxies."
+        ],
+        [
+          "Livestreaming divergence",
+          "BILI gained in cash and fell after hours; validate against the same issuer’s Hong Kong opening trade."
+        ],
+        [
+          "Airlines and jet fuel",
+          "Cheaper crude may relieve costs; watch jet fuel, load factors and FX."
+        ],
+        [
+          "Infrastructure comparison",
+          "BEEP is a single parking-asset name, not a proxy for Chinese ports or infrastructure."
+        ],
+        [
+          "Aluminum and coking coal",
+          "US groups declined across the board; test Chinese spot benchmarks separately."
+        ],
+        [
+          "US mortgages",
+          "The sector trailed, but US lenders do not proxy for Chinese bank recapitalization."
+        ],
+        [
+          "Auto and battery payables",
+          "Payment oversight may improve supplier collections while reducing OEM working-capital flexibility."
+        ],
+        [
+          "Greater Bay Area development",
+          "The Nansha plan was approved in principle, not converted into project revenue."
+        ],
+        [
+          "Year-end half-day",
+          "Hong Kong has no afternoon session. Do not extrapolate an opening rally without volume."
+        ],
+        [
+          "Weak breadth",
+          "On December 30, A-share decliners were roughly three times gainers despite the index rise."
+        ]
+      ],
+      "news": [
+        [
+          "Global",
+          "Crude drops sharply despite continuing supply risk",
+          "December 30 EIA data showed US crude inventories rose by 5 million barrels. Reuters reported Brent at $87.03 (-2.62%) and WTI at $76.36 (-3.26%) at settlement. Middle East supply risks remain. Lower crude can ease jet-fuel cost expectations and pressure upstream producers, but verify local prices and persistence."
+        ],
+        [
+          "Macro",
+          "Hawkish Fed minutes weigh on year-end stocks",
+          "Minutes released in New York December 30 showed most participants expected further hikes in 2027, not a predetermined next move. Dow -0.98%, S&P 500 -0.84%, Nasdaq -0.83%; Reuters reported the dollar index +0.19% and US gold futures settled -0.90%. Repricing is a headwind for long-duration assets even though benchmark Treasury yields fell after the release."
+        ],
+        [
+          "Policy",
+          "Nansha plan approved in principle and second SME fund launched",
+          "A State Council General Office letter released December 30 at 19:23 CST directs Guangdong and relevant agencies to implement the Nansha cooperation plan. MIIT also reported more than RMB 40 billion in initial commitments to phase two of the national SME fund. Watch port logistics and project execution for the former and longer-term technology funding for the latter. Neither represents immediate listed-company orders."
+        ],
+        [
+          "China industrial policy",
+          "Regulators inspect automaker and battery payment practices",
+          "MIIT said December 30 at 17:00 CST that it and the market regulator reviewed actual supplier payment cycles at companies including BYD, Seres, SAIC, Sunwoda and CALB. Collections could improve for suppliers at a working-capital cost to OEMs. This is enforcement oversight, not a new sales subsidy."
+        ],
+        [
+          "China platform policy",
+          "Delivery rules restrict forced sharing of subsidies",
+          "The market regulator says platforms must not force merchants or couriers to share promotional costs or use prolonged, large subsidies to restrict competition. Authoritative coverage followed on December 30 evening. For Meituan, Alibaba and JD, watch subsidy funding, contribution per order and merchant churn; higher margins are not assured."
+        ],
+        [
+          "US technology",
+          "Cybersecurity leads against weak chips and mixed communications",
+          "US cash cybersecurity +3.08% (29 up, three down), with RBRK +10.17%, CRWD +3.41% and PANW +3.00%. Reuters linked demand expectations to recent security incidents. NVDA -2.46%, MU -1.98%, AVGO -1.08% and SNDK -1.12% amid doubts about AI valuations and capex returns. Infrastructure software gained 0.89% and INTZ jumped 72.22%, but 99 constituents fell. Communications equipment rose 0.89% (CMTL +4.00%) with 31 decliners. Compare Qi-An Xin, domestic computing and optical peers in A-shares and separate Hong Kong platforms from foundries SMIC and Hua Hong. The two leading industries were infrastructure operations +1.95% (BEEP +1.95%, its only constituent) and airlines +1.48% (ULCC +6.66%). Mortgage finance -3.88% (BLNE +4.80%, an outlier) and coking coal -3.53% (AMR -3.01%) trailed. Test airlines with fuel and local turnover; neither parking assets nor US mortgages have established A/H equivalents."
+        ],
+        [
+          "US themes",
+          "SOL reserves and livestreaming rise, then leaders reverse",
+          "SOL reserves +2.81%, led by DEFT +12.55% against two gainers and six decliners; livestreaming +2.55% and BILI +4.04%. Their after-hours moves reversed to -2.53% and -0.57%, respectively. Bilibili 09626 is the same issuer; compare actual Hong Kong volumes and Hang Seng TECH. Licensed-platform turnover in Hong Kong is not SOL treasury exposure; no direct pick."
+        ],
+        [
+          "China company filing",
+          "GOLDENSEA signs computing deals; Hangzhou Iron & Steel plans capex",
+          "On December 30 evening, GOLDENSEA disclosed a binding contract of roughly RMB 2.742 billion and another estimated RMB 419.2 million agreement. Both amounts include tax and terms are 60 months, with delivery and acceptance outstanding; they are not current revenue. Hangzhou Iron & Steel’s proposed RMB 1.926 billion project excluding servers would have roughly 70.4 MW of capacity; customer discussions follow completion, so it is not an order."
+        ],
+        [
+          "Company filing",
+          "BOE shareholder plans purchases; fire fallout unresolved",
+          "On December 30 BOE announced its controller plans RMB 1.5–3.0 billion of buying over six months with own and raised funds. It did not report purchases under this plan. BOE closed at RMB 4.07 (-2.40%) at 15:00 CST, after the fire disclosure but before the buying-plan announcement. Preliminary direct fire damage was capped at US$65 million; insurance is unresolved. OLED materials supplier Jilin OLED proposes RMB 248 million for 31.05% of Guihua Intelligent without consolidation, so the target’s gross sales should not be read through directly."
+        ],
+        [
+          "Company filing",
+          "Northern Rare Earth controller completes first purchase",
+          "The controller bought 1.4407 million shares on December 30, about 0.04% of the share count, for about RMB 51.8426 million. The RMB 36.08 close (+2.09%) preceded the evening disclosure, so it is not confirmation. Separate actual buying from remaining plans and watch oxide prices. US aluminum and coal declines are not Chinese rare-earth spot prints."
+        ],
+        [
+          "Company risk",
+          "Post-quantum encryption filings flag commercialization gaps",
+          "On December 30 evening, Jida Zhengyuan cited a two-day cumulative deviation of 21.01%, a nine-month net loss of RMB 36.2249 million and no post-quantum encryption revenue. Sansec reported post-quantum revenues only in the low millions of yuan and not yet at scale. US cybersecurity strength does not offset weak monetization, losses or crowded local trading."
+        ],
+        [
+          "Company and finance",
+          "Bank capital disclosures do not constitute another round of funding",
+          "December 30 evening reporting covered Ministry of Finance subscriptions of RMB 70 billion and RMB 130 billion in ICBC and Agricultural Bank of China, respectively. Distinguish the disclosure from previously reported issuance terms; do not count it twice. Higher core capital does not immediately improve margins or profit."
+        ]
+      ],
+      "read": "RBRK, CRWD and PANW extended gains after hours, making cyber stronger than broad technology. INTZ and CMTL reversed, reducing the case for chasing software or optical stocks. BILI and DEFT weakened after hours, so do not follow the US close in Hong Kong livestreaming and digital assets. ULCC extended gains; compare Spring Airlines and peers with CSI 300 and verify jet fuel. US infrastructure was one parking name; the Nansha plan needs domestic orders. Do not upgrade a recovery unless both local heavyweights and peers hold prior closes between 09:30–10:00 CST.",
+      "take": [
+        "Mainland shares are likely to open mixed to softer, with indices stronger than most stocks. On December 30 Shanghai Composite rose 0.59% but ChiNext fell 0.19%, with 1,365 gainers versus 4,131 decliners. Weak latest breadth outweighs the older positive AKShare sample. Airline fuel costs, actual insider buying and policy-related orders are selective signals, not a broad rally.",
+        "Hong Kong trades only in the morning. The Hang Seng rose 1.01% and Hang Seng TECH only 0.37% on December 30; 51WORLD fell 62.27%, illustrating isolated volatility rather than a broad tech slump. Cyber had relative support, but BILI, DEFT and chip shares weakened after hours. Give that weaker signal more weight until Hong Kong leaders clear prior closes.",
+        "Upgrade the recovery only if mainland breadth expands and Hang Seng TECH and major peers hold above prior closes through the first 30 minutes. Reverse that view if an opening rise on weak volume fades below prior closes. There is no Hong Kong afternoon session for a second check."
+      ],
+      "cards": [
+        [
+          "GOLDENSEA Hi-Tech",
+          "Two five-year computing agreements include a larger binding deal of about RMB 2.742 billion. At about 15:00 CST December 30 it closed at RMB 26.13 (-2.68%), weaker than Shanghai before the filing, not confirmed after disclosure.",
+          "From 09:30–10:00 CST require a hold above the prior close and relative strength versus computing-service peers. Check batch acceptance, collections and debt.",
+          "Funding, delivery and collections remain at risk. Falling below the prior close or lagging peers invalidates the watch."
+        ],
+        [
+          "Northern Rare Earth",
+          "Its controller bought about RMB 51.8426 million in shares. December 30 at about 15:00 CST it traded at RMB 36.08 (+2.09%) before public disclosure, not confirmation after the event.",
+          "Watch domestic rare-earth peers and relative returns versus CSI 300 from 09:30–10:00 CST, then oxide prices and additional actual buying.",
+          "Do not chase if spot prices fall, participation fails to widen or actual purchases do not continue."
+        ],
+        [
+          "BOE Technology A",
+          "A controller plans RMB 1.5–3.0 billion in buying, but the factory fire’s insurance and delivery impact is open. The December 30 15:00 CST close of RMB 4.07 (-2.40%) was after the fire disclosure and before the purchase plan, so it does not establish recovery.",
+          "Wait for an assessment, alternate deliveries and disclosure of actual purchases. Check display peers from 09:30–10:00 CST; one bounce is insufficient.",
+          "Preliminary direct damage is an upper estimate. Stay out if coverage or customer deliveries worsen."
+        ],
+        [
+          "Jida Zhengyuan",
+          "The company reported a nine-month loss and no post-quantum encryption revenue. It closed at RMB 28.56 (+10.02%) on December 30 at 15:00 CST before the risk announcement.",
+          "Reassess after verifiable sales, orders and risk clarification, with sustained relative strength versus security peers.",
+          "The adverse evidence comes from disclosure, not a quote gap. Stay out if a spike fades or price and volume diverge."
+        ]
+      ],
+      "sectors": [
+        [
+          "Potential beneficiaries | airlines and supplier cash collection",
+          "Crude fell and ULCC extended gains after hours. Spring Airlines closed RMB 45.14 (-0.09%) on December 30, weaker than Shanghai; conditional only, subject to fuel, FX and peer breadth. Auto payment oversight can improve supplier collections."
+        ],
+        [
+          "Selective watch | cyber, computing and Nansha",
+          "Cybersecurity extended gains, but steer clear of loss-making speculative names. GOLDENSEA has agreements, while Hangzhou Iron & Steel’s proposal is capex. BEEP is a single parking constituent; follow Nansha implementation for port logistics, not BEEP’s return."
+        ],
+        [
+          "Pressure | chips, communications, metals and leverage",
+          "AI financing and returns pressure US chips; CMTL weakened, so avoid over-reading the move for optical names. US aluminum -3.34%, coking coal -3.53%, mortgages -3.88%. Watch local commodity prices and relative returns; no direct US mortgage proxy."
+        ],
+        [
+          "Checks | shortened HK session, SOL and platforms",
+          "BILI is the same issuer but reversed after hours. No verified direct SOL candidate. Follow bank capital efficiency and subsidy costs at platforms separately; solid-state batteries and WSB did not justify new picks."
+        ]
+      ],
+      "logic": [
+        "Shanghai rose despite breadth of 1,365 up and 4,131 down → index leadership was concentrated → require broadening from 09:30–10:00 CST.",
+        "Cyber gained in cash and leading names confirmed after hours while chips and communications were weaker → separate Qi-An Xin, SMIC, Hua Hong and optical peers → do not chase themes below the prior close.",
+        "US crude fell and ULCC confirmed after hours → monitor A/H airlines’ costs → verify fuel, FX and relative returns.",
+        "Hang Seng TECH only closed +0.37%, and Hong Kong holds a half-day session → shorten validation → beware heavyweight rallies without broad participation."
+      ],
+      "risk": [
+        "Fed minutes and risk premiums may drive swings; semiconductor and expensive technology shares remain yield-sensitive.",
+        "Platform subsidies, automobile payables and cheaper oil each have trade-offs; no single theme determines earnings.",
+        "Insider buying does not eliminate fire losses and computing contracts do not eliminate execution or debt risks.",
+        "Hong Kong’s half-day and the holiday thin liquidity. The older AKShare snapshot is historical, not the current order book."
+      ]
+    },
+    "futures": [
+      {
+        "n": [
+          "纳指100",
+          "Nasdaq-100"
+        ],
+        "url": "https://www.investing.com/indices/nq-100-futures",
+        "pct": "-0.07%",
+        "t": "19:07:03"
+      },
+      {
+        "n": [
+          "标普500",
+          "S&P 500"
+        ],
+        "url": "https://www.investing.com/indices/us-spx-500-futures",
+        "pct": "-0.09%",
+        "t": "18:54:26"
+      },
+      {
+        "n": [
+          "道指",
+          "Dow"
+        ],
+        "url": "https://www.investing.com/indices/us-30-futures",
+        "pct": "-0.07%",
+        "t": "19:07:09"
+      }
     ]
   },
   "pending_increment": [],
@@ -795,6 +1369,10 @@
     {
       "stage": "translation",
       "at": "2026-12-31T00:33:23.379Z"
+    },
+    {
+      "stage": "hard_validation",
+      "at": "2026-12-31T00:34:49.445Z"
     }
   ],
   "error": null
