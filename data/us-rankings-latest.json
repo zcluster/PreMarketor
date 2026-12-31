@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-30T09:53:03+08:00",
+  "attemptedAt": "2026-12-31T08:28:42+08:00",
   "status": "ok",
   "groups": {
     "industry": {
@@ -9,7 +9,7 @@
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-30T09:53:03+08:00",
+      "fetchedAt": "2026-12-31T08:28:42+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -17,116 +17,130 @@
       },
       "top": [
         {
-          "name": "油气炼制与销售",
-          "nameEn": "Oil & Gas Refining & Marketing",
-          "code": "BK2060",
-          "changePct": "+3.06%",
-          "leaderName": "伊坎企业",
-          "leaderTicker": "IEP",
-          "leaderChangePct": "+10.62%",
+          "name": "基础设施运营",
+          "nameEn": "Infrastructure Operations",
+          "code": "BK2477",
+          "changePct": "+1.95%",
+          "leaderName": "Mobile Infrastructure",
+          "leaderTicker": "BEEP",
+          "leaderChangePct": "+1.95%",
           "breadth": {
-            "advancers": 16,
+            "advancers": 1,
+            "decliners": 0,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "航空服务",
+          "nameEn": "Airlines",
+          "code": "BK2090",
+          "changePct": "+1.48%",
+          "leaderName": "Frontier Group",
+          "leaderTicker": "ULCC",
+          "leaderChangePct": "+6.66%",
+          "breadth": {
+            "advancers": 14,
+            "decliners": 4,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "电子与计算机分销",
+          "nameEn": "Electronics & Computer Distribution",
+          "code": "BK2506",
+          "changePct": "+1.01%",
+          "leaderName": "Netlist",
+          "leaderTicker": "NLST",
+          "leaderChangePct": "+2.45%",
+          "breadth": {
+            "advancers": 6,
             "decliners": 3,
             "unchanged": 0
           }
         },
         {
-          "name": "海运",
-          "nameEn": "Marine Shipping",
-          "code": "BK2485",
-          "changePct": "+2.47%",
-          "leaderName": "Intercont",
-          "leaderTicker": "NCT",
-          "leaderChangePct": "+35.51%",
+          "name": "软件基础设施",
+          "nameEn": "Software - Infrastructure",
+          "code": "BK2508",
+          "changePct": "+0.89%",
+          "leaderName": "Intrusion",
+          "leaderTicker": "INTZ",
+          "leaderChangePct": "+72.22%",
           "breadth": {
-            "advancers": 29,
-            "decliners": 6,
-            "unchanged": 1
-          }
-        },
-        {
-          "name": "奢侈品",
-          "nameEn": "Luxury Goods",
-          "code": "BK2276",
-          "changePct": "+1.39%",
-          "leaderName": "TheRealReal",
-          "leaderTicker": "REAL",
-          "leaderChangePct": "+3.93%",
-          "breadth": {
-            "advancers": 5,
-            "decliners": 5,
-            "unchanged": 1
-          }
-        },
-        {
-          "name": "酒店与旅馆REITs",
-          "nameEn": "REIT - Hotel & Motel",
-          "code": "BK2475",
-          "changePct": "+1.29%",
-          "leaderName": "Service Properties Trust",
-          "leaderTicker": "SVC",
-          "leaderChangePct": "+2.48%",
-          "breadth": {
-            "advancers": 12,
-            "decliners": 1,
-            "unchanged": 1
-          }
-        },
-        {
-          "name": "油气勘探与开发",
-          "nameEn": "Oil & Gas E&P",
-          "code": "BK2058",
-          "changePct": "+1.20%",
-          "leaderName": "Kolibri Global Energy",
-          "leaderTicker": "KGEI",
-          "leaderChangePct": "+5.15%",
-          "breadth": {
-            "advancers": 64,
-            "decliners": 13,
+            "advancers": 78,
+            "decliners": 99,
             "unchanged": 4
+          }
+        },
+        {
+          "name": "通讯设备",
+          "nameEn": "Communication Equipment",
+          "code": "BK2098",
+          "changePct": "+0.89%",
+          "leaderName": "康姆泰克通讯",
+          "leaderTicker": "CMTL",
+          "leaderChangePct": "+4.00%",
+          "breadth": {
+            "advancers": 11,
+            "decliners": 31,
+            "unchanged": 3
           }
         }
       ],
       "bottom": [
         {
-          "name": "其他贵金属和采矿",
-          "nameEn": "Other Precious Metals & Mining",
-          "code": "BK2507",
-          "changePct": "-1.84%",
-          "leaderName": "Greenland Mines",
-          "leaderTicker": "GRML",
-          "leaderChangePct": "+11.33%",
+          "name": "住宅施工",
+          "nameEn": "Residential Construction",
+          "code": "BK2005",
+          "changePct": "-2.78%",
+          "leaderName": "Springview Holdings",
+          "leaderTicker": "SPHL",
+          "leaderChangePct": "-0.86%",
           "breadth": {
-            "advancers": 1,
-            "decliners": 13,
-            "unchanged": 1
-          }
-        },
-        {
-          "name": "半导体设备与材料",
-          "nameEn": "Semiconductor Equipment & Materials",
-          "code": "BK2016",
-          "changePct": "-2.07%",
-          "leaderName": "Amtech Systems",
-          "leaderTicker": "ASYS",
-          "leaderChangePct": "+2.54%",
-          "breadth": {
-            "advancers": 3,
-            "decliners": 28,
+            "advancers": 0,
+            "decliners": 20,
             "unchanged": 0
           }
         },
         {
-          "name": "百货公司",
-          "nameEn": "Department Stores",
-          "code": "BK2080",
-          "changePct": "-2.23%",
-          "leaderName": "柯尔百货",
-          "leaderTicker": "KSS",
-          "leaderChangePct": "+1.19%",
+          "name": "博彩",
+          "nameEn": "Gambling",
+          "code": "BK2094",
+          "changePct": "-3.06%",
+          "leaderName": "Sports Entertainment Gaming Gl",
+          "leaderTicker": "SEGG",
+          "leaderChangePct": "+3.83%",
           "breadth": {
-            "advancers": 3,
-            "decliners": 2,
+            "advancers": 2,
+            "decliners": 10,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "铝",
+          "nameEn": "Aluminum",
+          "code": "BK2211",
+          "changePct": "-3.34%",
+          "leaderName": "Constellium",
+          "leaderTicker": "CSTM",
+          "leaderChangePct": "-2.19%",
+          "breadth": {
+            "advancers": 0,
+            "decliners": 4,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "焦炭",
+          "nameEn": "Coking Coal",
+          "code": "BK2505",
+          "changePct": "-3.53%",
+          "leaderName": "Alpha Metallurgical",
+          "leaderTicker": "AMR",
+          "leaderChangePct": "-3.01%",
+          "breadth": {
+            "advancers": 0,
+            "decliners": 5,
             "unchanged": 0
           }
         },
@@ -134,28 +148,14 @@
           "name": "抵押贷款金融",
           "nameEn": "Mortgage Finance",
           "code": "BK2479",
-          "changePct": "-2.39%",
+          "changePct": "-3.88%",
           "leaderName": "Beeline Holdings",
           "leaderTicker": "BLNE",
-          "leaderChangePct": "+10.72%",
+          "leaderChangePct": "+4.80%",
           "breadth": {
-            "advancers": 5,
-            "decliners": 7,
+            "advancers": 3,
+            "decliners": 9,
             "unchanged": 1
-          }
-        },
-        {
-          "name": "白银",
-          "nameEn": "Silver",
-          "code": "BK2093",
-          "changePct": "-2.90%",
-          "leaderName": "赫克拉矿业",
-          "leaderTicker": "HL",
-          "leaderChangePct": "-2.42%",
-          "breadth": {
-            "advancers": 0,
-            "decliners": 7,
-            "unchanged": 0
           }
         }
       ],
@@ -167,7 +167,7 @@
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-30T09:53:03+08:00",
+      "fetchedAt": "2026-12-31T08:28:42+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -179,69 +179,69 @@
           "name": "网络安全概念",
           "nameEn": "Cybersecurity",
           "code": "BK2570",
-          "changePct": "+1.78%",
-          "leaderName": "Rapid7",
-          "leaderTicker": "RPD",
-          "leaderChangePct": "+5.71%",
+          "changePct": "+3.08%",
+          "leaderName": "Rubrik",
+          "leaderTicker": "RBRK",
+          "leaderChangePct": "+10.17%",
           "breadth": {
-            "advancers": 31,
-            "decliners": 1,
+            "advancers": 29,
+            "decliners": 3,
             "unchanged": 1
           }
         },
         {
-          "name": "天然气",
-          "nameEn": "Natural Gas",
-          "code": "BK2582",
-          "changePct": "+1.08%",
-          "leaderName": "Phillips 66",
-          "leaderTicker": "PSX",
-          "leaderChangePct": "+3.11%",
+          "name": "SOL储备概念",
+          "nameEn": "SOL reserve concept",
+          "code": "BK23797",
+          "changePct": "+2.81%",
+          "leaderName": "Defi Technologies",
+          "leaderTicker": "DEFT",
+          "leaderChangePct": "+12.55%",
           "breadth": {
-            "advancers": 12,
-            "decliners": 0,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "页岩油",
-          "nameEn": "Shale Oil",
-          "code": "BK2585",
-          "changePct": "+1.01%",
-          "leaderName": "墨菲石油",
-          "leaderTicker": "MUR",
-          "leaderChangePct": "+2.15%",
-          "breadth": {
-            "advancers": 13,
-            "decliners": 0,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "稀土概念",
-          "nameEn": "Rare Earth Stocks",
-          "code": "BK23700",
-          "changePct": "+0.83%",
-          "leaderName": "Critical Metals",
-          "leaderTicker": "CRML",
-          "leaderChangePct": "+19.09%",
-          "breadth": {
-            "advancers": 8,
+            "advancers": 2,
             "decliners": 6,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "直播概念",
+          "nameEn": "Live Streaming",
+          "code": "BK2438",
+          "changePct": "+2.55%",
+          "leaderName": "哔哩哔哩",
+          "leaderTicker": "BILI",
+          "leaderChangePct": "+4.04%",
+          "breadth": {
+            "advancers": 3,
+            "decliners": 2,
             "unchanged": 0
           }
         },
         {
-          "name": "软件外包",
-          "nameEn": "Software Outsourcing",
-          "code": "BK2586",
-          "changePct": "+0.70%",
-          "leaderName": "F5 Inc",
-          "leaderTicker": "FFIV",
-          "leaderChangePct": "+1.83%",
+          "name": "WSB热门概念",
+          "nameEn": "WallStreetBets",
+          "code": "BK2555",
+          "changePct": "+1.39%",
+          "leaderName": "黑莓",
+          "leaderTicker": "BB",
+          "leaderChangePct": "+11.66%",
           "breadth": {
-            "advancers": 6,
-            "decliners": 3,
+            "advancers": 5,
+            "decliners": 17,
+            "unchanged": 0
+          }
+        },
+        {
+          "name": "固态电池",
+          "nameEn": "Solid State Battery",
+          "code": "BK2544",
+          "changePct": "+1.12%",
+          "leaderName": "丰田汽车",
+          "leaderTicker": "TM",
+          "leaderChangePct": "+1.17%",
+          "breadth": {
+            "advancers": 2,
+            "decliners": 6,
             "unchanged": 0
           }
         }
@@ -253,10 +253,10 @@
   },
   "publicationGate": {
     "ready": true,
-    "expected_session_date": "2026-12-29",
-    "checked_at": "2026-12-30T09:53:08+08:00",
-    "request_id": null,
-    "groups_sha256": "66cc1fa6f4f0a7f8bbc36ccd80edddbac1a1f7a12ff31f52573b7401dd86b6fc",
+    "expected_session_date": "2026-12-30",
+    "checked_at": "2026-12-31T08:28:47+08:00",
+    "request_id": "AH-2026-12-31-1798676872533",
+    "groups_sha256": "f03639fd517c97e8d5f47327ed7f87be09b2d1d7740d2f4ab91bd93c24eafd05",
     "errors": []
   }
 }
