@@ -1,0 +1,21 @@
+{
+  "run_id": "AH-2026-12-31-1798676872533",
+  "owner": "Work Cloud AH",
+  "stage": "sources",
+  "status": "running",
+  "heartbeat_at": "2026-12-31T00:27:52.533Z",
+  "lease_until": "2026-12-31T00:37:52.533Z",
+  "source_cutoff": null,
+  "main_base_sha": "bab0d4b7ce67015ef73c8cbc762922c3e6b657ef",
+  "rules_blob_sha": "136f8358cfe4c8ee20b43605a05a3646f68880fd",
+  "evidence": {},
+  "pending_increment": [],
+  "published_commit": null,
+  "stage_timings": [
+    {
+      "stage": "sources",
+      "at": "2026-12-31T00:27:52.533Z"
+    }
+  ],
+  "error": null
+}
