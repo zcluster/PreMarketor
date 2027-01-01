@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "provider": "Moomoo",
-  "attemptedAt": "2026-12-31T09:43:59+08:00",
-  "status": "ok",
+  "attemptedAt": "2027-01-01T09:56:08+08:00",
+  "status": "partial",
   "groups": {
     "industry": {
-      "status": "ok",
+      "status": "partial",
       "source": "Moomoo industry ranking",
       "sourceUrl": "https://www.moomoo.com/hans/quote/us/sector-industry",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-31T09:43:59+08:00",
+      "fetchedAt": "2027-01-01T09:56:08+08:00",
       "pagination": {
         "firstPage": 0,
         "pageCount": 5,
@@ -20,10 +20,10 @@
           "name": "基础设施运营",
           "nameEn": "Infrastructure Operations",
           "code": "BK2477",
-          "changePct": "+1.95%",
+          "changePct": "+7.66%",
           "leaderName": "Mobile Infrastructure",
           "leaderTicker": "BEEP",
-          "leaderChangePct": "+1.95%",
+          "leaderChangePct": "+7.66%",
           "breadth": {
             "advancers": 1,
             "decliners": 0,
@@ -31,143 +31,74 @@
           }
         },
         {
-          "name": "航空服务",
-          "nameEn": "Airlines",
-          "code": "BK2090",
-          "changePct": "+1.48%",
-          "leaderName": "Frontier Group",
-          "leaderTicker": "ULCC",
-          "leaderChangePct": "+6.66%",
-          "breadth": {
-            "advancers": 14,
-            "decliners": 4,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "电子与计算机分销",
-          "nameEn": "Electronics & Computer Distribution",
-          "code": "BK2506",
-          "changePct": "+1.01%",
-          "leaderName": "Netlist",
-          "leaderTicker": "NLST",
-          "leaderChangePct": "+2.45%",
+          "name": "铜",
+          "nameEn": "Copper",
+          "code": "BK2510",
+          "changePct": "+7.58%",
+          "leaderName": "Idaho Copper",
+          "leaderTicker": "COPR",
+          "leaderChangePct": "+153.27%",
           "breadth": {
             "advancers": 6,
-            "decliners": 3,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "软件基础设施",
-          "nameEn": "Software - Infrastructure",
-          "code": "BK2508",
-          "changePct": "+0.89%",
-          "leaderName": "Intrusion",
-          "leaderTicker": "INTZ",
-          "leaderChangePct": "+72.22%",
-          "breadth": {
-            "advancers": 78,
-            "decliners": 99,
+            "decliners": 0,
             "unchanged": 4
           }
         },
         {
-          "name": "通讯设备",
-          "nameEn": "Communication Equipment",
-          "code": "BK2098",
-          "changePct": "+0.89%",
-          "leaderName": "康姆泰克通讯",
-          "leaderTicker": "CMTL",
-          "leaderChangePct": "+4.00%",
+          "name": "其他贵金属和采矿",
+          "nameEn": "Other Precious Metals & Mining",
+          "code": "BK2507",
+          "changePct": "+2.93%",
+          "leaderName": "Solaris Resources",
+          "leaderTicker": "SLSR",
+          "leaderChangePct": "+8.00%",
           "breadth": {
-            "advancers": 11,
-            "decliners": 31,
+            "advancers": 8,
+            "decliners": 1,
+            "unchanged": 6
+          }
+        },
+        {
+          "name": "白银",
+          "nameEn": "Silver",
+          "code": "BK2093",
+          "changePct": "+2.51%",
+          "leaderName": "New Pacific Metals",
+          "leaderTicker": "NEWP",
+          "leaderChangePct": "+3.31%",
+          "breadth": {
+            "advancers": 4,
+            "decliners": 0,
             "unchanged": 3
           }
-        }
-      ],
-      "bottom": [
-        {
-          "name": "住宅施工",
-          "nameEn": "Residential Construction",
-          "code": "BK2005",
-          "changePct": "-2.78%",
-          "leaderName": "Springview Holdings",
-          "leaderTicker": "SPHL",
-          "leaderChangePct": "-0.86%",
-          "breadth": {
-            "advancers": 0,
-            "decliners": 20,
-            "unchanged": 0
-          }
         },
         {
-          "name": "博彩",
-          "nameEn": "Gambling",
-          "code": "BK2094",
-          "changePct": "-3.06%",
-          "leaderName": "Sports Entertainment Gaming Gl",
-          "leaderTicker": "SEGG",
-          "leaderChangePct": "+3.83%",
+          "name": "其他工业金属与采矿",
+          "nameEn": "Other Industrial Metals & Mining",
+          "code": "BK2501",
+          "changePct": "+1.81%",
+          "leaderName": "IMC Rare Earths",
+          "leaderTicker": "IMC",
+          "leaderChangePct": "+22.55%",
           "breadth": {
-            "advancers": 2,
-            "decliners": 10,
-            "unchanged": 1
-          }
-        },
-        {
-          "name": "铝",
-          "nameEn": "Aluminum",
-          "code": "BK2211",
-          "changePct": "-3.34%",
-          "leaderName": "Constellium",
-          "leaderTicker": "CSTM",
-          "leaderChangePct": "-2.19%",
-          "breadth": {
-            "advancers": 0,
-            "decliners": 4,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "焦炭",
-          "nameEn": "Coking Coal",
-          "code": "BK2505",
-          "changePct": "-3.53%",
-          "leaderName": "Alpha Metallurgical",
-          "leaderTicker": "AMR",
-          "leaderChangePct": "-3.01%",
-          "breadth": {
-            "advancers": 0,
-            "decliners": 5,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "抵押贷款金融",
-          "nameEn": "Mortgage Finance",
-          "code": "BK2479",
-          "changePct": "-3.88%",
-          "leaderName": "Beeline Holdings",
-          "leaderTicker": "BLNE",
-          "leaderChangePct": "+4.80%",
-          "breadth": {
-            "advancers": 3,
-            "decliners": 9,
-            "unchanged": 1
+            "advancers": 37,
+            "decliners": 11,
+            "unchanged": 14
           }
         }
       ],
-      "missing": [],
-      "error": null
+      "bottom": [],
+      "missing": [
+        "bottom5"
+      ],
+      "error": "TimeoutError: Timeout 20000ms exceeded while waiting for event \"response\""
     },
     "concept": {
       "status": "ok",
       "source": "Moomoo Sparks",
       "sourceUrl": "https://www.moomoo.com/hans/quote/sparks-us",
       "httpStatus": 200,
-      "fetchedAt": "2026-12-31T09:43:59+08:00",
+      "fetchedAt": "2027-01-01T09:56:08+08:00",
       "pagination": {
         "page": 0,
         "pageSize": 24,
@@ -176,73 +107,73 @@
       },
       "top": [
         {
-          "name": "网络安全概念",
-          "nameEn": "Cybersecurity",
-          "code": "BK2570",
-          "changePct": "+3.08%",
-          "leaderName": "Rubrik",
-          "leaderTicker": "RBRK",
-          "leaderChangePct": "+10.17%",
+          "name": "铜概念",
+          "nameEn": "Copper",
+          "code": "BK22865",
+          "changePct": "+4.46%",
+          "leaderName": "Taseko Mines",
+          "leaderTicker": "TGB",
+          "leaderChangePct": "+24.18%",
           "breadth": {
-            "advancers": 29,
-            "decliners": 3,
-            "unchanged": 1
-          }
-        },
-        {
-          "name": "SOL储备概念",
-          "nameEn": "SOL reserve concept",
-          "code": "BK23797",
-          "changePct": "+2.81%",
-          "leaderName": "Defi Technologies",
-          "leaderTicker": "DEFT",
-          "leaderChangePct": "+12.55%",
-          "breadth": {
-            "advancers": 2,
-            "decliners": 6,
-            "unchanged": 1
+            "advancers": 8,
+            "decliners": 0,
+            "unchanged": 2
           }
         },
         {
           "name": "直播概念",
           "nameEn": "Live Streaming",
           "code": "BK2438",
-          "changePct": "+2.55%",
-          "leaderName": "哔哩哔哩",
-          "leaderTicker": "BILI",
-          "leaderChangePct": "+4.04%",
-          "breadth": {
-            "advancers": 3,
-            "decliners": 2,
-            "unchanged": 0
-          }
-        },
-        {
-          "name": "WSB热门概念",
-          "nameEn": "WallStreetBets",
-          "code": "BK2555",
-          "changePct": "+1.39%",
-          "leaderName": "黑莓",
-          "leaderTicker": "BB",
-          "leaderChangePct": "+11.66%",
+          "changePct": "+2.65%",
+          "leaderName": "斗鱼",
+          "leaderTicker": "DOYU",
+          "leaderChangePct": "+3.34%",
           "breadth": {
             "advancers": 5,
-            "decliners": 17,
+            "decliners": 0,
             "unchanged": 0
           }
         },
         {
-          "name": "固态电池",
-          "nameEn": "Solid State Battery",
-          "code": "BK2544",
-          "changePct": "+1.12%",
-          "leaderName": "丰田汽车",
-          "leaderTicker": "TM",
-          "leaderChangePct": "+1.17%",
+          "name": "锂矿概念股",
+          "nameEn": "Lithium mining stocks",
+          "code": "BK23987",
+          "changePct": "+1.92%",
+          "leaderName": "Sigma Lithium",
+          "leaderTicker": "SGML",
+          "leaderChangePct": "+6.93%",
           "breadth": {
-            "advancers": 2,
-            "decliners": 6,
-            "unchanged": 0
+            "advancers": 5,
+            "decliners": 0,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "白银概念",
+          "nameEn": "Silver Concept",
+          "code": "BK24035",
+          "changePct": "+1.80%",
+          "leaderName": "科尔黛伦矿业",
+          "leaderTicker": "CDE",
+          "leaderChangePct": "+3.30%",
+          "breadth": {
+            "advancers": 7,
+            "decliners": 0,
+            "unchanged": 1
+          }
+        },
+        {
+          "name": "加密储备概念",
+          "nameEn": "Crypto Treasury",
+          "code": "BK23920",
+          "changePct": "+1.28%",
+          "leaderName": "M2I GLOBAL INC",
+          "leaderTicker": "MTWO",
+          "leaderChangePct": "+12.97%",
+          "breadth": {
+            "advancers": 15,
+            "decliners": 15,
+            "unchanged": 2
           }
         }
       ],
@@ -253,10 +184,10 @@
   },
   "publicationGate": {
     "ready": true,
-    "expected_session_date": "2026-12-30",
-    "checked_at": "2026-12-31T09:44:12+08:00",
+    "expected_session_date": "2026-12-31",
+    "checked_at": "2027-01-01T09:56:45+08:00",
     "request_id": null,
-    "groups_sha256": "ff509e59b15cc390024f3a943e58d7d64e0fa188742f15b41e695129a5686981",
+    "groups_sha256": "3aa4c86c3a0379d14cd55852c30339cfdb6f422af1a609936b1bb65c577e37e8",
     "errors": []
   }
 }
